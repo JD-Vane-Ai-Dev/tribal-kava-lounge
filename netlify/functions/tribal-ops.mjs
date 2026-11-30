@@ -1,7 +1,7 @@
 import { getStore } from "@netlify/blobs";
 import { randomUUID, createHash, timingSafeEqual } from "node:crypto";
 
-const VALID_HOSTS = new Set(["thetribalkavalounge.com","www.thetribalkavalounge.com","localhost","127.0.0.1"]);
+export const VALID_HOSTS = new Set(["thetribalkavalounge.com","www.thetribalkavalounge.com","localhost","127.0.0.1"]);
 const OWNER_HASH = "55bd3dd2719cd20c233e76f865d1f2adfb06b1b0559f9a2720405e9f64ef733c";
 const TYPES = ["inquiry","vendor","post"];
 const STATUSES = {
@@ -13,7 +13,7 @@ const HEADERS={"content-type":"application/json; charset=utf-8","cache-control":
 const json=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:HEADERS});
 const safe=(v,max=300)=>typeof v==="string"?v.slice(0,max).trim():"";
 const validID=(v)=>typeof v==="string"&&/^[0-9a-f]{8}-[0-9a-f-]{27,36}$/i.test(v);
-function authorized(req){
+export function authorized(req){
  const bearer=(req.headers.get("authorization")||"").replace(/^Bearer\s+/i,"");
  if(!bearer||bearer.length>128)return false;
  const actual=createHash("sha256").update(bearer).digest();
