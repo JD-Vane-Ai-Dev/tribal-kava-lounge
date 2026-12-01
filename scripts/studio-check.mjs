@@ -29,8 +29,9 @@ assert.match(publicQuoteForm,/<img src="\/images\/tribal-private-events-green-go
 assert.match(publicQuoteForm,/customizable|custom layout|custom venue/i);
 assert.doesNotMatch(publicQuoteForm,/Not another empty banquet room|The lounge is already the vibe/);
 assert.match(publicQuoteForm,/<link rel="canonical" href="https:\/\/(?:www\.)?thetribalkavalounge\.com\/private-events"/);
-assert.match(publicQuoteForm,/<title>ROOM 770 \| Private Event Venue in West Palm Beach, FL<\/title>/);
 assert.match(publicQuoteForm,/room-brand/);
+assert.match(publicQuoteForm,/<title>Private Event Rentals at Tribal Kava Lounge \| ROOM 770<\/title>/);
+assert.match(publicQuoteForm,/href="https:\/\/room770wpb\.netlify\.app\/\?utm_source=tribal&amp;utm_medium=referral&amp;utm_campaign=room770-brand"/);
 assert.match(publicQuoteForm,/Inside Tribal Kava Lounge/);
 assert.doesNotMatch(home,/ROOM 770/);
 assert.match(site,/YOUR VENUE/);
