@@ -148,7 +148,7 @@ jobs:
           for attempt in 1 2 3 4; do
             if python3 daily-engine/auto_publish.py verify-live \
               --manifest "$DAILY_KAVA_MANIFEST" \
-              --origin https://www.thetribalkavalounge.com; then
+              --origin https://thetribalkavalounge.com; then
               exit 0
             fi
             if [[ "$attempt" != 4 ]]; then
