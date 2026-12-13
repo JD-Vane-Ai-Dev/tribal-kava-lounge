@@ -620,8 +620,8 @@
       "content_sha256": "1f21650efad3a2dedafee33e03d62cf628336a2201ac5286a5db8a20144490af",
       "status": "held",
       "checked_at": "2026-12-13T22:02:22.328169+00:00",
-      "held_at": "2026-12-13T22:02:22.328169+00:00",
-      "hold_reason": "HOLD: editorial-dash-or-hyphen: editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, writer-review-required, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-alcohol-promotion"
+      "held_at": "2026-12-13T22:02:55.888138+00:00",
+      "hold_reason": "HOLD: writer-review-required, editorial-alcohol-promotion: writer-review-required, editorial-alcohol-promotion"
     },
     {
       "file": "drafts/late-night-kava-west-palm-beach.md",
@@ -722,8 +722,10 @@
       },
       "checked_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
       "content_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
-      "status": "passed",
-      "checked_at": "2026-12-13T22:02:22.355003+00:00"
+      "status": "staged",
+      "checked_at": "2026-12-13T22:02:22.355003+00:00",
+      "staged_at": "2026-12-13T22:02:55.888138+00:00",
+      "staged_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58"
     }
   ]
 }
