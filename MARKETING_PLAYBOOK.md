@@ -68,7 +68,7 @@ JD
 
 ## Measurement
 
-Azure Application Insights is the active analytics system. GA4 is not configured. The website records campaign attribution and organic/AI referrers where a browser supplies them; it does not prove a purchase, completed phone call, published review, or AI citation. Review clicks are separate from directions. Email/text compose clicks are separate from recorded subscriptions and leads. Exclude campaign_medium=qa from business reporting.
+Analytics are first-party: `analytics.js` posts events to the Netlify function `/.netlify/functions/tribal-track`. GA4 is not configured. The website records campaign attribution and organic/AI referrers where a browser supplies them; it does not prove a purchase, completed phone call, published review, or AI citation. Review clicks are separate from directions. Email/text compose clicks are separate from recorded subscriptions and leads. Exclude campaign_medium=qa from business reporting.
 
 Daily Kava articles are an acquisition channel: useful local answers can be found in search, shared on social, and linked by partners. Generic news volume is not a substitute for relevant visitors or outcomes. Check which article landing pages lead to menu, directions, calls, and orders before expanding publishing volume.
 

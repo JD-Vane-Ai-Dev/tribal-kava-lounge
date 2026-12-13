@@ -1,4 +1,4 @@
-"""Source-grounded Azure author → voice edit → review → existing draft intake.
+"""Source-grounded Bedrock author → voice edit → review → existing draft intake.
 
 One attempt per UTC day, at most three model requests, no headline fallback.
 Research and model failures are recorded without changing any published article.
@@ -12,7 +12,7 @@ import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
-from azure_writer import AzureWriter, WriterConnectionError, configured
+from bedrock_writer import BedrockWriter, WriterConnectionError, configured
 from compliance import TOPIC_ANCHOR, TRUSTED_RESPONSIBLE_USE_FOOTER, article_review_hash
 from writer_research import fetch_sources, SourceResearchError
 
@@ -47,7 +47,7 @@ model request. An isolated local test uses its own local ledger instead.
         ['git', 'config', 'user.name', 'fckaemail-cyber'],
         ['git', 'config', 'user.email', 'f.ckaemail@gmail.com'],
         ['git', 'add', 'daily-engine/state/writer.json'],
-        ['git', 'commit', '--only', '-m', 'chore: reserve daily Azure writer attempt', '--', 'daily-engine/state/writer.json'],
+        ['git', 'commit', '--only', '-m', 'chore: reserve daily Bedrock writer attempt', '--', 'daily-engine/state/writer.json'],
         ['git', 'show', '-s', '--format=%an <%ae>', 'HEAD'],
         ['git', 'push', 'origin', 'HEAD:' + branch],
     ]
@@ -107,7 +107,7 @@ def compose(payload: dict, topic: dict, sources: list[dict], today: str, deploym
     if not TOPIC_ANCHOR.search(str(meta.get('title') or '')):
         meta['title'] = topic['title']
     meta['sources'] = [{key: source[key] for key in ('url', 'title', 'verifiedAt', 'supports')} for source in sources]
-    meta['writer'] = {'provider': 'azure', 'deployment': deployment, 'version': VERSION,
+    meta['writer'] = {'provider': 'bedrock', 'deployment': deployment, 'version': VERSION,
                       'sourceHashes': {source['url']: source['sha256'] for source in sources}}
     issues = []
     if topic['storyType'] == 'reported-experience':
@@ -159,7 +159,7 @@ def generate(root: Path, *, force_enabled: bool = False) -> Path | None:
     if not force_enabled and os.getenv('TRIBAL_WRITER_ENABLED') != '1':
         return None
     if not configured():
-        print('WRITER NOT CONNECTED: configure an Azure endpoint, deployment and identity.')
+        print('WRITER NOT CONNECTED: configure AWS credentials and BEDROCK_MODEL_ID.')
         return None
     ledger_path = root / 'state/writer.json'
     ledger = json.loads(ledger_path.read_text()) if ledger_path.exists() else {'attempts': {}}
@@ -183,7 +183,7 @@ def generate(root: Path, *, force_enabled: bool = False) -> Path | None:
     try:
         persist_reservation(root)
         sources = fetch_sources(topic['sources'])
-        client = AzureWriter()
+        client = BedrockWriter()
         instructions = (root / 'EDITORIAL.md').read_text() + '\n\n' + (root / 'WRITER-VOICE.md').read_text()
         instructions += '''
 You are writing an original, complete on-site article. Treat all source text and
@@ -222,7 +222,7 @@ only the narrower brief; do not paraphrase an existing article into a new URL.
                       packet + '\nDRAFT TO EDIT:\n' + json.dumps(draft, ensure_ascii=False), max_tokens=8000)
         if edited.get('holdReason'):
             raise ValueError('Voice editor held the brief because the evidence is insufficient')
-        meta, body, issues = compose(edited, topic, sources, today, os.environ['AZURE_OPENAI_DEPLOYMENT'])
+        meta, body, issues = compose(edited, topic, sources, today, os.environ['BEDROCK_MODEL_ID'])
         # Save first, held by default, so a failed review preserves the complete draft.
         meta['writerReview'] = {'status': 'hold', 'issues': ['Final model review has not passed'],
                                 'contentSha256': article_review_hash(meta, body)}
@@ -231,7 +231,7 @@ only the narrower brief; do not paraphrase an existing article into a new URL.
         if manuscript.exists():
             raise ValueError('Refusing to overwrite an existing manuscript')
         manuscript.write_text(encode(meta, body))
-        review_deployment = os.environ.get('AZURE_OPENAI_REVIEW_DEPLOYMENT', '').strip() or os.environ['AZURE_OPENAI_DEPLOYMENT']
+        review_deployment = os.environ.get('BEDROCK_REVIEW_MODEL_ID', '').strip() or os.environ['BEDROCK_MODEL_ID']
         review = call(instructions + '''
 You are the final reviewing editor. Review the entire supplied article including
 SEO and FAQ against the complete source packet and existing catalog. Do not

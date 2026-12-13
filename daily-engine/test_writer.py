@@ -41,13 +41,13 @@ class WriterPipelineTests(unittest.TestCase):
                                          'evidenceQuote': 'This is exact evidence about a real lounge menu'}]}
         self.review = {'pass': True, 'issues': [], 'checks': {key: True for key in
                        ('grounded', 'original', 'distinctIntent', 'voice', 'editorial', 'attribution')}}
-        self.env = patch.dict(os.environ, {'TRIBAL_WRITER_ENABLED': '1', 'AZURE_OPENAI_DEPLOYMENT': 'test-deployment'})
+        self.env = patch.dict(os.environ, {'TRIBAL_WRITER_ENABLED': '1', 'BEDROCK_MODEL_ID': 'test-deployment'})
         self.env.start(); self.addCleanup(self.env.stop)
         self.ready = patch.object(writer, 'configured', return_value=True)
         self.ready.start(); self.addCleanup(self.ready.stop)
         self.fetch = patch.object(writer, 'fetch_sources', return_value=[self.source]).start()
         self.addCleanup(patch.stopall)
-        self.factory = patch.object(writer, 'AzureWriter').start()
+        self.factory = patch.object(writer, 'BedrockWriter').start()
         self.client = self.factory.return_value
         self.client.usage = {'prompt_tokens': 100, 'completion_tokens': 100}
         self.client.complete.side_effect = [self.payload, self.payload, self.review]
@@ -163,7 +163,7 @@ class WriterActivationTests(unittest.TestCase):
                     patch.object(writer, 'configured', return_value=True) as connection, \
                     patch.object(writer, 'persist_reservation') as reservation, \
                     patch.object(writer, 'fetch_sources') as research, \
-                    patch.object(writer, 'AzureWriter') as client, \
+                    patch.object(writer, 'BedrockWriter') as client, \
                     patch('urllib.request.urlopen', side_effect=AssertionError('Test must stay offline')), \
                     redirect_stdout(io.StringIO()):
                 self.assertIsNone(writer.generate(root))
@@ -183,7 +183,7 @@ class WriterActivationTests(unittest.TestCase):
                         patch.object(writer, 'configured', return_value=False) as connection, \
                         patch.object(writer, 'persist_reservation') as reservation, \
                         patch.object(writer, 'fetch_sources') as research, \
-                        patch.object(writer, 'AzureWriter') as client, \
+                        patch.object(writer, 'BedrockWriter') as client, \
                         redirect_stdout(io.StringIO()):
                     self.assertIsNone(writer.generate(root, force_enabled=forced))
                     connection.assert_called_once_with()

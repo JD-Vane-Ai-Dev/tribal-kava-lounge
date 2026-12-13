@@ -75,12 +75,12 @@ class WriterQueueTests(unittest.TestCase):
             QUEUE_PATH=self.queue, DAILY_KAVA_JS=self.catalog,
         ))
         stack.enter_context(patch.dict(os.environ, {
-            "TRIBAL_WRITER_ENABLED": "1", "AZURE_OPENAI_DEPLOYMENT": "test-deployment",
+            "TRIBAL_WRITER_ENABLED": "1", "BEDROCK_MODEL_ID": "test-deployment",
         }))
         stack.enter_context(patch.object(writer, "configured", return_value=True))
         self.fetch = stack.enter_context(patch.object(writer, "fetch_sources", return_value=[self.source]))
         stack.enter_context(patch.object(writer, "persist_reservation"))
-        self.client = stack.enter_context(patch.object(writer, "AzureWriter")).return_value
+        self.client = stack.enter_context(patch.object(writer, "BedrockWriter")).return_value
         self.client.usage = {"prompt_tokens": 100, "completion_tokens": 100}
         self.client.complete.side_effect = [self.payload, self.payload, self.review]
         stack.enter_context(patch(

@@ -6,9 +6,9 @@ first visits and practical lounge topics. Flavor is one part of that coverage.
 
 ## Existing publishing behavior, new content format
 
-1. The former Azure scheduled writer is no longer assumed active after the
-   Netlify hosting migration. The authoring schedule/provider must be
-   reconnected before treating the blog as updated daily; manual drafting
+1. The writer runs on AWS Bedrock (`bedrock_writer.py`) from the GitHub Actions
+   schedule in `.github/workflows/daily-kava.yml`; the retired Azure job is gone.
+   Without credentials the blog is manual-draft only; with them it drafts daily.
    and held-draft review remain available.
 2. It selects one unused complete manuscript from `manuscripts/`, copies its
    exact bytes into `drafts/`, checks the article and records it in the queue.
@@ -20,8 +20,7 @@ first visits and practical lounge topics. Flavor is one part of that coverage.
    checked manuscript, including SEO fields and FAQs. Tests must pass.
 5. The workflow deploys the validated catalog and existing serverless
    functions to the existing Netlify production site. It verifies the exact
-   live catalog hash before recording any article as published. Azure Static
-   Web Apps is not used as a publisher.
+   live catalog hash before recording any article as published.
 6. The existing IndexNow step runs after verified deployment. Metadata, article
    HTML, visible FAQs, RSS and sitemap URLs are generated from the same catalog.
 
@@ -91,8 +90,8 @@ privacy controls can deny background access to Documents. Its default schedule i
 The Mac must be powered on, connected, and signed into both services. The job
 performs no deployment when there are no passing drafts.
 
-**Important:** This replaces the publishing *executor*, not the old Azure model
-writer or authoring schedule. No newly researched manuscripts are invented or
+**Important:** This is the publishing *executor*; authoring is the Bedrock
+writer described in `WRITER.md`. No newly researched manuscripts are invented or
 published when the editorial inventory is empty. The user must supply a validated
 writer/provider before automatic *new article generation* is restored.
 

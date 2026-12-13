@@ -26,7 +26,6 @@ const files = [
   'events.ics',
   'favicon.svg',
   'robots.txt',
-  'staticwebapp.config.json',
   '34a68ae0477ea10ed9d8a543952e0cdb.txt'
 ];
 const imageFiles = [

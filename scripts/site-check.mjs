@@ -12,10 +12,9 @@ for (const file of ['app.js', 'daily-kava.js', 'site-config.js', 'analytics.js']
   execFileSync(process.execPath, ['--check', path.join(root, file)], { stdio: 'pipe' });
 }
 
-const [html, robots, sitemap, config, analytics, siteConfig, app, styles, dailyKava, workbookConfig, workbookBicep, socialProofCore, socialProofFunction, eventCalendar] = await Promise.all([
-  read('index.html'), read('robots.txt'), read('dist/sitemap.xml'), read('staticwebapp.config.json'),
+const [html, robots, sitemap, analytics, siteConfig, app, styles, dailyKava, socialProofCore, socialProofFunction, eventCalendar] = await Promise.all([
+  read('index.html'), read('robots.txt'), read('dist/sitemap.xml'),
   read('analytics.js'), read('site-config.js'), read('app.js'), read('styles.css'), read('daily-kava.js'),
-  read('infra/azure/conversion-workbook.json'), read('infra/azure/conversion-workbook.bicep'),
   read('api/src/social-proof-core.js'), read('api/src/functions/social-proof.js'), read('dist/events.ics')
 ]);
 const logo = await readFile(path.join(root, 'images/tribal-logo-cutout.png'));
@@ -327,12 +326,6 @@ assert.match(analytics, /azureInsights\.trackEvent/, 'conversion events must be 
 assert.match(analytics, /azureInsights\.trackPageView/, 'page views must be sent to Application Insights');
 assert.match(analytics, /isProductionHost/, 'local previews must be excluded from production telemetry');
 assert.match(analytics, /document\.readyState === 'complete'/, 'deferred analytics must wait for the router before its initial page-view fallback');
-assert.match(workbookBicep, /Microsoft\.Insights\/workbooks@2023-06-01/, 'conversion workbook must be deployable');
-assert.equal(JSON.parse(workbookConfig).items.filter(item => item.type === 3).length, 5, 'conversion workbook must contain five query panels');
-assert.match(workbookConfig, /Visits → menu → directions\/calls → DoorDash/, 'dashboard must expose the requested conversion path');
-assert.match(workbookConfig, /DoorDash checkout starts/, 'dashboard must count outbound checkout starts explicitly');
-assert.match(workbookConfig, /Google, Instagram, QR, and direct action sources/, 'dashboard must separate the requested traffic sources');
-assert.match(workbookConfig, /campaign_medium\) != 'qa'/, 'dashboard must exclude controlled QA traffic');
 assert.doesNotMatch(app, /stay quiet on mobile/, 'the Kava Guide prompt must not be disabled on mobile');
 assert.match(styles, /width:\s*min\(210px, calc\(100vw - 6\.75rem\)\)/, 'mobile Kava Guide prompt must fit the viewport');
 assert.match(html, /id="floating-chat-bubble"[^>]*hidden/, 'the Kava Guide launcher must not compete with the initial hero');
@@ -373,7 +366,6 @@ assert.match(app, /function nextWeeklyOccurrence\(/, 'recurring event dates must
 assert.match(eventCalendar, /RRULE:FREQ=WEEKLY;BYDAY=TU/, 'calendar must repeat the verified Tuesday special');
 assert.match(eventCalendar, /RRULE:FREQ=WEEKLY;BYDAY=FR/, 'calendar must repeat verified Friday Lotería');
 assert.match(eventCalendar, /\r\n/, 'published iCalendar data must use RFC-compatible CRLF line endings');
-assert.equal(JSON.parse(config).mimeTypes['.ics'], 'text/calendar', 'Azure must serve the calendar with the correct MIME type');
 assert.match(html, /id="instagram-gallery"/, 'curated Instagram gallery mount must exist');
 assert.match(app, /fetch\('\/api\/social-proof'/, 'frontend must refresh social proof through the same-origin API');
 assert.match(app, /data-google-rating-summary/, 'Google rating summary must support live hydration');
@@ -384,7 +376,6 @@ assert.match(socialProofCore, /X-Goog-FieldMask': 'rating,userRatingCount'/, 'Go
 assert.match(socialProofCore, /graph\.instagram\.com/, 'social proof API must use the official Instagram graph host');
 assert.doesNotMatch(`${html}\n${app}`, /GOOGLE_PLACES_API_KEY|INSTAGRAM_ACCESS_TOKEN/, 'provider secret names must not appear in browser assets');
 assert.match(socialProofFunction, /Cache-Control.*max-age=300, s-maxage=3600, stale-while-revalidate=86400/, 'social proof API must cache provider responses in browsers and shared caches');
-assert.equal(JSON.parse(config).platform.apiRuntime, 'node:20', 'Azure managed API runtime must be pinned');
 assert.match(html, /id="view-nearby"/, 'nearby-area search coverage page must exist');
 assert.match(html, /id="view-nearby-detail"/, 'dedicated nearby-area route view must exist');
 assert.equal((sitemap.match(/\/nearby\/(?:west-palm-beach|lake-worth|greenacres)/g) || []).length, 3, 'all three dedicated local-search pages must be indexed');
@@ -410,14 +401,6 @@ for (const post of dailyPosts) {
   assert.ok(rendered.includes(`<link rel="canonical" href="https://thetribalkavalounge.com/the-daily-kava/${post.slug}"`), `${post.slug} must ship its canonical before JavaScript runs`);
 }
 assert.doesNotMatch(sitemap, /<loc>https:\/\/(?!thetribalkavalounge\.com)/, 'sitemap URLs must use the canonical host');
-assert.ok(JSON.parse(config).navigationFallback, 'Azure SPA fallback must be configured');
-const normalizedAzureRoutes = JSON.parse(config).routes.map(({ route }) => route.replace(/\/+$/, '') || '/');
-assert.equal(new Set(normalizedAzureRoutes).size, normalizedAzureRoutes.length, 'Azure normalizes trailing slashes; redirect routes must remain unique');
-assert.equal(
-  JSON.parse(config).routes.find(({ route }) => route === '/the-daily-kava/what-is-a-kava-cloud')?.statusCode,
-  301,
-  'retired Cloud article must redirect permanently'
-);
 
 
 // Delivered HTML must contain the local content before the browser runs any JS.
@@ -452,7 +435,6 @@ assert.match(hauntPage, /SECOND PLACE[\s\S]*?\$25[\s\S]*?BAR TAB/);
 assert.match(hauntPage, /Shirts will not be sold at the door/);
 assert.match(hauntPage, /name="name"[^>]*required/);
 assert.doesNotMatch(hauntPage, /Wear the Tribe|FRI 10.30 \+ SAT 10.31/);
-assert.deepEqual(JSON.parse(config).routes.find(r => r.route === '/api/haunt/staff/*').allowedRoles, ['haunted-staff']);
 assert.doesNotMatch(sitemap, /<loc>https:\/\/thetribalkavalounge\.com\/haunted-tribe<\/loc>/);
 assert.doesNotMatch(sitemap, /haunted-tribe\/(tickets|staff)/);
 for (const script of ['checkout', 'tickets', 'staff']) execFileSync(process.execPath, ['--check', path.join(root, `haunted-tribe/${script}.js`)]);

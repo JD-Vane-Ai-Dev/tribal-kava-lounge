@@ -16,24 +16,38 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    
+      id-token: write
+
+    env:
+      AWS_REGION: us-east-1
+      BEDROCK_MODEL_ID: amazon.nova-pro-v1:0
+      BEDROCK_REVIEW_MODEL_ID: amazon.nova-pro-v1:0
+      TRIBAL_WRITER_ENABLED: '1'
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
           ref: master
           token: ${{ secrets.GITHUB_TOKEN }}
-          
+
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
           python-version: '3.11'
-          
+
+      - name: Assume the Bedrock writer role (GitHub OIDC, no long-lived keys)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::926642725120:role/tribal-kava-daily-writer
+          role-session-name: tribal-kava-daily-${{ github.run_id }}
+          aws-region: us-east-1
+
       - name: Run daily engine (fetch + draft + check)
         run: |
           cd daily-engine
-          python3 run_daily.py run
-          
+          python3 run_daily.py run --llm
+
       - name: Commit draft changes
         run: |
           git config user.name "fckaemail-cyber"

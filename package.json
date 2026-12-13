@@ -6,9 +6,9 @@
     "build": "node scripts/build-site.mjs",
     "test": "npm run build && node scripts/site-check.mjs && node scripts/studio-check.mjs && node scripts/tribal-booking-check.mjs && node scripts/daily-kava-schedule-check.mjs && node scripts/analytics-check.mjs && npm run test:api",
     "test:api": "npm --prefix api test",
-    "deploy:azure": "zsh scripts/deploy-azure.sh",
+    "deploy:azure": "echo 'Azure deployment removed; production is Netlify (npm run build && netlify deploy --prod --dir dist --functions netlify/functions)'",
     "submit:indexnow": "node scripts/submit-indexnow.mjs",
-    "serve": "npx --yes @azure/static-web-apps-cli start dist --api-location api"
+    "serve": "npx --yes serve dist"
   },
   "dependencies": {
     "@netlify/blobs": "^11.1.9"
