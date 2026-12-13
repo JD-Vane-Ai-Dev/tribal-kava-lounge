@@ -215,7 +215,7 @@ assert.match(botanicalHome, /id="menu-highlights-title"/);
 assert.match(botanicalHome, /<b>Open daily<\/b><br>8 AM–2 AM/, 'home hero must show the corrected daily hours');
 assert.match(botanicalHome, /Every day 8:00 AM–2:00 AM \(next morning\)/, 'visit section must show daily hours');
 const updatedParkingPost = await read('dist/the-daily-kava/parking-hours-tribal-kava-west-palm-beach/index.html');
-assert.match(updatedParkingPost, /8:00 AM.2:00 AM/, 'corrected published parking article must reflect GBP hours');
+assert.match(updatedParkingPost, /8:00 AM (?:to|through|until) 2:00 AM|8:00 AM.2:00 AM/, 'corrected published parking article must reflect GBP hours');
 assert.doesNotMatch(updatedParkingPost, /Sun–Thu 8:00 AM|Fri–Sat 8:00 AM|Sun–Thu at midnight/);
 
 assert.match(botanicalHome, /Kratom refresher[^<]*21\+ ID required/);
