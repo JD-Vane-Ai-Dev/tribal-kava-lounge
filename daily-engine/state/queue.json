@@ -884,8 +884,10 @@
       },
       "checked_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
       "content_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
-      "status": "passed",
-      "checked_at": "2026-12-13T18:20:40.918235+00:00"
+      "status": "staged",
+      "checked_at": "2026-12-13T18:20:40.918235+00:00",
+      "staged_at": "2026-12-13T18:23:45.134903+00:00",
+      "staged_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c"
     }
   ]
 }

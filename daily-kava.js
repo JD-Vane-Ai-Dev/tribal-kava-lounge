@@ -807,6 +807,57 @@ const dailyKavaPosts = [
     "https://www.thetribalkavalounge.com/menu"
   ],
   "contentSha256": "ff6ca9841a259e61dc944c9107dc99fa1061a9e5b4e7395b91dcb3755e237757"
+},
+  {
+  "slug": "late-night-kava-west-palm-beach",
+  "title": "Late-Night Kava in West Palm Beach: What 1 AM Looks Like at Tribal",
+  "seoTitle": "Late-Night Kava West Palm Beach | Tribal Kava Lounge Open Until 2 AM",
+  "metaDescription": "Tribal Kava Lounge in West Palm Beach stays open until 2:00 AM daily. Here's what's available after midnight \u2014 drinks, parking, and the 21+ rule for kratom.",
+  "dek": "Finished a shift, a show, or just a very long Tuesday? Here's what actually awaits you at Tribal after midnight.",
+  "date": "2026-12-13",
+  "modified": "2026-12-13",
+  "category": "practical-visits",
+  "tags": [
+    "late night",
+    "west palm beach",
+    "kava bar",
+    "hours",
+    "kratom",
+    "non-alcoholic nightlife",
+    "parking"
+  ],
+  "keywords": [
+    "late night kava west palm beach",
+    "kava bar open late west palm beach",
+    "tribal kava lounge hours",
+    "kava bar 2am west palm beach",
+    "non-alcoholic late night west palm beach"
+  ],
+  "faq": [
+    {
+      "question": "What time does Tribal Kava Lounge close?",
+      "answer": "Tribal closes at 2:00 AM daily. The lounge is open every day from 8:00 AM through 2:00 AM the following morning, so there is no night of the week when it shuts down early."
+    },
+    {
+      "question": "Can I order kratom tea after midnight at Tribal?",
+      "answer": "Yes, kratom tea is on the menu during late-night hours. All kratom products require a valid ID and are available to guests 21 and older only."
+    },
+    {
+      "question": "Is there parking at Tribal Kava Lounge after midnight?",
+      "answer": "Yes. Tribal has an open on-site lot with unlimited free parking at 770 S Military Trail, Unit A1, West Palm Beach. It is available at any hour the lounge is open."
+    }
+  ],
+  "primaryKeyword": "late night kava west palm beach",
+  "contentFormat": "original-article",
+  "storyType": "guide",
+  "readMin": 5,
+  "body": "<p>If you&#x27;re wrapping up a late shift, walking out of a show, or just at that point in the evening where you want somewhere to land that isn&#x27;t a bar, Tribal Kava Lounge in West Palm Beach stays open until 2:00 AM every day. Not a Friday-only situation, not seasonal \u2014 daily, 8:00 AM straight through to 2:00 AM the following morning. So yes, 1 AM on a Wednesday counts.</p>\n<p>Here&#x27;s what that actually looks like.</p>\n<h2>What Is Still Open at 1 AM</h2>\n<p>The lounge is fully open until 2:00 AM. You&#x27;re not squeezing in during a soft close or catching a skeleton crew stacking chairs around you. The counter is staffed, the seating sections are available, and the pool tables are there if you want them.</p>\n<p>It&#x27;s worth knowing that some made-to-order preparation may taper before the 2:00 AM close \u2014 that&#x27;s true of most late-night spots. The drink menu is the reason people come, and that&#x27;s what stays live through the late hours.</p>\n<p>The lounge at <a href=\"https://www.thetribalkavalounge.com/visit\" rel=\"noopener noreferrer\">770 S Military Trail, Unit A1</a> has multiple seating sections \u2014 lounge-style, table seating, and spots that work equally well for a quiet solo wind-down or a small group that needs somewhere to decompress. Free Wi-Fi is available, which matters if you&#x27;re the type who ends a long day by finally catching up on something that isn&#x27;t urgent enough to do at work but too interesting to ignore at home.</p>\n<p>One practical note: a happy-hour window runs from 11:00 PM to midnight. If you&#x27;re arriving right around that time, you&#x27;re catching the tail end of discounted pricing before standard late-night rates take over.</p>\n<h2>What You Can Actually Order Late</h2>\n<p>The <a href=\"https://www.thetribalkavalounge.com/menu\" rel=\"noopener noreferrer\">full drink menu</a> is the same one available during the day \u2014 there&#x27;s no stripped-down late-night version. That means traditional kava shells (single, double, triple, or the K.O. shell), the full lineup of crafted kava drinks, kratom tea in small or large, crafted kratom drinks, punches, shots, and the fruit drinks that contain no botanicals at all.</p>\n<p>A single kava shell at $6 is a straightforward starting point if you want something familiar and low-key. If you&#x27;re in the mood for something that drinks more like a dessert, the crafted kava options \u2014 Banana Pudding, La Nube Tres Leches, Dubai Chocolate Pistachio, Blue Razz Coconut, Strawberry Shortcake \u2014 are each $10 and built to be approachable even if you&#x27;ve never had kava before.</p>\n<p>For guests who want nothing botanical at all, the fruit drinks (Guava Lime, Watermelon Cucumber Lime, Jamaica Passionfruit) are $13 each and require no ID beyond walking in the door.</p>\n<p>Not sure what to order at 1 AM when your brain is running at half speed? Tell the person at the counter what you usually drink \u2014 creamy, fruity, or something bold \u2014 and they&#x27;ll point you somewhere useful. You don&#x27;t need to arrive with a plan.</p>\n<h2>Parking and Walking In After Midnight</h2>\n<p>Parking is free, on-site, and unlimited. The open lot at 770 S Military Trail is right there \u2014 no garage, no meters, no circling the block. If you&#x27;ve ever tried to find parking near a late-night spot in a busier part of West Palm Beach, this is a meaningful difference.</p>\n<p>The address is 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. If you previously visited the old Tribal location at 404 S Military Trail, note that the lounge has relocated \u2014 the new spot is still on Military Trail and easy to find with any navigation app.</p>\n<p>Walking in after midnight is the same as walking in at any other hour. There&#x27;s a bar-style counter, clear flavor tags on the menu, and staff who are used to helping people figure out what they want. No cover, no line. You walk up, ask a question if you have one, and order.</p>\n<p>If you&#x27;re coming from Lake Worth, Greenacres, Palm Springs, or Haverhill, Military Trail runs straight through all of those areas. Tribal sits in a part of West Palm Beach that&#x27;s genuinely convenient from the south end of the county, not just from downtown.</p>\n<h2>Who Late Night Is For, and the 21+ Rule</h2>\n<p>Late-night kava draws a wide range: service industry workers finishing a shift, anyone who just left a concert or event, couples looking for somewhere to sit that isn&#x27;t a bar, and the occasional person who simply does their best thinking after 11 PM and needs a place that accommodates that.</p>\n<p>Kava itself has no age restriction at Tribal \u2014 anyone can order a kava shell or a crafted kava drink. The fruit drinks with no botanicals are similarly open to all ages.</p>\n<p>Kratom is different. Every kratom product on the menu \u2014 brewed tea, crafted kratom drinks, punches, shots, and extracts \u2014 is for guests who are 21 or older with a valid ID. That&#x27;s a firm house rule. If you&#x27;re planning to order kratom tea late at night, bring your ID. If you&#x27;re bringing someone younger, they can still order from the kava and fruit drink menus without any issue.</p>\n<p>The staff will ask. It&#x27;s a quick check and then you&#x27;re on your way to whatever you ordered.</p>\n<p>If you&#x27;re new to either drink and want to get oriented before you show up, the <a href=\"https://www.thetribalkavalounge.com/new-here\" rel=\"noopener noreferrer\">new-here guide</a> walks through what to expect at the counter, how to pick a first order based on what you normally like to drink, and what the difference is between kava and kratom on the menu. Worth a two-minute read if you&#x27;ve never been.</p>\n<h2>Sources and local details</h2>\n<p><a href=\"https://thetribalkavalounge.com/visit\" rel=\"noopener noreferrer\">Visit Tribal Kava Lounge | Kava Lounge in West Palm Beach</a></p>\n<p><a href=\"https://thetribalkavalounge.com/menu\" rel=\"noopener noreferrer\">Menu | Kava Shells, Kratom Tea &amp; Crafted Drinks in West Palm Beach</a></p>\n<p><a href=\"https://thetribalkavalounge.com/new-here\" rel=\"noopener noreferrer\">Your First Visit to Tribal Kava Lounge | West Palm Beach</a></p>\n<p><strong>Responsible use:</strong> Kratom products are for adults 21+ only. Valid ID required. Products are not intended to diagnose, treat, cure, or prevent any disease. Do not mix kava or kratom with alcohol or other substances. If you are pregnant, nursing, taking medications, or have health concerns, speak with a qualified professional.</p>",
+  "sourceUrls": [
+    "https://thetribalkavalounge.com/visit",
+    "https://thetribalkavalounge.com/menu",
+    "https://thetribalkavalounge.com/new-here"
+  ],
+  "contentSha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c"
 }
 ];
 
