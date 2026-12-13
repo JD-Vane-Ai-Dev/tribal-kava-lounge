@@ -87,9 +87,13 @@ const dailyEntries = dailyPosts.map((post) => {
       || new Date(`${post.modified}T00:00:00Z`).toISOString().slice(0, 10) !== post.modified) {
     throw new Error(`Daily Kava ${post.slug} has an invalid modified date`);
   }
+  // A model-supplied seoTitle often already names the brand; never stack it twice.
+  const brand = 'Tribal Kava Lounge';
+  const seoTitle = String(post.seoTitle || post.title || '').replace(/\s+/g, ' ').trim();
+  const title = new RegExp(brand, 'i').test(seoTitle) ? seoTitle : `${seoTitle} | ${brand}`;
   return {
     path: `/the-daily-kava/${post.slug}`,
-    title: `${post.seoTitle} | Tribal Kava Lounge`,
+    title,
     description: post.metaDescription,
     lastmod: post.modified
   };
