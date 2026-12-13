@@ -699,10 +699,13 @@
       },
       "checked_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae",
       "content_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae",
-      "status": "staged",
+      "status": "published",
       "checked_at": "2026-12-13T20:57:01.937869+00:00",
       "staged_at": "2026-12-13T20:59:22.469781+00:00",
-      "staged_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae"
+      "staged_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae",
+      "published_at": "2026-12-13T21:00:12.780365+00:00",
+      "published_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae",
+      "published_url": "https://thetribalkavalounge.com/the-daily-kava/going-to-a-kava-bar-alone"
     }
   ]
 }
