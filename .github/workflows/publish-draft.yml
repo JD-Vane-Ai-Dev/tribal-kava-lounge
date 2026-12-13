@@ -91,7 +91,9 @@ jobs:
 
       - name: Install site dependencies
         if: steps.stage.outputs.requires_deploy == 'true'
-        run: npm ci --no-audit --no-fund
+        run: |
+          npm ci --no-audit --no-fund
+          npm --prefix api ci --no-audit --no-fund
 
       - name: Validate and build the exact staged site
         if: steps.stage.outputs.requires_deploy == 'true'
