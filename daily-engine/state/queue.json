@@ -600,24 +600,8 @@
       ],
       "compliance": {
         "pass": false,
-        "score": 0,
-        "summary": "HOLD: editorial-dash-or-hyphen",
+        "score": 50,
         "flags": [
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "['kratom', 'crafted-kratom', 'menu-guide', 'flavor"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "atom', 'crafted-kratom', 'menu-guide', 'flavor-choices', 'Wes"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "kratom', 'menu-guide', 'flavor-choices', 'West Palm Beach']"
-          },
           {
             "severity": "error",
             "rule": "writer-review-required",
@@ -625,32 +609,18 @@
           },
           {
             "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "['kratom', 'crafted-kratom', 'menu-guide', 'flavor"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "atom', 'crafted-kratom', 'menu-guide', 'flavor-choices', 'Wes"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "kratom', 'menu-guide', 'flavor-choices', 'West Palm Beach']"
-          },
-          {
-            "severity": "error",
             "rule": "editorial-alcohol-promotion",
             "match": "cocktails"
           }
         ],
-        "required_additions": []
+        "required_additions": [],
+        "summary": "HOLD: writer-review-required, editorial-alcohol-promotion"
       },
       "checked_sha256": "1f21650efad3a2dedafee33e03d62cf628336a2201ac5286a5db8a20144490af",
       "content_sha256": "1f21650efad3a2dedafee33e03d62cf628336a2201ac5286a5db8a20144490af",
       "status": "held",
-      "checked_at": "2026-12-13T21:53:59.330817+00:00",
-      "held_at": "2026-12-13T21:53:59.330817+00:00",
+      "checked_at": "2026-12-13T22:02:22.328169+00:00",
+      "held_at": "2026-12-13T22:02:22.328169+00:00",
       "hold_reason": "HOLD: editorial-dash-or-hyphen: editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, writer-review-required, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-alcohol-promotion"
     },
     {
@@ -662,27 +632,16 @@
         "https://thetribalkavalounge.com/new-here"
       ],
       "compliance": {
-        "pass": false,
-        "score": 50,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "bar', 'hours', 'kratom', 'non-alcoholic nightlife', 'parking"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "bar 2am west palm beach', 'non-alcoholic late night west palm"
-          }
-        ],
+        "pass": true,
+        "score": 100,
+        "flags": [],
         "required_additions": [],
-        "summary": "HOLD: editorial-dash-or-hyphen, editorial-dash-or-hyphen"
+        "summary": "PASS"
       },
       "checked_sha256": "ca14d9bb8b523f4b88aaa1154e2787e35db35a1027d30239c33b78ba9c0414bf",
       "content_sha256": "ca14d9bb8b523f4b88aaa1154e2787e35db35a1027d30239c33b78ba9c0414bf",
       "status": "published",
-      "checked_at": "2026-12-13T21:53:41.967544+00:00",
+      "checked_at": "2026-12-13T22:02:22.447033+00:00",
       "staged_at": "2026-12-13T18:23:45.134903+00:00",
       "staged_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
       "published_at": "2026-12-13T18:31:44.813399+00:00",
@@ -750,26 +709,21 @@
     },
     {
       "file": "drafts/friday-loteria-at-tribal-kava.md",
-      "source_urls": [],
+      "source_urls": [
+        "https://thetribalkavalounge.com/events/friday-loteria",
+        "https://thetribalkavalounge.com/events"
+      ],
       "compliance": {
-        "pass": false,
-        "score": 75,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "source-links-mismatch",
-            "match": "Queue and manuscript evidence must match"
-          }
-        ],
+        "pass": true,
+        "score": 100,
+        "flags": [],
         "required_additions": [],
-        "summary": "HOLD: source-links-mismatch"
+        "summary": "PASS"
       },
       "checked_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
       "content_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
-      "status": "held",
-      "checked_at": "2026-12-13T21:53:14.572660+00:00",
-      "held_at": "2026-12-13T21:53:59.330817+00:00",
-      "hold_reason": "HOLD: source-links-mismatch: source-links-mismatch"
+      "status": "passed",
+      "checked_at": "2026-12-13T22:02:22.355003+00:00"
     }
   ]
 }
