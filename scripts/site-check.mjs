@@ -133,7 +133,7 @@ for (const [route, type] of [['menu', 'Menu'], ['visit', 'LocalBusiness'], ['hom
 }
 
 const relocationRoute = '/tribal-kava-west-palm-beach';
-const relocationTitle = 'Tribal Kava Lounge Is Open — Now at 770 S Military Trail';
+const relocationTitle = 'Tribal Kava Lounge Is Open at 770 S Military Trail';
 const relocationDocument = await read(`dist${relocationRoute}/index.html`);
 const relocationBody = relocationDocument.split(`<div id="view-${relocationRoute.slice(1)}"`)[1].split('<!-- ================= NEARBY AREAS')[0];
 assert.ok(relocationDocument.includes(`<title>${relocationTitle}</title>`), 'relocation page must ship its factual title');

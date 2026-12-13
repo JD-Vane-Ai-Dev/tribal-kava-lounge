@@ -151,7 +151,7 @@ const detailPages = runInNewContext(`
   ${sourceBetween("const EVENT_TIME_ZONE =", "// AI Guide Knowledge Base Responses")}
   ${sourceBetween("function renderEventDetail(slug)", "function getDailyKavaSorted()")}
   // The server document remains true between builds; the browser adds the next date.
-  eventDatabase['two-dollar-tuesday'].eyebrow = 'Every Tuesday · 2–5 PM';
+  eventDatabase['two-dollar-tuesday'].eyebrow = 'Every Tuesday · 2, 5 PM';
   eventDatabase['friday-loteria'].eyebrow = 'Every Friday · 9 PM';
   const pages = [];
   for (const [slug, event] of Object.entries(eventDatabase)) {
@@ -348,11 +348,11 @@ botanical = botanical.replace('<!-- DAILY_ALL_GUIDES -->', allGuideItems);
 
 botanical = botanical
   .replace('<meta name="robots" content="noindex,nofollow">', '<meta name="robots" content="index,follow">')
-  .replace('<meta name="description" content="Design exploration for Tribal Kava Lounge, West Palm Beach. Not the current public homepage.">', '<meta name="description" content="Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Free parking, pool tables, open daily 8 AM–2 AM, first-timer friendly.">')
-  .replace('<title>Tribal Kava Lounge — Botanical Kava Bar Design</title>', '<title>Kava Bar in West Palm Beach | Tribal Kava Lounge</title>')
+  .replace('<meta name="description" content="Design exploration for Tribal Kava Lounge, West Palm Beach. Not the current public homepage.">', '<meta name="description" content="Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Free parking, pool tables, open daily 8 AM, 2 AM, first-timer friendly.">')
+  .replace('<title>Tribal Kava Lounge, Botanical Kava Bar Design</title>', '<title>Kava Bar in West Palm Beach | Tribal Kava Lounge</title>')
   .replace(/<div class="preview-ribbon">[\s\S]*?<\/div>\s*/, '')
   .replace('</head>', () => `\n<meta name="theme-color" content="#13251e">\n<meta name="google-site-verification" content="zXsp7qWCsUyKjaGf-yWfi92M_A_csa1mz6SO2WbTjP0">\n<meta name="msvalidate.01" content="988E2FE2A28E101485C326DA89BB091C">\n<link rel="canonical" href="https://thetribalkavalounge.com/">
-<link rel="alternate" type="application/rss+xml" title="The Daily Kava" href="/feed.xml">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Tribal Kava Lounge">\n<meta property="og:title" content="Kava Bar in West Palm Beach | Tribal Kava Lounge">\n<meta property="og:description" content="Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Open daily 8 AM–2 AM.">\n<meta property="og:url" content="https://thetribalkavalounge.com/">\n<meta property="og:image" content="https://thetribalkavalounge.com/images/tribal-community-game-night.webp">\n<meta name="twitter:card" content="summary_large_image">\n<script id="seo-json-ld" type="application/ld+json">${homeSchemaMatch[1]}</script>\n</head>`)
+<link rel="alternate" type="application/rss+xml" title="The Daily Kava" href="/feed.xml">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Tribal Kava Lounge">\n<meta property="og:title" content="Kava Bar in West Palm Beach | Tribal Kava Lounge">\n<meta property="og:description" content="Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Open daily 8 AM, 2 AM.">\n<meta property="og:url" content="https://thetribalkavalounge.com/">\n<meta property="og:image" content="https://thetribalkavalounge.com/images/tribal-community-game-night.webp">\n<meta name="twitter:card" content="summary_large_image">\n<script id="seo-json-ld" type="application/ld+json">${homeSchemaMatch[1]}</script>\n</head>`)
   .replace('</body></html>', '<script src="/site-config.js" defer></script>\n<script src="/analytics.js" defer></script>\n</body></html>');
 if (/preview only|design exploration|noindex|\/events\/venue|\$250/i.test(botanical)) {
   throw new Error('Botanical production homepage contains preview or venue-rental promotion');
@@ -367,7 +367,7 @@ const feedItems = [...dailyPosts].sort((a, b) => b.date.localeCompare(a.date)).m
 }).join('\n');
 await writeFile(path.join(output, 'feed.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>The Daily Kava — Tribal Kava Lounge</title><link>${origin}/the-daily-kava</link>
+<title>The Daily Kava, Tribal Kava Lounge</title><link>${origin}/the-daily-kava</link>
 <description>Local guides, lounge events, and first-visit answers from West Palm Beach.</description>
 <language>en-us</language><atom:link href="${origin}/feed.xml" rel="self" type="application/rss+xml"/>
 ${feedItems}</channel></rss>\n`);

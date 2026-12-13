@@ -6,7 +6,7 @@ const SITE_ORIGIN = (window.TRIBAL_SITE_CONFIG && window.TRIBAL_SITE_CONFIG.cano
 const seoDatabase = {
     'home': {
         title: 'Kava Bar in West Palm Beach | Tribal Kava Lounge',
-        description: 'Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Free parking, pool tables, open daily 8 AM–2 AM, first-timer friendly.',
+        description: 'Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Free parking, pool tables, open daily 8 AM, 2 AM, first-timer friendly.',
         h1: 'A kava bar in West Palm Beach',
         slug: '/',
         schema: {
@@ -67,7 +67,7 @@ const seoDatabase = {
                 {
                     "@type": "MenuSection",
                     "name": "Kava Shells",
-                    "description": "Traditional kava shells: single $6, double $9, triple $13, and K.O. shell $10. $2 Tuesdays: single shells $2 from 2:00 PM–5:00 PM."
+                    "description": "Traditional kava shells: single $6, double $9, triple $13, and K.O. shell $10. $2 Tuesdays: single shells $2 from 2:00 PM, 5:00 PM."
                 },
                 {
                     "@type": "MenuSection",
@@ -92,7 +92,7 @@ const seoDatabase = {
                 {
                     "@type": "MenuSection",
                     "name": "Kratom Extracts",
-                    "description": "Kratom Punch: 16 oz $15 or 24 oz $20. Kratom extract boost +$5. Adult-use extract options $15–25. 21+ only. Valid ID required."
+                    "description": "Kratom Punch: 16 oz $15 or 24 oz $20. Kratom extract boost +$5. Adult-use extract options $15, 25. 21+ only. Valid ID required."
                 },
                 {
                     "@type": "MenuSection",
@@ -220,7 +220,7 @@ const seoDatabase = {
     },
     'visit': {
         title: 'Visit Tribal Kava Lounge | Kava Lounge in West Palm Beach',
-        description: 'Visit Tribal Kava Lounge in West Palm Beach — free Wi‑Fi, first drink free, unlimited free parking, pool tables, and multiple seating sections. Hours, Unit A1 location, and first-time tips.',
+        description: 'Visit Tribal Kava Lounge in West Palm Beach, free Wi‑Fi, first drink free, unlimited free parking, pool tables, and multiple seating sections. Hours, Unit A1 location, and first-time tips.',
         h1: 'Visit Our Kava Lounge in West Palm Beach',
         slug: '/visit',
         schema: {
@@ -250,9 +250,9 @@ const seoDatabase = {
         }
     },
     'tribal-kava-west-palm-beach': {
-        title: 'Tribal Kava Lounge Is Open — Now at 770 S Military Trail',
+        title: 'Tribal Kava Lounge Is Open at 770 S Military Trail',
         description: 'Tribal Kava Bar relocated from 404 S Military Trail. Tribal Kava Lounge is open at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. Get directions, menu, and contact details.',
-        h1: 'Tribal Kava Lounge Is Open — Now at 770 S Military Trail',
+        h1: 'Tribal Kava Lounge Is Open at 770 S Military Trail',
         slug: '/tribal-kava-west-palm-beach',
         schema: {
             '@context': 'https://schema.org',
@@ -261,7 +261,7 @@ const seoDatabase = {
                     '@type': 'WebPage',
                     '@id': `${SITE_ORIGIN}/tribal-kava-west-palm-beach#page`,
                     url: `${SITE_ORIGIN}/tribal-kava-west-palm-beach`,
-                    name: 'Tribal Kava Lounge Is Open — Now at 770 S Military Trail',
+                    name: 'Tribal Kava Lounge Is Open at 770 S Military Trail',
                     description: 'Tribal Kava Bar relocated from 404 S Military Trail and continues operating as Tribal Kava Lounge at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415.',
                     about: { '@id': `${SITE_ORIGIN}/#lounge` },
                     publisher: { '@id': `${SITE_ORIGIN}/#lounge` }
@@ -319,7 +319,7 @@ const seoDatabase = {
     },
     'kava-bars-west-palm-beach': {
         title: 'Kava Bars in West Palm Beach | Tribal Kava Lounge',
-        description: 'Comparing kava bars in West Palm Beach? Hours, prices, parking and what to expect at Tribal — 770 S Military Trail, open daily 8 AM–2 AM.',
+        description: 'Comparing kava bars in West Palm Beach? Hours, prices, parking and what to expect at Tribal, 770 S Military Trail, open daily 8 AM, 2 AM.',
         h1: 'Kava bars in West Palm Beach',
         slug: '/kava-bars-west-palm-beach',
         schema: {
@@ -377,7 +377,7 @@ const seoDatabase = {
                             name: 'What are the hours at Tribal Kava Lounge?',
                             acceptedAnswer: {
                                 '@type': 'Answer',
-                                text: 'Open daily from 8 AM to 2 AM the following morning. $2 Tuesday kava shells run 2–5 PM. Friday Lotería starts at 9 PM.'
+                                text: 'Open daily from 8 AM to 2 AM the following morning. $2 Tuesday kava shells run 2, 5 PM. Friday Lotería starts at 9 PM.'
                             }
                         }
                     ]
@@ -416,14 +416,14 @@ const seoDatabase = {
 
     'what-is-kava': {
         title: 'What Is Kava? Beginner Guide to Kava Drinks | Tribal Kava Lounge',
-        description: 'What is kava? Learn culture, preparation, and flavor — plus how Tribal Kava Lounge serves kava shells and dessert-style crafted kava drinks in West Palm Beach.',
+        description: 'What is kava? Learn culture, preparation, and flavor, plus how Tribal Kava Lounge serves kava shells and dessert-style crafted kava drinks in West Palm Beach.',
         h1: 'What Is Kava?',
         slug: '/what-is-kava',
         schema: {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "What Is Kava?",
-            "description": "Beginner guide to kava drinks — culture, preparation, and flavor at Tribal Kava Lounge in West Palm Beach.",
+            "description": "Beginner guide to kava drinks, culture, preparation, and flavor at Tribal Kava Lounge in West Palm Beach.",
             "mainEntityOfPage": `${SITE_ORIGIN}/what-is-kava`,
             "author": { "@type": "Organization", "name": "Tribal Kava Lounge" },
             "publisher": { "@type": "Organization", "name": "Tribal Kava Lounge", "telephone": "+1-561-355-0561" }
@@ -446,7 +446,7 @@ const seoDatabase = {
     },
     'plan-your-visit': {
         title: 'Plan Your Visit | Tribal Kava Lounge West Palm Beach',
-        description: 'Plan your visit to Tribal Kava Lounge — hours, free parking, Unit A1 address, first-timer tips, groups, and weekly events in West Palm Beach.',
+        description: 'Plan your visit to Tribal Kava Lounge, hours, free parking, Unit A1 address, first-timer tips, groups, and weekly events in West Palm Beach.',
         h1: 'Plan Your Visit',
         slug: '/plan-your-visit',
         schema: {
@@ -470,7 +470,7 @@ const seoDatabase = {
     },
     'press': {
         title: 'Press & Social Proof | Tribal Kava Lounge',
-        description: 'Press, reviews, and social proof for Tribal Kava Lounge — West Palm Beach non-alcoholic botanical lounge.',
+        description: 'Press, reviews, and social proof for Tribal Kava Lounge, West Palm Beach non-alcoholic botanical lounge.',
         h1: 'Press & Social Proof',
         slug: '/press',
         schema: {
@@ -583,7 +583,7 @@ const nextFridayLoteria = nextWeeklyOccurrence(5, 21);
 const eventDatabase = {
     'two-dollar-tuesday': {
         seoKey: 'event-two-dollar-tuesday',
-        eyebrow: `Next Tuesday: ${nextTuesdaySpecial.label} · 2–5 PM`,
+        eyebrow: `Next Tuesday: ${nextTuesdaySpecial.label} · 2, 5 PM`,
         title: '$2 Tuesday Kava Shells',
         intro: 'Single kava shells are $2 every Tuesday from 2:00 PM to 5:00 PM at Tribal Kava Lounge in West Palm Beach.',
         detail: 'No ticket and no mystery fine print. Stop in during the window, order a single traditional kava shell, and ask the team if it is your first visit.',
@@ -685,7 +685,7 @@ const eventDatabase = {
         eyebrow: 'Rotating game night · next date on Instagram',
         title: 'Mario Kart & Game Nights',
         intro: 'Tribal has hosted real Mario Kart nights with Connor Taliaferro; the next tournament date is announced by @TribalKavaLounge.',
-        detail: 'The first verified Mario Kart night ran August 15 at 9 PM, followed by another tournament on August 27. The official recap below shows the actual bar and community—not a staged stock photo. Check Instagram for the next race before making a special trip.',
+        detail: 'The first verified Mario Kart night ran August 15 at 9 PM, followed by another tournament on August 27. The official recap below shows the actual bar and community, not a staged stock photo. Check Instagram for the next race before making a special trip.',
         sourceLabel: 'See the official Mario Kart recap',
         sourceUrl: 'https://www.instagram.com/tribalkavalounge/p/DcMhfR2kY2X/',
         embedUrl: 'https://www.instagram.com/p/DcMhfR2kY2X/embed/captioned/',
@@ -760,7 +760,7 @@ const eventDatabase = {
 
 function hydrateRecurringEventDates() {
     document.querySelectorAll('[data-next-tuesday]').forEach((node) => {
-        node.textContent = `Next: ${nextTuesdaySpecial.label} · 2–5 PM`;
+        node.textContent = `Next: ${nextTuesdaySpecial.label} · 2, 5 PM`;
     });
     document.querySelectorAll('[data-next-loteria]').forEach((node) => {
         node.textContent = `Next: ${nextFridayLoteria.label} · 9 PM`;
@@ -773,7 +773,7 @@ const nearbyAreaDatabase = {
         areaName: 'West Palm Beach',
         eyebrow: 'Our one and only location · West Palm Beach',
         title: 'Kava Lounge in West Palm Beach',
-        intro: 'Tribal Kava Lounge is physically located at 770 S Military Trail, Unit A1 in West Palm Beach—not a directory listing or a second location.',
+        intro: 'Tribal Kava Lounge is physically located at 770 S Military Trail, Unit A1 in West Palm Beach, not a directory listing or a second location.',
         description: 'Visit Tribal Kava Lounge at 770 S Military Trail, Unit A1 in West Palm Beach for kava shells, brewed tea, crafted drinks, events, free parking, and late-night lounge hours.',
         origin: 'West Palm Beach, FL',
         visitTitle: 'Come for a first sip or stay for the room',
@@ -798,7 +798,7 @@ const nearbyAreaDatabase = {
         visitTitle: 'A useful stop when the group wants different things',
         visitCopy: 'One person can try a shell, another can choose a fruit drink without kava or kratom, and the first-timer can use the drink finder before reaching the counter. Pool tables, Wi-Fi, and multiple seating sections make a longer visit easy.',
         planTitle: 'Before leaving Lake Worth',
-        planCopy: 'Open the live route so traffic and your exact starting point are accounted for. The destination should read 770 S Military Trail, Unit A1, West Palm Beach—not the retired South Military Trail address.',
+        planCopy: 'Open the live route so traffic and your exact starting point are accounted for. The destination should read 770 S Military Trail, Unit A1, West Palm Beach, not the retired South Military Trail address.',
         localTitle: 'Late-night option without alcohol',
         localCopy: 'The lounge is open daily until 2 AM. Kava, brewed tea, crafted drinks, and fruit drinks are non-alcoholic; kratom is 21+ with valid ID.',
         faq: [
@@ -819,7 +819,7 @@ const nearbyAreaDatabase = {
         planTitle: 'Before leaving Greenacres',
         planCopy: 'Use the route button for current navigation to Unit A1. When you arrive, use the open-lot parking and look for the Tribal Kava Lounge entrance rather than an old online address.',
         localTitle: 'Events worth checking first',
-        localCopy: 'Friday Lotería with Tony runs at 9 PM, Tuesday single shells are $2 from 2–5 PM, and karaoke, games, poker, and art nights rotate. Check each event page before making a special trip.',
+        localCopy: 'Friday Lotería with Tony runs at 9 PM, Tuesday single shells are $2 from 2, 5 PM, and karaoke, games, poker, and art nights rotate. Check each event page before making a special trip.',
         faq: [
             ['Is Tribal Kava Lounge located in Greenacres?', 'No. Tribal is located at 770 S Military Trail, Unit A1 in West Palm Beach and welcomes guests from Greenacres.'],
             ['Where can I confirm events before leaving Greenacres?', 'Use the Events page for shareable details and the linked official Instagram posts for the latest rotating dates.']
@@ -892,14 +892,14 @@ const aiKnowledgeBase = {
     // Knowledge keys
     'what is kava': "Kava is a traditional plant-based beverage made from the root of the kava plant (Piper methysticum), historically native to the Pacific Islands. Traditionally, kava is ground and strained with water, leaving an earthy taste. At Tribal Kava Lounge, we serve traditional shells and dessert-inspired crafted kava drinks like Banana Pudding to make a first order approachable.",
     'what is kratom': "Kratom is a botanical beverage made from the leaves of the Mitragyna speciosa tree, native to Southeast Asia. We serve red, white, and green leaf brewed tea, fruit-forward crafted drinks like Mango Chili Lime, compact shots, and adult-use extracts. All kratom products are strictly for adults 21+ only. Valid ID is required.",
-    'do you have kratom extracts or shots': "Yes — we carry brewed kratom tea, crafted kratom drinks, kratom shots, and adult-use kratom extracts. All kratom products are for adults 21+ with valid ID. For extracts, please ask our team in person before ordering.",
-    'kratom tea strains': "Yes — our **kratom tea** menu includes **red, white, and green** leaf styles, brewed traditional-style. All kratom tea is **21+ only** with valid ID. Ask our team which style fits the flavor profile you want.",
-    'two dollar tuesday': "Yes — **$2 Tuesdays!** Single shells are **$2 from 2:00 PM–5:00 PM** every Tuesday. Come through and grab a shell.",
-    'menu prices': "Here are our current in-lounge prices: **Kava shells:** single $6, double $9, triple $13, K.O. $10 · **Brewed kratom tea:** small $6.50 or large 16 oz $8.75 · **Kratom Punch:** 16 oz $15 or 24 oz $20 · **Kratom extract boost +$5** · **Crafted kava $10** · **Crafted kratom drinks $14** · **Kava or kratom shots $6** · **Kratom extracts $15–25** · **Fruit drinks $13**. Plus **$2 Tuesdays** — single shells $2 from 2–5 PM. Kratom is 21+ only.",
-    'weekly events': "Weekly lineup: **Tuesday** = $2 single shells (2–5 PM) · recurring **Karaoke** nights · **Friday** = Lotería at 9 PM, hosted by Tony with $1 boards. Mario Kart, poker, Art Club, and Sip & Paint rotate in; check Instagram for the next date.",
-    'karaoke': "Yes — Tribal hosts recurring Karaoke nights. Check **@TribalKavaLounge** on Instagram for the next confirmed start time.",
+    'do you have kratom extracts or shots': "Yes, we carry brewed kratom tea, crafted kratom drinks, kratom shots, and adult-use kratom extracts. All kratom products are for adults 21+ with valid ID. For extracts, please ask our team in person before ordering.",
+    'kratom tea strains': "Yes, our **kratom tea** menu includes **red, white, and green** leaf styles, brewed traditional-style. All kratom tea is **21+ only** with valid ID. Ask our team which style fits the flavor profile you want.",
+    'two dollar tuesday': "Yes, **$2 Tuesdays!** Single shells are **$2 from 2:00 PM, 5:00 PM** every Tuesday. Come through and grab a shell.",
+    'menu prices': "Here are our current in-lounge prices: **Kava shells:** single $6, double $9, triple $13, K.O. $10 · **Brewed kratom tea:** small $6.50 or large 16 oz $8.75 · **Kratom Punch:** 16 oz $15 or 24 oz $20 · **Kratom extract boost +$5** · **Crafted kava $10** · **Crafted kratom drinks $14** · **Kava or kratom shots $6** · **Kratom extracts $15, 25** · **Fruit drinks $13**. Plus **$2 Tuesdays**, single shells $2 from 2, 5 PM. Kratom is 21+ only.",
+    'weekly events': "Weekly lineup: **Tuesday** = $2 single shells (2, 5 PM) · recurring **Karaoke** nights · **Friday** = Lotería at 9 PM, hosted by Tony with $1 boards. Mario Kart, poker, Art Club, and Sip & Paint rotate in; check Instagram for the next date.",
+    'karaoke': "Yes, Tribal hosts recurring Karaoke nights. Check **@TribalKavaLounge** on Instagram for the next confirmed start time.",
     'pool tournament': "We have pool tables, but there is no current recurring tournament time published. Check @TribalKavaLounge on Instagram for the next scheduled game or tournament night.",
-    'loteria': "Yes — Tony hosts **Lotería every Friday at 9 PM**. Boards are $1 each.",
+    'loteria': "Yes, Tony hosts **Lotería every Friday at 9 PM**. Boards are $1 each.",
     'online ordering': "Online ordering is live through DoorDash from the Order Online buttons on this site. Digital gift cards are still coming soon. You can also visit us at 770 S Military Trail, Unit A1, West Palm Beach.",
     'does kava get you drunk': "Kava is not alcohol, so it does not get you drunk like beer, wine, or liquor. It is a traditional botanical beverage made from kava root. Some people may feel different after drinking kava, so we treat it as a responsible-use beverage. Do not mix it with alcohol or other substances.",
     'is kratom alcohol': "No, kratom is not alcohol. It is a botanical tea brewed from tree leaves. However, it should be treated as a responsible-use botanical beverage. Do not mix it with alcohol or other substances.",
@@ -913,18 +913,18 @@ const aiKnowledgeBase = {
     'what is beginner friendly': "For a sweet first kava drink, try *Banana Pudding* or *La Nube Tres Leches*. If you want no kava or kratom, *Guava Lime* is an easy fruit-forward choice. Our team can also walk you through a traditional single shell.",
     'difference between kava and kratom': "Kava and Kratom come from different botanical sources. **Kava** is made from the root of a shrub and has a long history of traditional social use in the Pacific Islands. **Kratom** is brewed from the leaves of a tropical tree native to Southeast Asia and is served as a botanical tea. Kava is available to adults, while Kratom is strictly 21+ only.",
     'do you have drinks without kava or kratom': "Yes! Our fruit drinks include *Guava Lime*, *Watermelon Cucumber Lime*, and *Jamaica Passionfruit*. They contain no kava or kratom.",
-    'where are you located': "We are located at **770 S Military Trail, Unit A1, West Palm Beach, FL 33415** — an easy drive from Lake Worth, Greenacres, Palm Springs, and Haverhill. Free open-lot parking with unlimited spaces. Stop by and vibe!",
-    'what are your hours': "We are open **every day, 8:00 AM–2:00 AM the following morning**.",
-    'parking': "Yes — **unlimited free parking** in the open lot right at the lounge. Pull in, park, and come find Unit A1.",
+    'where are you located': "We are located at **770 S Military Trail, Unit A1, West Palm Beach, FL 33415**, an easy drive from Lake Worth, Greenacres, Palm Springs, and Haverhill. Free open-lot parking with unlimited spaces. Stop by and vibe!",
+    'what are your hours': "We are open **every day, 8:00 AM, 2:00 AM the following morning**.",
+    'parking': "Yes, **unlimited free parking** in the open lot right at the lounge. Pull in, park, and come find Unit A1.",
     'amenities': "We've got **free Wi‑Fi**, **first drink free** (ask our team when you arrive), **unlimited free parking**, **pool tables**, and **multiple seating sections**. A **smoke shop is coming soon**.",
-    'wifi': "Yes — **free Wi‑Fi** is available. Perfect for study sessions, remote work, or hanging out. We also have multiple seating sections and pool tables.",
-    'first drink free': "Yes — your **first drink is free**. Ask our team when you arrive and they'll hook you up.",
-    'pool tables': "Yes — we have **pool tables** so you can shoot a game while you sip.",
+    'wifi': "Yes, **free Wi‑Fi** is available. Perfect for study sessions, remote work, or hanging out. We also have multiple seating sections and pool tables.",
+    'first drink free': "Yes, your **first drink is free**. Ask our team when you arrive and they'll hook you up.",
+    'pool tables': "Yes, we have **pool tables** so you can shoot a game while you sip.",
     'smoke shop': "A **smoke shop is coming soon** at Tribal Kava Lounge. Follow **@TribalKavaLounge** on Instagram for the drop.",
     'how do i contact you': "Call us at **(561) 355-0561**, email **Join@TribalKavaLounge.Co**, follow **@TribalKavaLounge** on Instagram, or visit **TribalKavaLounge.com**. We're at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415.",
-    'do you have events': "Yes! We have **$2 Tuesday shells** from 2–5 PM, recurring **Karaoke**, and **Friday Lotería at 9 PM** hosted by Tony. Game nights, poker, Art Club, and Sip & Paint rotate in — check the Events page and Instagram for current dates.",
+    'do you have events': "Yes! We have **$2 Tuesday shells** from 2, 5 PM, recurring **Karaoke**, and **Friday Lotería at 9 PM** hosted by Tony. Game nights, poker, Art Club, and Sip & Paint rotate in, check the Events page and Instagram for current dates.",
     'can i bring friends who have never tried it': "Absolutely! Tribal Kava Lounge is built for first-timers. We serve non-botanical options like fruit drinks, and our team is happy to answer questions at the bar to make everyone feel comfortable.",
-    'the daily kava': "Yes — **The Daily Kava** is our blog: beginner guides, lounge stories, and West Palm Beach life with a little humor. Read it on the site under **The Daily Kava**.",
+    'the daily kava': "Yes, **The Daily Kava** is our blog: beginner guides, lounge stories, and West Palm Beach life with a little humor. Read it on the site under **The Daily Kava**.",
 };
 
 // Medical trigger word list to enforce guardrails
@@ -1166,7 +1166,7 @@ function renderNearbyArea(slug) {
                 <p class="menu-eyebrow">Plan the visit</p>
                 <h2>Open late. Park free.</h2>
                 <dl>
-                    <div><dt>Every day</dt><dd>8 AM–2 AM</dd></div>
+                    <div><dt>Every day</dt><dd>8 AM, 2 AM</dd></div>
                     <div><dt>Parking</dt><dd>Open lot · free</dd></div>
                     <div><dt>Kratom</dt><dd>21+ · valid ID</dd></div>
                 </dl>
@@ -1604,7 +1604,7 @@ function updateBusinessStatus() {
     }).formatToParts(new Date());
     const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
     const minutes = (Number(values.hour) * 60) + Number(values.minute);
-    // The previous day's 8 AM–2 AM opening spans midnight every day.
+    // The previous day's 8 AM, 2 AM opening spans midnight every day.
     // At 2:00 AM exactly, the lounge closes until the 8 AM opening.
     const lateSpill = minutes < 120;
     const daytimeOpen = minutes >= 480;
@@ -1750,7 +1750,7 @@ async function refreshSocialProof() {
 
 // Event Listeners Initialization
 document.addEventListener('DOMContentLoaded', () => {
-    // Router Init — path-based + intercept in-app links
+    // Router Init, path-based + intercept in-app links
     window.addEventListener('popstate', handleRoute);
     document.addEventListener('click', (e) => {
         const a = e.target.closest('a[href]');
