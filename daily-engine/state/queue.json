@@ -884,10 +884,13 @@
       },
       "checked_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
       "content_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
-      "status": "staged",
+      "status": "published",
       "checked_at": "2026-12-13T18:20:40.918235+00:00",
       "staged_at": "2026-12-13T18:23:45.134903+00:00",
-      "staged_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c"
+      "staged_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
+      "published_at": "2026-12-13T18:31:44.813399+00:00",
+      "published_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
+      "published_url": "https://thetribalkavalounge.com/the-daily-kava/late-night-kava-west-palm-beach"
     }
   ]
 }
