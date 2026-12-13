@@ -209,7 +209,7 @@ async function save(o){var r=await api("save",Object.assign({action:"save"},o));
 function draftEmail(lead,confirmed){
  var email=lead.email||((lead.contact||"").match(/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/)||[])[0];
  if(!email){status("Add the customer's email to this inquiry first.",true);return;}
- var subject=confirmed?"Tribal Private Events — booking confirmation":"Tribal Private Events — your quote";
+ var subject=confirmed?"Tribal Private Events, booking confirmation":"Tribal Private Events, your quote";
  var message=confirmed?
  ("Hello "+lead.name+",\n\nYour event has been confirmed by Tribal Private Events.\nDate: "+lead.date+"\nStart: "+lead.startTime+" (Eastern)\nDuration: "+(lead.duration||"Please confirm")+"\nGuests: "+(lead.guests||"As agreed")+"\nQuoted total: $"+lead.quoteAmount+"\n\nThank you,\nTribal Kava Lounge"):
  ("Hello "+lead.name+",\n\nThank you for your Tribal Private Events inquiry.\nRequested date: "+(lead.date||"To be confirmed")+"\nRequested time: "+(lead.startTime||"To be confirmed")+"\nGuests: "+(lead.guests||"To be confirmed")+"\nProposed quote: "+(lead.quoteAmount?"$"+lead.quoteAmount:"Pending staff review")+"\nProposed deposit: "+(lead.depositAmount?"$"+lead.depositAmount:"To be confirmed")+
@@ -226,7 +226,7 @@ function calendarUrl(lead){
  var end=new Date(d.getTime()+hours*3600000);
  var stamp=function(x){return x.toISOString().replace(/[-:]/g,"").slice(0,15);};
  var dates=stamp(d)+"/"+stamp(end);
- var params=new URLSearchParams({action:"TEMPLATE",text:"Tribal Private Events — "+(lead.eventType||"confirmed event"),
+ var params=new URLSearchParams({action:"TEMPLATE",text:"Tribal Private Events, "+(lead.eventType||"confirmed event"),
   dates:dates,ctz:"America/New_York",details:"Confirmed event. "+(lead.guests||"")+" guests. Studio reference "+lead.id,
   location:"770 S Military Trail Unit A1, West Palm Beach, FL 33415"});
  return "https://calendar.google.com/calendar/render?"+params.toString();
