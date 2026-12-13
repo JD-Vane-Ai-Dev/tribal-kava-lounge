@@ -722,10 +722,13 @@
       },
       "checked_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
       "content_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
-      "status": "staged",
+      "status": "published",
       "checked_at": "2026-12-13T22:02:22.355003+00:00",
       "staged_at": "2026-12-13T22:02:55.888138+00:00",
-      "staged_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58"
+      "staged_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
+      "published_at": "2026-12-13T22:03:52.784489+00:00",
+      "published_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
+      "published_url": "https://thetribalkavalounge.com/the-daily-kava/friday-loteria-at-tribal-kava"
     }
   ]
 }
