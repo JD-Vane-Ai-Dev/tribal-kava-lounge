@@ -520,102 +520,6 @@
       "content_sha256": "3a25a4999f5b17ab81b3b5e9c890fc1d6367e23f8647b96b55a036711267f519"
     },
     {
-      "file": "drafts/kratom-menu-group-chat-humor.md",
-      "created_at": "2026-09-14T21:38:59.113041+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/menu",
-        "https://www.thetribalkavalounge.com/new-here"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 50,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-unrelated-topic",
-            "match": "The friend who asks what is in everybody’s drink"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required, editorial-unrelated-topic"
-      },
-      "checked_at": "2026-10-03T11:01:05.266481+00:00",
-      "checked_sha256": "3e9b51e59d671187007535636e888c588c67608b8a1385b776566e71f3913f3b",
-      "content_sha256": "3e9b51e59d671187007535636e888c588c67608b8a1385b776566e71f3913f3b",
-      "status": "held",
-      "held_at": "2026-10-03T11:01:05.266481+00:00",
-      "hold_reason": "HOLD: writer-review-required, editorial-unrelated-topic: writer-review-required, editorial-unrelated-topic"
-    },
-    {
-      "file": "drafts/going-to-a-kava-bar-alone.md",
-      "created_at": "2026-09-15T11:01:14.221419+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/visit",
-        "https://www.thetribalkavalounge.com/new-here"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 75,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required"
-      },
-      "checked_at": "2026-10-03T11:01:05.266481+00:00",
-      "checked_sha256": "97e9e2ac21a29ed234d8f3d53014068bccfcc2c247915b65cdf50fd847a921ed",
-      "content_sha256": "97e9e2ac21a29ed234d8f3d53014068bccfcc2c247915b65cdf50fd847a921ed",
-      "status": "held",
-      "held_at": "2026-10-03T11:01:05.266481+00:00",
-      "hold_reason": "HOLD: writer-review-required: writer-review-required"
-    },
-    {
-      "file": "drafts/friday-loteria-at-tribal-kava.md",
-      "created_at": "2026-09-16T11:01:15.237888+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/events/friday-loteria",
-        "https://www.thetribalkavalounge.com/events"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 25,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-legal-or-political-coverage",
-            "match": "bill"
-          },
-          {
-            "severity": "error",
-            "rule": "missing-internal-links",
-            "match": "Link relevant learning and visit/menu pages"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required, editorial-legal-or-political-coverage, missing-internal-links"
-      },
-      "checked_at": "2026-10-03T11:01:05.266481+00:00",
-      "checked_sha256": "e6f58508cfb3007aab4d3dfd04ff5f77bcd2c6c9185d3a30fbee56026bcfafbc",
-      "content_sha256": "e6f58508cfb3007aab4d3dfd04ff5f77bcd2c6c9185d3a30fbee56026bcfafbc",
-      "status": "held",
-      "held_at": "2026-10-03T11:01:05.266481+00:00",
-      "hold_reason": "HOLD: writer-review-required, editorial-legal-or-political-coverage, missing-internal-links: writer-review-required, editorial-legal-or-political-coverage, missing-internal-links"
-    },
-    {
       "file": "drafts/parking-hours-tribal-kava-west-palm-beach.md",
       "created_at": "2026-09-18T17:11:44.210237+00:00",
       "source_urls": [
@@ -640,60 +544,6 @@
       "published_url": "https://www.thetribalkavalounge.com/the-daily-kava/parking-hours-tribal-kava-west-palm-beach"
     },
     {
-      "file": "drafts/traditional-kava-shell-sizes-tribal.md",
-      "created_at": "2026-09-19T11:03:52.387811+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/menu",
-        "https://www.thetribalkavalounge.com/what-is-kava"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 75,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required"
-      },
-      "checked_at": "2026-10-03T11:01:05.266481+00:00",
-      "checked_sha256": "44c154fd401421b65325151db2b1d6f9d2316393152e597b274c95804ad71da0",
-      "content_sha256": "44c154fd401421b65325151db2b1d6f9d2316393152e597b274c95804ad71da0",
-      "status": "held",
-      "held_at": "2026-10-03T11:01:05.266481+00:00",
-      "hold_reason": "HOLD: writer-review-required: writer-review-required"
-    },
-    {
-      "file": "drafts/hot-iced-kratom-tea-pickup-options.md",
-      "created_at": "2026-10-05T15:59:55.728089+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/menu",
-        "https://www.thetribalkavalounge.com/new-here"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 75,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required"
-      },
-      "checked_sha256": "a7d4930821770c1a06de0a32d9757b9baa18e993da6962fc614907ccb57cbe98",
-      "content_sha256": "a7d4930821770c1a06de0a32d9757b9baa18e993da6962fc614907ccb57cbe98",
-      "status": "held",
-      "checked_at": "2026-10-05T15:59:55.741055+00:00",
-      "held_at": "2026-10-05T16:00:31.781866+00:00",
-      "hold_reason": "HOLD: writer-review-required: writer-review-required"
-    },
-    {
       "file": "drafts/kava-pickup-syrup-flavor-choices.md",
       "created_at": "2026-10-06T11:03:15.461079+00:00",
       "source_urls": [
@@ -716,34 +566,6 @@
       "published_at": "2026-10-06T11:04:53.783691+00:00",
       "published_sha256": "833607af44c705b9d079a974494bf5b002a11113296938e7f013a46f283dc1b9",
       "published_url": "https://www.thetribalkavalounge.com/the-daily-kava/kava-pickup-syrup-flavor-choices"
-    },
-    {
-      "file": "drafts/mario-kart-kava-lounge-join-or-watch.md",
-      "created_at": "2026-10-07T11:04:01.612711+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/events",
-        "https://www.thetribalkavalounge.com/visit",
-        "https://www.thetribalkavalounge.com/menu"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 75,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required"
-      },
-      "checked_sha256": "bcb3ceca99f19cc7e0eaef0ba22c51156f222e73e90cb03e4f7485fa1f490a35",
-      "content_sha256": "bcb3ceca99f19cc7e0eaef0ba22c51156f222e73e90cb03e4f7485fa1f490a35",
-      "status": "held",
-      "checked_at": "2026-10-07T11:04:01.632378+00:00",
-      "held_at": "2026-10-07T11:04:52.624925+00:00",
-      "hold_reason": "HOLD: writer-review-required: writer-review-required"
     },
     {
       "file": "drafts/pool-tables-kava-lounge-hang.md",
@@ -802,72 +624,6 @@
       "hold_reason": "HOLD: writer-review-required, editorial-alcohol-promotion: writer-review-required, editorial-alcohol-promotion"
     },
     {
-      "file": "drafts/kava-lounge-karaoke-first-song.md",
-      "created_at": "2026-10-10T11:00:56.637652+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/events",
-        "https://www.thetribalkavalounge.com/visit",
-        "https://www.thetribalkavalounge.com/menu"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 50,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-negative-or-scare-coverage",
-            "match": "harm"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required, editorial-negative-or-scare-coverage"
-      },
-      "checked_sha256": "4978f747e18ac6dce2d9fdd07fd00bdbb8e8fe825370c1ee611757d1f69f7066",
-      "content_sha256": "4978f747e18ac6dce2d9fdd07fd00bdbb8e8fe825370c1ee611757d1f69f7066",
-      "status": "held",
-      "checked_at": "2026-10-10T11:00:56.655427+00:00",
-      "held_at": "2026-10-10T11:01:33.891428+00:00",
-      "hold_reason": "HOLD: writer-review-required, editorial-negative-or-scare-coverage: writer-review-required, editorial-negative-or-scare-coverage"
-    },
-    {
-      "file": "drafts/kava-lounge-art-club-project-night.md",
-      "created_at": "2026-10-11T11:03:19.884078+00:00",
-      "source_urls": [
-        "https://www.thetribalkavalounge.com/events",
-        "https://www.thetribalkavalounge.com/visit",
-        "https://www.thetribalkavalounge.com/menu"
-      ],
-      "compliance": {
-        "pass": false,
-        "score": 50,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "writer-review-required",
-            "match": "Exact current article must pass the grounded writer review"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-legal-or-political-coverage",
-            "match": "policy"
-          }
-        ],
-        "required_additions": [],
-        "summary": "HOLD: writer-review-required, editorial-legal-or-political-coverage"
-      },
-      "checked_sha256": "02883998243281879ae812b2b8757c2f6ae06c5b0ceedf96a1ef9f8c75730d84",
-      "content_sha256": "02883998243281879ae812b2b8757c2f6ae06c5b0ceedf96a1ef9f8c75730d84",
-      "status": "held",
-      "checked_at": "2026-10-11T11:03:19.897697+00:00",
-      "held_at": "2026-10-11T11:03:51.346121+00:00",
-      "hold_reason": "HOLD: writer-review-required, editorial-legal-or-political-coverage: writer-review-required, editorial-legal-or-political-coverage"
-    },
-    {
       "file": "drafts/late-night-kava-west-palm-beach.md",
       "created_at": "2026-12-13T18:20:40.896309+00:00",
       "source_urls": [
@@ -891,6 +647,58 @@
       "published_at": "2026-12-13T18:31:44.813399+00:00",
       "published_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
       "published_url": "https://thetribalkavalounge.com/the-daily-kava/late-night-kava-west-palm-beach"
+    },
+    {
+      "file": "drafts/kratom-menu-group-chat-humor.md",
+      "created_at": "2026-12-13T20:52:05.010412+00:00",
+      "source_urls": [
+        "https://thetribalkavalounge.com/menu",
+        "https://thetribalkavalounge.com/new-here"
+      ],
+      "compliance": {
+        "pass": false,
+        "score": 50,
+        "flags": [
+          {
+            "severity": "error",
+            "rule": "editorial-alcohol-promotion",
+            "match": "cocktail"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-unrelated-topic",
+            "match": "The friend who asks what is in everybody’s drink"
+          }
+        ],
+        "required_additions": [],
+        "summary": "HOLD: editorial-alcohol-promotion, editorial-unrelated-topic"
+      },
+      "checked_sha256": "cd3b758028e789b047958d87f48a2a5928edd141399afd116c1398a3e39112c5",
+      "content_sha256": "cd3b758028e789b047958d87f48a2a5928edd141399afd116c1398a3e39112c5",
+      "status": "held",
+      "checked_at": "2026-12-13T20:52:05.050934+00:00"
+    },
+    {
+      "file": "drafts/going-to-a-kava-bar-alone.md",
+      "created_at": "2026-12-13T20:53:56.459779+00:00",
+      "source_urls": [
+        "https://thetribalkavalounge.com/visit",
+        "https://thetribalkavalounge.com/new-here",
+        "https://thetribalkavalounge.com/menu",
+        "https://thetribalkavalounge.com/what-is-kava",
+        "https://thetribalkavalounge.com/what-is-kratom"
+      ],
+      "compliance": {
+        "pass": true,
+        "score": 100,
+        "flags": [],
+        "required_additions": [],
+        "summary": "PASS"
+      },
+      "checked_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae",
+      "content_sha256": "b3b7431fb790b2bb412dd299937c239ec49c1c46bcd11af84cb1f4910c62a7ae",
+      "status": "passed",
+      "checked_at": "2026-12-13T20:57:01.937869+00:00"
     }
   ]
 }

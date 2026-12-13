@@ -1,41 +1,5 @@
 {
   "attempts": {
-    "2026-09-14": {
-      "slug": "kratom-menu-group-chat-humor",
-      "subject": "kratom",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer did not finish a complete article response.",
-      "usage": {
-        "prompt_tokens": 22595,
-        "completion_tokens": 5699,
-        "total_tokens": 28294
-      }
-    },
-    "2026-09-15": {
-      "slug": "going-to-a-kava-bar-alone",
-      "subject": "kava",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer did not finish a complete article response.",
-      "usage": {
-        "prompt_tokens": 19130,
-        "completion_tokens": 5645,
-        "total_tokens": 24775
-      }
-    },
-    "2026-09-16": {
-      "slug": "friday-loteria-at-tribal-kava",
-      "subject": "events",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer did not finish a complete article response.",
-      "usage": {
-        "prompt_tokens": 16939,
-        "completion_tokens": 5004,
-        "total_tokens": 21943
-      }
-    },
     "2026-09-17": {
       "slug": "two-dollar-tuesday-kava-shells",
       "subject": "events",
@@ -54,30 +18,6 @@
         "total_tokens": 25169
       }
     },
-    "2026-09-19": {
-      "slug": "traditional-kava-shell-sizes-tribal",
-      "subject": "kava",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer request could not connect within its request limits.",
-      "usage": {
-        "prompt_tokens": 13782,
-        "completion_tokens": 3606,
-        "total_tokens": 17388
-      }
-    },
-    "2026-10-05": {
-      "slug": "hot-iced-kratom-tea-pickup-options",
-      "subject": "kratom",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer request could not connect within its request limits.",
-      "usage": {
-        "prompt_tokens": 14541,
-        "completion_tokens": 3658,
-        "total_tokens": 18199
-      }
-    },
     "2026-10-06": {
       "slug": "kava-pickup-syrup-flavor-choices",
       "subject": "kava",
@@ -87,18 +27,6 @@
         "prompt_tokens": 23743,
         "completion_tokens": 3464,
         "total_tokens": 32859
-      }
-    },
-    "2026-10-07": {
-      "slug": "mario-kart-kava-lounge-join-or-watch",
-      "subject": "events",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer request could not connect within its request limits.",
-      "usage": {
-        "prompt_tokens": 15441,
-        "completion_tokens": 3759,
-        "total_tokens": 19200
       }
     },
     "2026-10-08": {
@@ -123,38 +51,15 @@
         "total_tokens": 32991
       }
     },
-    "2026-10-10": {
-      "slug": "kava-lounge-karaoke-first-song",
-      "subject": "events",
-      "status": "held",
-      "model_calls": 3,
-      "reason": "Azure writer request failed (HTTP 429).",
-      "usage": {
-        "prompt_tokens": 15465,
-        "completion_tokens": 3478,
-        "total_tokens": 18943
-      }
-    },
-    "2026-10-11": {
-      "slug": "kava-lounge-art-club-project-night",
-      "subject": "events",
-      "status": "held",
-      "model_calls": 3,
-      "usage": {
-        "prompt_tokens": 25684,
-        "completion_tokens": 4141,
-        "total_tokens": 34201
-      }
-    },
     "2026-12-13": {
-      "slug": "late-night-kava-west-palm-beach",
+      "slug": "going-to-a-kava-bar-alone",
       "subject": "kava",
       "status": "authored",
       "model_calls": 3,
       "usage": {
-        "inputTokens": 32102,
-        "outputTokens": 4868,
-        "totalTokens": 36970
+        "inputTokens": 37533,
+        "outputTokens": 5538,
+        "totalTokens": 43071
       }
     }
   },

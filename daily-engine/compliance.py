@@ -129,6 +129,34 @@ def _house_rule_policy_spans(text: str) -> set[tuple[int, int]]:
     return spans
 
 
+def _mandated_safety_spans(text: str) -> set[tuple[int, int]]:
+    """Exempt the standard safety sentences the pipeline requires on kratom posts.
+
+    The gate demands responsible-use language ("do not mix", "qualified
+    professional") and then flagged the very words that language needs. Only
+    these fixed safety constructions are exempt, and only for the health and
+    enforcement rules; every other claim still flags.
+    """
+    patterns = [
+        r"\bdo not mix\b[^.]{0,80}\.",
+        r"\bnot intended to diagnose\b[^.]{0,120}\.",
+        r"\bif you (?:are|have)\b[^.]{0,120}\b(?:health concerns|medications|pregnant)[^.]{0,120}\.",
+        r"\bspeak (?:with|to) a (?:qualified )?(?:professional|physician|doctor)\b[^.]{0,80}\.",
+        r"\bfine print\b",
+    ]
+    spans: set[tuple[int, int]] = set()
+    for pattern in patterns:
+        for match in re.finditer(pattern, text, re.I):
+            spans.add(match.span())
+    return spans
+
+
+def _inside_spans(span: tuple[int, int], spans: set[tuple[int, int]]) -> bool:
+    """True when a match sits wholly inside an exempt span."""
+    start, end = span
+    return any(low <= start and end <= high for low, high in spans)
+
+
 def _individual_text_fields(value: Any):
     """Keep FAQ questions/answers and list entries as separate policy contexts."""
     if isinstance(value, dict):
@@ -158,6 +186,15 @@ def alcohol_promotion_flags(text: str) -> list[dict[str, str]]:
         r"\b(?:without(?:\s+(?:the|any|mandatory))?|no|skip(?:ping)?)\s+"
         r"(?:beer|wine|champagne|alcohol|cocktails?)\b", " ", text, flags=re.I
     )
+    # A phrase that explicitly denies or warns about alcohol is not promotion.
+    # Keep the windows narrow so one negation cannot excuse a separate token in
+    # the same clause ("no food at the table, footwear policy, beer").
+    text = re.sub(
+        r"\b(?:none|not|never|isn'?t|aren'?t)\s+(?:of\s+(?:it|them)\s+)?(?:is\s+|are\s+)?(?:an?\s+)?"
+        r"(?:alcohol|beers?|wines?|liquor|cocktails?)\b", " ", text, flags=re.I)
+    text = re.sub(
+        r"\b(?:do|does|don'?t|doesn'?t|never|avoid|avoiding)\s+(?:not\s+)?mix(?:ing)?\b[^.!?;]{0,60}?"
+        r"\b(?:alcohol|beers?|wines?|liquor|cocktails?)\b", " ", text, flags=re.I)
     match = re.search(
         r"\b(?:beers?|beerfest|brews?|brewery|breweries|brewfest|wines?|champagne|"
         r"liquor|booze|mimosas?|cocktails?|oktoberfest)\b", text, re.I
@@ -165,7 +202,7 @@ def alcohol_promotion_flags(text: str) -> list[dict[str, str]]:
     return ([{"severity": "error", "rule": "editorial-alcohol-promotion", "match": match.group(0)}]
             if match else [])
 
-def check_candidate(item: dict[str, Any], *, category: str = "", require_fresh: bool = False, now: datetime | None = None, require_relevant: bool = True, require_canonical: bool = False) -> dict[str, Any]:
+def check_candidate(item: dict[str, Any], *, category: str = "", require_fresh: bool = False, now: datetime | None = None, require_relevant: bool = True, require_canonical: bool = False, allow_mandated_safety: bool = True) -> dict[str, Any]:
     """Reject Daily candidates that conflict with Tribal's positive editorial scope."""
     fields = [html.unescape(str(item.get(k, ""))) for k in ("title", "summary", "source")]
     text = " ".join(fields)
@@ -178,9 +215,15 @@ def check_candidate(item: dict[str, Any], *, category: str = "", require_fresh: 
     # Same offsets as the aggregate scan, but fields cannot supply list context
     # for one another. Keep the original claim/alcohol scan text unchanged.
     house_rule_policy_spans = _house_rule_policy_spans("\n".join(fields))
+    # Mandated safety prose belongs to the article body only; a metadata field
+    # that copies the footer must still be scanned in full.
+    safety_spans = _mandated_safety_spans(text) if allow_mandated_safety else set()
     for pattern, label in EDITORIAL_REJECT_PATTERNS:
         for match in re.finditer(pattern, text, flags=re.I):
             if match.group(0).lower() == "policy" and match.span() in house_rule_policy_spans:
+                continue
+            if label in {"health or medical framing", "regulatory or enforcement coverage"} and _inside_spans(
+                    match.span(), safety_spans):
                 continue
             flags.append({"severity": "error", "rule": "editorial-" + label.lower().replace(" ", "-"), "match": match.group(0)})
             break
@@ -230,7 +273,7 @@ RESPONSIBLE_USE_HINTS = [
 ]
 
 
-def check_text(text: str, *, context: str = "daily") -> dict[str, Any]:
+def check_text(text: str, *, context: str = "daily", allow_mandated_safety: bool = True) -> dict[str, Any]:
     flags: list[dict[str, str]] = []
     lower = text.lower()
     scan = _strip_allowed(text)
@@ -239,7 +282,8 @@ def check_text(text: str, *, context: str = "daily") -> dict[str, Any]:
         # Exempt only the exact trusted paragraph. A separator is not a boundary
         # that can conceal another story or arbitrary footer text from the gate.
         editorial_body = "\n".join(line for line in text.splitlines() if line != TRUSTED_RESPONSIBLE_USE_FOOTER)
-        editorial = check_candidate({"title": editorial_body, "summary": ""}, require_relevant=False)
+        editorial = check_candidate({"title": editorial_body, "summary": ""}, require_relevant=False,
+                                    allow_mandated_safety=allow_mandated_safety)
         flags.extend(editorial["flags"])
 
     for pattern, label in PROHIBITED:
@@ -340,6 +384,11 @@ def check_publishable(text: str, source_urls: list[str], now: datetime | None = 
     visible_fields = [meta.get(k, "") for k in ("title", "seoTitle", "metaDescription", "dek", "category", "primaryKeyword", "tags", "keywords", "faq")]
     visible_meta = " ".join(str(field) for field in visible_fields)
     flags.extend(check_text(body + "\n" + visible_meta, context="daily")["flags"])
+    # The mandated-safety exemption covers the body only, so copied footer text
+    # in dek or metaDescription still holds the article.
+    for flag in check_text(visible_meta, context="daily", allow_mandated_safety=False)["flags"]:
+        if flag["rule"] in {"editorial-health-or-medical-framing", "editorial-regulatory-or-enforcement-coverage"}:
+            flags.append(flag)
     # Aggregate metadata keeps the existing claim and trusted-footer behavior.
     # Recheck policy per field so that only local house-rules lists can qualify.
     if not any(flag["rule"] == "editorial-legal-or-political-coverage" for flag in flags):
@@ -392,7 +441,11 @@ def check_publishable(text: str, source_urls: list[str], now: datetime | None = 
     links = re.findall(r"\[[^\]]+\]\(([^)]+)\)", body)
     if any(not valid_source_url(url) for url in links):
         reject("unsafe-link", "Use complete https links")
-    internal = {urlsplit(url).path for url in links if valid_source_url(url) and urlsplit(url).hostname == "www.thetribalkavalounge.com"}
+    # The canonical host is the apex; www 301s to it. Accept either, but count the
+    # path once so a www + apex pair cannot fake two internal links.
+    internal = {urlsplit(url).path for url in links
+                if valid_source_url(url)
+                and urlsplit(url).hostname in {"thetribalkavalounge.com", "www.thetribalkavalounge.com"}}
     if len(internal) < 2 or not internal.intersection({"/menu", "/visit", "/new-here"}):
         reject("missing-internal-links", "Link relevant learning and visit/menu pages")
     sources = meta.get("sources")
