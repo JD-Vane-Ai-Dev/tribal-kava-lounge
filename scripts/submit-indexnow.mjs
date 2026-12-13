@@ -3,12 +3,17 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const host = 'www.thetribalkavalounge.com';
 const key = '34a68ae0477ea10ed9d8a543952e0cdb';
-const keyLocation = `https://${host}/${key}.txt`;
 const sitemap = await readFile(path.join(root, 'dist', 'sitemap.xml'), 'utf8');
-const urlList = [...sitemap.matchAll(/<loc>(https:\/\/www\.thetribalkavalounge\.com[^<]+)<\/loc>/g)]
-  .map((match) => match[1]);
+// Derive the host from the sitemap itself; hardcoding www silently produced
+// zero URLs once the canonical origin moved to the apex domain.
+const origin = sitemap.match(/<loc>(https:\/\/[^/<]+)\//)?.[1];
+if (!origin) throw new Error('Unable to read the canonical origin from dist/sitemap.xml.');
+const host = new URL(origin).host;
+const keyLocation = `${origin}/${key}.txt`;
+const urlList = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
+  .map((match) => match[1])
+  .filter((url) => url.startsWith(origin));
 
 if (!urlList.length) {
   throw new Error('No canonical Tribal URLs were found in dist/sitemap.xml.');
