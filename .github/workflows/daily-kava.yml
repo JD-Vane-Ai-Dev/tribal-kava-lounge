@@ -1,8 +1,9 @@
-name: Manual Kava Draft Fallback
+name: Daily Kava Draft + Publish
 
 on:
-  # Scheduling stays in the existing Azure Container Apps job.
-  # Successful manual runs also trigger Publish Passing Kava Drafts.
+  # Runs in GitHub Actions. No external scheduler, no Azure job.
+  schedule:
+    - cron: '17 13 * * *'   # 13:17 UTC = 08:17 ET daily
   workflow_dispatch:
 
 concurrency:
