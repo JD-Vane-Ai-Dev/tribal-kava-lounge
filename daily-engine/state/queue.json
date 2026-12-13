@@ -677,8 +677,8 @@
       "content_sha256": "cd3b758028e789b047958d87f48a2a5928edd141399afd116c1398a3e39112c5",
       "status": "held",
       "checked_at": "2026-12-13T20:52:05.050934+00:00",
-      "held_at": "2026-12-13T22:08:07.322476+00:00",
-      "hold_reason": "[Errno 2] No such file or directory: '/Users/jd/tkl-seo/daily-engine/drafts/kratom-menu-group-chat-humor.md'"
+      "held_at": "2026-12-13T22:13:25.584421+00:00",
+      "hold_reason": "[Errno 2] No such file or directory: '/home/runner/work/tribal-kava-lounge/tribal-kava-lounge/daily-engine/drafts/kratom-menu-group-chat-humor.md'"
     },
     {
       "file": "drafts/going-to-a-kava-bar-alone.md",
