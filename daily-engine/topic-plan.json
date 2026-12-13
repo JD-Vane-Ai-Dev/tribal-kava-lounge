@@ -400,6 +400,187 @@
         "/menu",
         "/new-here"
       ]
+    },
+    {
+      "subject": "kava",
+      "title": "Kava near Palm Beach International: a stop before or after your flight",
+      "primaryKeyword": "kava bar near palm beach airport",
+      "brief": "A guide for travellers landing at PBI or killing time before a flight. Structure it as four H2 sections of roughly 220 words: (1) how far Tribal is from PBI and what the drive involves, (2) what you can order quickly if you are short on time, (3) hours that matter for early flights and late landings, (4) luggage, parking and sitting down with a bag. Use only the supplied hours, address and menu facts. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "kava-near-palm-beach-airport",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/visit",
+          "supports": "Address, daily 8:00 AM to 2:00 AM hours, free on-site parking, 21+ ID rule for kratom."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "Current drink lines and in-lounge versus pickup pricing."
+        }
+      ],
+      "relatedPaths": [
+        "/visit",
+        "/menu"
+      ]
+    },
+    {
+      "subject": "kava",
+      "title": "Kava near Royal Palm Beach and Wellington",
+      "primaryKeyword": "kava bar near royal palm beach",
+      "brief": "A short-drive guide for people in Royal Palm Beach, Wellington and Loxahatchee who want a non-alcoholic table. Four H2 sections of roughly 220 words: (1) the drive south on 441 and State Road 7, (2) what a night there looks like compared with a bar at home, (3) hours that make a weeknight possible, (4) what to order on a first visit. Do not claim any other venue's details. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "kava-near-royal-palm-beach-wellington",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/nearby/west-palm-beach",
+          "supports": "Tribal's own description of the area it serves and the surrounding towns."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/visit",
+          "supports": "Address, hours, parking and the 21+ ID rule."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "The drink lines a first-timer can choose from."
+        }
+      ],
+      "relatedPaths": [
+        "/nearby/west-palm-beach",
+        "/visit",
+        "/menu"
+      ]
+    },
+    {
+      "subject": "kava",
+      "title": "Rainy days in West Palm Beach: where to land when the storms roll in",
+      "primaryKeyword": "things to do west palm beach when it rains",
+      "brief": "An afternoon-and-evening guide for the Florida downpour. Four H2 sections of roughly 220 words: (1) what actually happens to a plan when it rains here, (2) what is under a roof at Tribal - pool tables, seating, boards - (3) what to order when you are staying a while, (4) getting in dry and parking when the lot is wet. Keep it practical and local; no weather statistics you cannot source. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "rainy-day-kava-lounge-west-palm-beach",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/events",
+          "supports": "The recurring in-house activities that happen indoors."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "Drinks suited to a longer sit, and the pricing lines."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/visit",
+          "supports": "Hours, free parking and the address."
+        }
+      ],
+      "relatedPaths": [
+        "/events",
+        "/menu",
+        "/visit"
+      ]
+    },
+    {
+      "subject": "kava",
+      "title": "Paying at a kava bar: tabs, cards and tipping at the counter",
+      "primaryKeyword": "kava bar payment tipping",
+      "brief": "A plain-spoken explainer for someone who has never paid at a kava counter. Four H2 sections of roughly 220 words: (1) ordering and paying as you go versus running a tab, (2) what a shell costs and how the menu prices are written, (3) tipping at a counter-service bar, (4) what to do if you are splitting with a group. Use only supplied menu and venue facts; do not invent a payment-processor detail. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "kava-bar-payment-tipping",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "How prices are written, in-lounge versus pickup, and the drink lines."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/new-here",
+          "supports": "How ordering at the counter works on a first visit."
+        }
+      ],
+      "relatedPaths": [
+        "/menu",
+        "/new-here"
+      ]
+    },
+    {
+      "subject": "kava",
+      "title": "Dry January and Sober October in West Palm Beach",
+      "primaryKeyword": "sober october west palm beach",
+      "brief": "A month-long-occasion guide, not a health article. Four H2 sections of roughly 220 words: (1) what changes about a night out when the drink is not alcohol, (2) how a kava lounge fits a sober month, (3) what to order across a whole evening and still drive home, (4) how to bring the friends who are not doing the month with you. Avoid all health, medical and recovery claims. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "sober-october-dry-january-west-palm-beach",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/new-here",
+          "supports": "What a first visit involves and how the counter works."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "The non-alcoholic drink lines and pricing."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/events",
+          "supports": "Recurring activities that fill an evening."
+        }
+      ],
+      "relatedPaths": [
+        "/new-here",
+        "/menu",
+        "/events"
+      ]
+    },
+    {
+      "subject": "kava",
+      "title": "Six questions to ask the bartender on your first kava visit",
+      "primaryKeyword": "questions to ask at a kava bar",
+      "brief": "A question-led guide that doubles as a script for a nervous first-timer. The four H2 sections of roughly 220 words should each carry real questions: (1) questions about the shells and the menu, (2) questions about strength and pacing across an evening, (3) questions about kratom tea and the 21+ rule, (4) questions about the room, the games and what happens later in the night. Answer each from the supplied pages only. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "questions-to-ask-kava-bartender",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/new-here",
+          "supports": "What staff walk a first-timer through."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "Menu lines and what each drink is."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/visit",
+          "supports": "The 21+ ID rule that applies to kratom orders."
+        }
+      ],
+      "relatedPaths": [
+        "/new-here",
+        "/menu",
+        "/visit"
+      ]
+    },
+    {
+      "subject": "kava",
+      "title": "Getting to Tribal from I-95 and the Florida Turnpike",
+      "primaryKeyword": "how to get to tribal kava lounge west palm beach",
+      "brief": "A directions-first guide for drivers. Four H2 sections of roughly 220 words: (1) the I-95 route and which exit to take, (2) the Turnpike route, (3) where the lot is and what parking costs, (4) arriving late, turning in off Military Trail, and the 21+ ID stop at the door. Only use the supplied address and parking facts; do not invent exit numbers or travel times. Never describe effects, never compare anything to alcohol intoxication, and never cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them inside the prose. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "directions-i95-turnpike-tribal-kava",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/visit",
+          "supports": "Exact address, free on-site parking and hours."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/plan-your-visit",
+          "supports": "How a visit is planned around arrival and the door."
+        }
+      ],
+      "relatedPaths": [
+        "/visit",
+        "/plan-your-visit"
+      ]
     }
   ]
 }
