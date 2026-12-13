@@ -92,7 +92,7 @@ publishable drafts.
 
 Add complete manuscripts to `manuscripts/`. The existing daily job copies one
 unused manuscript to `drafts/`, checks it, and records it in `state/queue.json`.
-When `TRIBAL_WRITER_ENABLED=1` and inventory is empty, the connected Azure writer
+When `TRIBAL_WRITER_ENABLED=1` and inventory is empty, the connected Bedrock writer
 selects a distinct `writer-ready` brief from `topic-plan.json`, reads every supplied
 source in full, writes a complete article, edits for the voice brief, and reviews
 the final text against the same evidence. Other briefs remain in research.
@@ -102,7 +102,7 @@ A writer review is bound to the exact metadata and body; editing either requires
 a fresh review. Model review supplements the existing deterministic checks and
 does not prove factual accuracy or originality.
 
-Passing manuscripts publish automatically through the existing Azure workflow.
+Passing manuscripts publish automatically through the GitHub Actions publish workflow.
 Flagged manuscripts stay held. Do not bypass checks, mark staged work published,
 or clear withdrawal history. A post is acknowledged only after exact production
 catalog verification. Previously withdrawn digests cannot reappear on retry.

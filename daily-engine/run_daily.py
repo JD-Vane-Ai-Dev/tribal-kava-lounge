@@ -487,7 +487,7 @@ def cmd_run(use_llm: bool = False) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description="The Daily Kava content engine")
     parser.add_argument("command", choices=["fetch", "draft", "check", "status", "approve", "run"])
-    parser.add_argument("--llm", action="store_true", help="Use the configured Azure writer when manuscript inventory is empty")
+    parser.add_argument("--llm", action="store_true", help="Use the configured Bedrock writer when manuscript inventory is empty")
     parser.add_argument("--file", help="Specific draft for check/approve")
     args = parser.parse_args()
 
