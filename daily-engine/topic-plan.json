@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-05",
+  "updated": "2026-12-13",
   "rule": "Kratom is a full editorial subject across categories, not flavor-only. Only writer-ready briefs with direct source URLs enter the connected writer. Fetch and read every complete source at run time; unresolved cultural and actual-visit research stays pending.",
   "topics": [
     {
@@ -369,9 +369,37 @@
       ],
       "relatedPaths": [
         "/events/art-club",
-          "/new-here"
+        "/new-here"
       ],
       "researchChecked": "2026-10-05"
+    },
+    {
+      "subject": "kava",
+      "title": "Late-night kava in West Palm Beach: what 1 AM looks like at Tribal",
+      "primaryKeyword": "late night kava west palm beach",
+      "brief": "A practical late-night guide for someone finishing a shift, a show or a long day who wants a non-alcoholic place to land in West Palm Beach. Structure it as four H2 sections of roughly 220 words each: (1) 'What is still open at 1 AM', (2) 'What you can actually order late', (3) 'Parking and walking in after midnight', (4) 'Who late night is for, and the 21+ rule'. Anchor every claim in the two supplied Tribal pages. State that the door stays open until 2:00 AM while food and some prep stop earlier. Link the supplied /visit and /menu URLs inside the prose. Do not describe effects, do not compare to alcohol intoxication, and do not cite news coverage of kava or kratom regulation. Use the www.thetribalkavalounge.com form of every supplied URL and link at least two of them in the prose. Never use the word 'policy': state a house rule as a plain sentence instead. In the prose, link exactly these pages: https://www.thetribalkavalounge.com/visit and https://www.thetribalkavalounge.com/menu - use the www host in body links even though the source packet lists the apex host. Never use the word 'policy'.",
+      "status": "writer-ready",
+      "slug": "late-night-kava-west-palm-beach",
+      "storyType": "guide",
+      "sources": [
+        {
+          "url": "https://thetribalkavalounge.com/visit",
+          "supports": "Doors open 8:00 AM to 2:00 AM daily, address at 770 S Military Trail Unit A1, free parking on site, and the 21+ ID rule for kratom orders."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/menu",
+          "supports": "Which drinks exist at all - kava shells, crafted kava drinks, kratom tea, and fruit drinks without botanicals - plus in-lounge versus pickup pricing."
+        },
+        {
+          "url": "https://thetribalkavalounge.com/new-here",
+          "supports": "What a first visit looks like, including what to expect at the counter and how ordering a shell works."
+        }
+      ],
+      "relatedPaths": [
+        "/visit",
+        "/menu",
+        "/new-here"
+      ]
     }
   ]
 }

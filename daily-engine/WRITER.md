@@ -30,7 +30,7 @@ credential or schedule is involved.
 | --- | --- |
 | `TRIBAL_WRITER_ENABLED` | `1` to enable, omitted or `0` to leave disabled |
 | `AWS_REGION` | `us-east-1` |
-| `BEDROCK_MODEL_ID` | Inference profile or model id, e.g. `amazon.nova-pro-v1:0` |
+| `BEDROCK_MODEL_ID` | Inference profile id, e.g. `us.anthropic.claude-sonnet-4-6` |
 | `BEDROCK_REVIEW_MODEL_ID` | Optional review model; defaults to `BEDROCK_MODEL_ID` |
 | `TRIBAL_WRITER_RESERVE_REMOTE` | `1` on the scheduled job; pushes the daily reservation before inference |
 
@@ -43,11 +43,13 @@ repository. Locally the client reads `AWS_ACCESS_KEY_ID`,
 `AWS_SECRET_ACCESS_KEY`, `AWS_SESSION_TOKEN` or the `~/.aws/credentials`
 profile. Secrets never enter manuscripts, Git, browser code or logs.
 
-Claude models on this account are blocked: invoking them returns
-`403` because the AWS Marketplace subscription cannot be created for the
-account. Amazon Nova is available and is the configured writer. Re-check Claude
-availability before switching model ids, and confirm the replacement's Bedrock
-price before activation; the limits below bound calls, not dollars.
+The configured writer is `us.anthropic.claude-sonnet-4-6`. Claude access on this
+account depends on the AWS Marketplace subscription being active: while it is
+pending, invocations return `403` and the run stops before writing. Amazon Nova
+(`amazon.nova-pro-v1:0`) works without that subscription but ignores length
+instructions - it produced 372-500 word bodies against a 900-word brief, so posts
+landed in HOLD on the thin-article gate. Confirm the model's Bedrock price before
+changing it; the limits below bound calls, not dollars.
 
 ## Research, cost limits and holds
 

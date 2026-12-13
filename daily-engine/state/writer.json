@@ -145,7 +145,18 @@
         "completion_tokens": 4141,
         "total_tokens": 34201
       }
+    },
+    "2026-12-13": {
+      "slug": "late-night-kava-west-palm-beach",
+      "subject": "kava",
+      "status": "authored",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 32102,
+        "outputTokens": 4868,
+        "totalTokens": 36970
+      }
     }
   },
-  "last_subject": "events"
+  "last_subject": "kava"
 }

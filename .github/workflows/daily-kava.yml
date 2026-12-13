@@ -20,8 +20,8 @@ jobs:
 
     env:
       AWS_REGION: us-east-1
-      BEDROCK_MODEL_ID: amazon.nova-pro-v1:0
-      BEDROCK_REVIEW_MODEL_ID: amazon.nova-pro-v1:0
+      BEDROCK_MODEL_ID: us.anthropic.claude-sonnet-4-6
+      BEDROCK_REVIEW_MODEL_ID: us.anthropic.claude-sonnet-4-6
       TRIBAL_WRITER_ENABLED: '1'
 
     steps:
