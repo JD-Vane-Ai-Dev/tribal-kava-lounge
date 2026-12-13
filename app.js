@@ -1262,6 +1262,20 @@ function renderDailyKavaArticle(slug) {
     const root = document.getElementById('daily-kava-article-root');
     if (!post || !root) return false;
 
+    // Same sibling-link rule as the build-time pre-render, so readers who get
+    // the JS version see the same navigation crawlers do.
+    const relatedPosts = (typeof dailyKavaPosts !== 'undefined' ? [...dailyKavaPosts] : [])
+        .filter(item => item.slug !== post.slug)
+        .sort((a, b) => (b.category === post.category) - (a.category === post.category)
+            || (b.modified || b.date).localeCompare(a.modified || a.date)
+            || a.slug.localeCompare(b.slug))
+        .slice(0, 6);
+    const relatedHTML = relatedPosts.length
+        ? `<section class="daily-related"><h2>More from The Daily Kava</h2><ul>${relatedPosts
+            .map(item => `<li><a href="/the-daily-kava/${item.slug}">${escapeDailyKavaText(item.title)}</a></li>`)
+            .join('')}</ul></section>`
+        : '';
+
     root.innerHTML = `
         <a class="daily-back" href="/the-daily-kava">← The Daily Kava</a>
         <div class="daily-card-meta" style="margin-top: 1.25rem;">
@@ -1273,6 +1287,7 @@ function renderDailyKavaArticle(slug) {
         <div class="daily-article-body">${post.body}</div>
         ${dailyKavaFAQHTML(post.faq)}
         ${dailyKavaActionsHTML(post)}
+        ${relatedHTML}
         <div class="daily-article-footer">
             <p>More from <a href="/the-daily-kava">The Daily Kava</a> · <a href="/menu">Menu</a> · <a href="/visit">Visit</a> · <a href="tel:+15613550561">(561) 355-0561</a></p>
             <p class="daily-note" style="margin-top: 1rem;">Kratom products are 21+ only. Valid ID required. Not intended to diagnose, treat, cure, or prevent any disease. Do not mix kava or kratom with alcohol or other substances.</p>
