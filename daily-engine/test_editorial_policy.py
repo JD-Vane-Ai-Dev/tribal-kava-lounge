@@ -25,7 +25,7 @@ class EditorialPolicyTests(unittest.TestCase):
     def test_unchanged_reviewed_pool_article_passes(self):
         path = Path(__file__).parent / "drafts/pool-tables-kava-lounge-hang.md"
         raw = path.read_bytes()
-        self.assertEqual(hashlib.sha256(raw).hexdigest(), "ff6ca9841a259e61dc944c9107dc99fa1061a9e5b4e7395b91dcb3755e237757")
+        self.assertEqual(hashlib.sha256(raw).hexdigest(), "5b4547f615ebea0b40725d08dace97f032465aaf95f5503049548997b84c7498")
         meta, body = compliance.parse_article(raw.decode())
         self.assertIn(HOUSE_RULES, body)
         self.assertEqual(meta["writerReview"]["contentSha256"], compliance.article_review_hash(meta, body))

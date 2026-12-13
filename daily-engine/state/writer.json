@@ -52,16 +52,16 @@
       }
     },
     "2026-12-13": {
-      "slug": "going-to-a-kava-bar-alone",
-      "subject": "kava",
+      "slug": "friday-loteria-at-tribal-kava",
+      "subject": "events",
       "status": "authored",
       "model_calls": 3,
       "usage": {
-        "inputTokens": 37533,
-        "outputTokens": 5538,
-        "totalTokens": 43071
+        "inputTokens": 22017,
+        "outputTokens": 4563,
+        "totalTokens": 26580
       }
     }
   },
-  "last_subject": "kava"
+  "last_subject": "events"
 }

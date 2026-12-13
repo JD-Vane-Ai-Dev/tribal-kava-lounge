@@ -93,15 +93,15 @@ A pool table or group activity may already have players, a turn order, or an org
 
 For announced activities, check the [events page](https://www.thetribalkavalounge.com/events) and the current event details. The instructions for one night may differ from a casual game on another visit. Being good company usually matters more than winning. Nobody needs a courtroom presentation about whose turn it was.
 
-## Treat a laptop visit as shared-space time
+## Treat a laptop visit as shared space time
 
-Tribal has free Wi-Fi, and you may want to bring a laptop or something to read. Choose your seat with the room in mind. Keep bags and charging cables out of walkways, use headphones for audio, and ask before moving furniture or assuming a socket is available for your setup.
+Tribal has free WiFi, and you may want to bring a laptop or something to read. Choose your seat with the room in mind. Keep bags and charging cables out of walkways, use headphones for audio, and ask before moving furniture or assuming a socket is available for your setup.
 
 If the room changes as an event gets underway, ask the team where you can settle comfortably. A lounge has different uses throughout the day. A small adjustment can make the space easier for you, the person carrying a drink past your table, and the friend who would otherwise trip over a charger in slow motion.
 
 ## Make a group easy to join
 
-When your friends arrive, introduce anyone who has not met and clear a place for them where seating is available. Keep belongings from claiming more space than the group needs. If you are organizing a larger gathering, ask about arrangements ahead of time through the [private-events page](https://www.thetribalkavalounge.com/private-events).
+When your friends arrive, introduce anyone who has not met and clear a place for them where seating is available. Keep belongings from claiming more space than the group needs. If you are organizing a larger gathering, ask about arrangements ahead of time through the [private events page](https://www.thetribalkavalounge.com/private-events).
 
 For a first visit, the [beginner guide](https://www.thetribalkavalounge.com/new-here) covers what to ask at the counter. You can also check the [visit page](https://www.thetribalkavalounge.com/visit) before heading to 770 S Military Trail, Unit A1, West Palm Beach.
 

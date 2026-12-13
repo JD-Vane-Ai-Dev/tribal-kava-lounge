@@ -24,7 +24,7 @@
   "faq": [
     {
       "question": "Can friends choose different drinks at Tribal?",
-      "answer": "Yes. Compare the menu’s kava and fruit-drink options and confirm ingredients individually before ordering."
+      "answer": "Yes. Compare the menu’s kava and fruit drink options and confirm ingredients individually before ordering."
     },
     {
       "question": "Where should our group meet?",
@@ -32,7 +32,7 @@
     },
     {
       "question": "Can we arrange a larger gathering?",
-      "answer": "Use Tribal’s private-events page to ask about availability and the arrangements your group needs."
+      "answer": "Use Tribal’s private events page to ask about availability and the arrangements your group needs."
     }
   ],
   "sources": [
@@ -67,7 +67,7 @@
 
 A kava lounge can give a group of friends a place to meet, choose different drinks, and settle into a conversation without building the whole night around alcohol. At Tribal Kava Lounge in West Palm Beach, your group can compare classic kava shells, crafted kava drinks, and fruit drinks, then choose whether the plan is mostly talking or joining an activity.
 
-The harder part may be getting a time and place out of the group chat. Someone says “we should all hang soon,” four people react, and the conversation enters long-term storage. A workable plan needs fewer possibilities and one person willing to send the address.
+The harder part may be getting a time and place out of the group chat. Someone says “we should all hang soon,” four people react, and the conversation enters long term storage. A workable plan needs fewer possibilities and one person willing to send the address.
 
 ## Decide what the hangout is for
 
@@ -97,7 +97,7 @@ You also do not have to make every person participate. One friend can join an ac
 
 When someone arrives after the conversation has started, make space, introduce the people they have not met, and give them the short version of what is happening. Small things make a room easier to join. Nobody enjoys arriving halfway through an inside joke and being told the explanation would take too long.
 
-For a larger gathering or something that needs reserved arrangements, use the [private-events page](https://www.thetribalkavalounge.com/private-events) to ask what is available. A casual meetup and an organized celebration can need different arrangements, so get the details before promising the group a particular setup.
+For a larger gathering or something that needs reserved arrangements, use the [private events page](https://www.thetribalkavalounge.com/private-events) to ask what is available. A casual meetup and an organized celebration can need different arrangements, so get the details before promising the group a particular setup.
 
 The successful version of this plan is modest: people know where to go, what time to meet, and that they can choose their own drink. Send that message. The group chat has done enough brainstorming for one evening.
 

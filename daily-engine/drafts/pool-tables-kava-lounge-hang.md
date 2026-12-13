@@ -1,9 +1,9 @@
 ---
 {
   "title": "Pool tables at a kava lounge: make the game part of the hang",
-  "seoTitle": "Pool tables kava lounge West Palm Beach — plan a game night at Tribal",
-  "metaDescription": "Yes—Tribal lists pool tables on the visit page. Here’s how to fold pool into a relaxed kava lounge visit: what the site confirms, what to ask the team, and practical social and play tips.",
-  "dek": "Tribal’s visit page lists pool tables and multiple seating sections. This guide explains what’s confirmed, what to ask the staff, and step-by-step tips for planning a pool-forward kava lounge visit in West Palm Beach.",
+  "seoTitle": "Pool tables kava lounge West Palm Beach, plan a game night at Tribal",
+  "metaDescription": "Yes, Tribal lists pool tables on the visit page. Here’s how to fold pool into a relaxed kava lounge visit: what the site confirms, what to ask the team, and practical social and play tips.",
+  "dek": "Tribal’s visit page lists pool tables and multiple seating sections. This guide explains what’s confirmed, what to ask the staff, and step by step tips for planning a pool forward kava lounge visit in West Palm Beach.",
   "category": "Practical visits",
   "tags": [
     "pool tables",
@@ -59,21 +59,21 @@
   "writerReview": {
     "status": "pass",
     "issues": [],
-    "contentSha256": "da83fe7f91965fb836cb684e426fa91a5ace0737097ae0a6b75e700003fd23c8"
+    "contentSha256": "230d52314e39bc9ea6bb427c86b78ac60e56effce3bbef3bd9d176f6079b887f"
   }
 }
 ---
 # Pool tables at a kava lounge: make the game part of the hang
 
-Short answer: Tribal’s Visit page lists pool tables as one of the lounge amenities, so yes — you can plan to play. The site does not state fees, reservations, equipment, or table rules; those are details to confirm with the team before you arrive. Read on for a clear separation of confirmed facts, recommended questions to ask, and practical social/play-planning tips.
+Short answer: Tribal’s Visit page lists pool tables as one of the lounge amenities, so yes, you can plan to play. The site does not state fees, reservations, equipment, or table rules; those are details to confirm with the team before you arrive. Read on for a clear separation of confirmed facts, recommended questions to ask, and practical social/play planning tips.
 
 ## What the site confirms (facts)
 
 - Tribal lists “Pool tables” in the amenities on the Visit page, alongside multiple seating sections and free parking. (Source: Visit page.)
-- The Visit page also shows the lounge address, hours, and phone number — the right places to call or email with table-specific questions: 770 S Military Trail, Unit A1; phone (561) 355-0561. (Source: Visit page.)
-- The Menu page documents the drink choices you’ll find in-lounge (kava shells, crafted kava, kratom teas, fruit drinks), which helps when you plan refreshments between racks. (Source: Menu page.)
+- The Visit page also shows the lounge address, hours, and phone number, the right places to call or email with table specific questions: 770 S Military Trail, Unit A1; phone (561) 355 0561. (Source: Visit page.)
+- The Menu page documents the drink choices you’ll find in lounge (kava shells, crafted kava, kratom teas, fruit drinks), which helps when you plan refreshments between racks. (Source: Menu page.)
 
-## Questions to ask Tribal before you plan a pool-focused visit (these are things the site doesn’t state)
+## Questions to ask Tribal before you plan a pool focused visit (these are things the site doesn’t state)
 
 Before you move a whole group or schedule a night, message or call the lounge and confirm:
 
@@ -83,30 +83,30 @@ Before you move a whole group or schedule a night, message or call the lounge an
 - Are there house rules (no food at the table, footwear policy, cue care, max players per table)?
 - Are certain nights used for league play, tournament nights, or private events that would limit casual play?
 
-Label these as questions to the team — they are not listed on the site and can change.
+Label these as questions to the team, they are not listed on the site and can change.
 
-## Social and play-planning tips (practical, labeled)
+## Social and play planning tips (practical, labeled)
 
-Pre-game (planning)
+Pre game (planning)
 
 - Pick a backup: If you can’t reserve a table, choose a backup plan for your group (board games, seated conversation, or alternating players) so no one’s left waiting.
-- Coordinate arrival windows: Ask everyone to arrive within 15–30 minutes so you can claim a spot together rather than dribbling in across multiple hours.
+- Coordinate arrival windows: Ask everyone to arrive within 15, 30 minutes so you can claim a spot together rather than dribbling in across multiple hours.
 - Check menu choices: The Menu page shows quick pours (kava shells and crafted drinks) and larger drinks. Plan whether people want something small between racks or a crafted drink that’s easier to sip while standing. (Source: Menu page.)
 
-On-site (etiquette and logistics)
+On site (etiquette and logistics)
 
-- Tell the staff you’re there to use a table — they can confirm availability and point you to the right seating section. The Visit page describes multiple seating areas; follow staff direction for where tables live. (Source: Visit page.)
+- Tell the staff you’re there to use a table, they can confirm availability and point you to the right seating section. The Visit page describes multiple seating areas; follow staff direction for where tables live. (Source: Visit page.)
 - Respect the space: keep gear off couches, clear empty glasses, and follow any posted house rules for table care.
 - Rotate fairly: if the lounge is busy, keep racks short (one or two games per person) so more patrons can enjoy the table.
 
 If you want a quieter game night
 
-- Aim for off-peak times: the Menu page lists happy-hour windows and the Visit page shows broad hours; a mid-afternoon or early-evening slot may be less crowded than late night. (Sources: Menu page; Visit page.)
+- Aim for off peak times: the Menu page lists happy hour windows and the Visit page shows broad hours; a mid afternoon or early evening slot may be less crowded than late night. (Sources: Menu page; Visit page.)
 
 Group formats that work well in a lounge setting
 
-- Mini-tournament: bracket-style (single elimination) works in short games and gives everyone a clear schedule.
-- Rotation play: each rack winner stays, or use a cut-stick method to keep rotation moving.
+- Mini tournament: bracket style (single elimination) works in short games and gives everyone a clear schedule.
+- Rotation play: each rack winner stays, or use a cut stick method to keep rotation moving.
 
 Bring or borrow?
 
@@ -114,11 +114,11 @@ Bring or borrow?
 
 ## Final checklist before you go
 
-1. Call (561) 355-0561 or email Join@TribalKavaLounge.Co to ask about reservations, fees, equipment, and any event nights that could affect table access (the Visit page lists contact details). (Source: Visit page.)
+1. Call (561) 355 0561 or email Join@TribalKavaLounge.Co to ask about reservations, fees, equipment, and any event nights that could affect table access (the Visit page lists contact details). (Source: Visit page.)
 2. Decide whether you want quick shells or crafted drinks from the Menu page; know someone’s ID may be needed for kratom items. (Source: Menu page.)
 3. Agree on a short rotation method and arrival window so the night runs smoothly.
 
-Two small but useful reminders: bring a charged phone for coordinating the group, and be ready to follow whatever house rules the staff sets — those are the things the site doesn’t publish but the team can confirm.
+Two small but useful reminders: bring a charged phone for coordinating the group, and be ready to follow whatever house rules the staff sets, those are the things the site doesn’t publish but the team can confirm.
 
 Next step: check the Visit page for contact info and the Menu page to decide drinks before you call.
 
@@ -127,7 +127,7 @@ Next step: check the Visit page for contact info and the Menu page to decide dri
 
 ## FAQ
 
-Q: Can I book a private pool-night at Tribal?
+Q: Can I book a private pool night at Tribal?
 
 A: The site lists pool tables but does not describe private bookings. Contact the lounge at the Visit page phone or email to ask about private events, table holds, and any policies. (Source: Visit page.)
 

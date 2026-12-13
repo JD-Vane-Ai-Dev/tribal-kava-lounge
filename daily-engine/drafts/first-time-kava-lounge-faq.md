@@ -28,10 +28,10 @@
     },
     {
       "question": "Can I visit Tribal without ordering kava?",
-      "answer": "Yes. The menu includes fruit drinks. Ask the team to confirm a zero-botanical option and its ingredients."
+      "answer": "Yes. The menu includes fruit drinks. Ask the team to confirm a zero botanical option and its ingredients."
     },
     {
-      "question": "Is this a customer first-visit story?",
+      "question": "Is this a customer first visit story?",
       "answer": "No. This is a practical guide written by the Tribal team, not a quoted customer account."
     }
   ],
@@ -67,11 +67,11 @@
 
 Your first time at a kava bar can be simple: tell the person behind the bar that you are new, ask what is in the drinks, explain the flavors you enjoy, and choose somewhere to sit. You do not need a rehearsed order or a friend who already knows everybody. At Tribal Kava Lounge in West Palm Beach, the menu includes kava shells, crafted kava drinks, and fruit drinks, so there is more than one way to join the table.
 
-This is a practical first-visit guide from the Tribal team. It walks through the choices you can make when you arrive, rather than pretending everybody has the same experience.
+This is a practical first visit guide from the Tribal team. It walks through the choices you can make when you arrive, rather than pretending everybody has the same experience.
 
 ## Start with one sentence at the counter
 
-Try: “It is my first visit. Can you explain the different drink bases before I choose a flavor?” That question is more useful than pointing at the brightest drink and hoping the name explains everything. A drink's color, sweetness, or dessert-inspired name does not tell you what botanical ingredients it contains.
+Try: “It is my first visit. Can you explain the different drink bases before I choose a flavor?” That question is more useful than pointing at the brightest drink and hoping the name explains everything. A drink's color, sweetness, or dessert inspired name does not tell you what botanical ingredients it contains.
 
 Follow with what you already know about your tastes. Maybe you enjoy tart fruit drinks. Maybe creamy vanilla is your usual order. Maybe you want to understand a plain kava shell before choosing anything else. Give the team that information and ask which current options match. Nobody needs your complete beverage autobiography; two preferences will do.
 
@@ -95,12 +95,12 @@ When you want to play a game or join an activity, ask how it works. There may be
 
 ## Plan the practical part once
 
-Tribal is at 770 S Military Trail, Unit A1, West Palm Beach. Use the [visit page](https://www.thetribalkavalounge.com/visit) for directions and current hours. If your saved address still points to the old location, update it before leaving. Free on-site parking and Wi-Fi are available.
+Tribal is at 770 S Military Trail, Unit A1, West Palm Beach. Use the [visit page](https://www.thetribalkavalounge.com/visit) for directions and current hours. If your saved address still points to the old location, update it before leaving. Free on site parking and WiFi are available.
 
 The useful goal for a first visit is straightforward: understand what you are ordering, find a comfortable way to spend your time, and know what you would like to ask next. You can arrive curious. That is enough preparation.
 
 ## Sources and local details
 
-[Tribal first-visit guide](https://www.thetribalkavalounge.com/new-here) · [Tribal menu](https://www.thetribalkavalounge.com/menu) · [Tribal location and hours](https://www.thetribalkavalounge.com/visit) · [Tribal events](https://www.thetribalkavalounge.com/events)
+[Tribal first visit guide](https://www.thetribalkavalounge.com/new-here) · [Tribal menu](https://www.thetribalkavalounge.com/menu) · [Tribal location and hours](https://www.thetribalkavalounge.com/visit) · [Tribal events](https://www.thetribalkavalounge.com/events)
 
 **Responsible use:** Kratom products are for adults 21+ only. Valid ID required. Products are not intended to diagnose, treat, cure, or prevent any disease. Do not mix kava or kratom with alcohol or other substances. If you are pregnant, nursing, taking medications, or have health concerns, speak with a qualified professional.

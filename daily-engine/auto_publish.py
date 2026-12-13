@@ -14,7 +14,7 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-from compliance import check_publishable, check_catalog_post, parse_article
+from compliance import check_publishable, check_catalog_post, parse_article, dash_style_flags
 from run_daily import _record_check
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -217,6 +217,18 @@ def stage(manifest_path: Path, selected_file: str | None = None) -> dict:
             markdown = path.read_bytes().decode("utf-8")
             source_urls = item.get("source_urls") or []
             result = check_publishable(markdown, source_urls)
+            # Dashes and hyphenated compounds are the clearest machine written
+            # tell, so they block a post even when every other check passes.
+            parsed_meta, parsed_body = parse_article(markdown)
+            dash_hits = dash_style_flags(parsed_body, parsed_meta)
+            if dash_hits:
+                result = {
+                    "pass": False,
+                    "score": 0,
+                    "summary": "HOLD: editorial-dash-or-hyphen",
+                    "flags": dash_hits + list(result.get("flags", [])),
+                    "required_additions": [],
+                }
             check_changed = _record_check(item, markdown, result, now)
             if not result["pass"]:
                 raise ValueError(result["summary"] + ": " + ", ".join(flag["rule"] for flag in result.get("flags", [])))

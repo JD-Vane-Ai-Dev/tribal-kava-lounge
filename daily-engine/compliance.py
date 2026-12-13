@@ -129,6 +129,31 @@ def _house_rule_policy_spans(text: str) -> set[tuple[int, int]]:
     return spans
 
 
+def dash_style_flags(body: str, meta: dict[str, Any] | None = None) -> list[dict[str, str]]:
+    """Hard gate: no em dash, en dash, spaced hyphen or hyphenated compound.
+
+    Dashes are the clearest machine written tell, so nothing may be published
+    while one is present. Exempt: hyphens inside URLs (addressing, not prose) and
+    a leading "- " list marker, which is Markdown syntax rather than punctuation.
+    """
+    parts = [body]
+    if meta:
+        parts.extend(str(meta.get(k, "")) for k in
+                     ("title", "seoTitle", "metaDescription", "dek", "primaryKeyword", "tags", "keywords", "faq"))
+    flags = []
+    for line in "\n".join(parts).splitlines():
+        stripped = line.lstrip()
+        lead = line[:len(line) - len(stripped)]
+        if stripped.startswith("- "):
+            stripped = stripped[2:]
+            lead += "  "
+        prose = re.sub(r"https?://\S+|www\.\S+|\]\([^)]*\)", " ", stripped)
+        for match in re.finditer(r"[\u2014\u2013]|(?<=\s)-(?=\s)|(?<=[A-Za-z0-9])-(?=[A-Za-z0-9])", prose):
+            context = prose[max(0, match.start() - 30):match.end() + 30].strip()
+            flags.append({"severity": "error", "rule": "editorial-dash-or-hyphen", "match": context})
+    return flags
+
+
 def _mandated_safety_spans(text: str) -> set[tuple[int, int]]:
     """Exempt the standard safety sentences the pipeline requires on kratom posts.
 

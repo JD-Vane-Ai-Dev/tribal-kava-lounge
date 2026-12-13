@@ -24,7 +24,7 @@
   "faq": [
     {
       "question": "What does classic kava taste like?",
-      "answer": "Classic kava is commonly described as earthy, peppery, and root-forward; individual tastes and preparations vary."
+      "answer": "Classic kava is commonly described as earthy, peppery, and root forward; individual tastes and preparations vary."
     },
     {
       "question": "Do flavored kava drinks contain kava?",
@@ -59,7 +59,7 @@
 ---
 # What Does Kava Taste Like? A Flavor Guide for Your First Order
 
-Traditional-style kava is commonly described as earthy and peppery. A classic shell puts that root-forward flavor at the center of the drink. A crafted kava drink adds other flavors and textures, so the experience can be quite different. At Tribal Kava Lounge, the most useful first question is whether you want to explore the direct kava flavor or start with a familiar flavor pairing.
+Traditional style kava is commonly described as earthy and peppery. A classic shell puts that root forward flavor at the center of the drink. A crafted kava drink adds other flavors and textures, so the experience can be quite different. At Tribal Kava Lounge, the most useful first question is whether you want to explore the direct kava flavor or start with a familiar flavor pairing.
 
 Taste is personal. Two people can try the same style of drink and describe it differently. Treat flavor descriptions as a starting point for a conversation, not a promise that every serving or every person's reaction will be identical.
 
@@ -73,7 +73,7 @@ People use comparisons to explain an unfamiliar flavor, but comparisons have lim
 
 A shell helps you explore the base itself. A crafted drink helps you explore a particular flavor combination built around that base. Choosing the crafted version does not require an apology. Your order is a drink, not an entrance exam.
 
-Tribal's featured crafted kava drinks include Banana Pudding, Tres Leches, Strawberry Shortcake, Blue Razz Coconut, and Dubai Chocolate Pistachio. Those names give you a starting point: creamy and dessert-inspired, fruit-forward, or chocolate-led. Check the [current menu](https://www.thetribalkavalounge.com/menu) for the options available when you visit.
+Tribal's featured crafted kava drinks include Banana Pudding, Tres Leches, Strawberry Shortcake, Blue Razz Coconut, and Dubai Chocolate Pistachio. Those names give you a starting point: creamy and dessert inspired, fruit forward, or chocolate led. Check the [current menu](https://www.thetribalkavalounge.com/menu) for the options available when you visit.
 
 ## Describe sweetness, texture, and flavor separately
 
@@ -89,12 +89,12 @@ There is also a straightforward option for someone who wants a fruit drink witho
 
 ## Make the first order a conversation
 
-If the menu still feels unfamiliar, use the [first-visit guide](https://www.thetribalkavalounge.com/new-here) and ask the team to walk you through it. Knowing whether you prefer creamy, fruity, or a classic shell is enough to begin.
+If the menu still feels unfamiliar, use the [first visit guide](https://www.thetribalkavalounge.com/new-here) and ask the team to walk you through it. Knowing whether you prefer creamy, fruity, or a classic shell is enough to begin.
 
-Visit Tribal at 770 S Military Trail, Unit A1, West Palm Beach. Browse the menu before you come, then confirm current options at the counter. A helpful flavor explanation should make your choice clearer, not turn one drink into a twenty-tab research project.
+Visit Tribal at 770 S Military Trail, Unit A1, West Palm Beach. Browse the menu before you come, then confirm current options at the counter. A helpful flavor explanation should make your choice clearer, not turn one drink into a twenty tab research project.
 
 ## Sources and local details
 
-[What is kava?](https://www.thetribalkavalounge.com/what-is-kava) · [Tribal menu](https://www.thetribalkavalounge.com/menu) · [First-visit guide](https://www.thetribalkavalounge.com/new-here)
+[What is kava?](https://www.thetribalkavalounge.com/what-is-kava) · [Tribal menu](https://www.thetribalkavalounge.com/menu) · [First visit guide](https://www.thetribalkavalounge.com/new-here)
 
 **Responsible use:** Kratom products are for adults 21+ only. Valid ID required. Products are not intended to diagnose, treat, cure, or prevent any disease. Do not mix kava or kratom with alcohol or other substances. If you are pregnant, nursing, taking medications, or have health concerns, speak with a qualified professional.

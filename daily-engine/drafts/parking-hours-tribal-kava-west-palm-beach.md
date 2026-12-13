@@ -1,9 +1,9 @@
 ---
 {
   "title": "Parking, hours, and walking in at Tribal Kava Lounge",
-  "seoTitle": "Tribal Kava Lounge Parking West Palm Beach — Hours & What to Expect",
-  "metaDescription": "Practical arrival guide for 770 S Military Trail, Unit A1: where to park, current hours (daily 8 AM–2 AM, next morning), and what happens when you walk in.",
-  "dek": "Everything you need to know before arriving at Tribal Kava Lounge — free parking, current hours, and the simple steps at the door so your first visit goes smoothly.",
+  "seoTitle": "Tribal Kava Lounge Parking West Palm Beach, Hours & What to Expect",
+  "metaDescription": "Practical arrival guide for 770 S Military Trail, Unit A1: where to park, current hours (daily 8 AM, 2 AM, next morning), and what happens when you walk in.",
+  "dek": "Everything you need to know before arriving at Tribal Kava Lounge, free parking, current hours, and the simple steps at the door so your first visit goes smoothly.",
   "category": "visit",
   "tags": [
     "parking",
@@ -21,11 +21,11 @@
   "faq": [
     {
       "question": "Is there parking at Tribal Kava Lounge?",
-      "answer": "Yes — Tribal lists unlimited free parking in the open lot on-site at 770 S Military Trail, Unit A1 (https://www.thetribalkavalounge.com/visit)."
+      "answer": "Yes, Tribal lists unlimited free parking in the open lot on site at 770 S Military Trail, Unit A1 (https://www.thetribalkavalounge.com/visit)."
     },
     {
       "question": "When is Tribal open?",
-      "answer": "Current lounge hours are 8:00 AM–2:00 AM daily (next morning) (https://www.thetribalkavalounge.com/visit)."
+      "answer": "Current lounge hours are 8:00 AM, 2:00 AM daily (next morning) (https://www.thetribalkavalounge.com/visit)."
     }
   ],
   "contentFormat": "original-article",
@@ -60,7 +60,7 @@
   "writerReview": {
     "status": "pass",
     "issues": [],
-    "contentSha256": "c1533e6e6583db2acef3c7b04997055cf6890a490f149b5b8d76b54f32366991",
+    "contentSha256": "58c5dba922fcedfb8e38b2e8384a96138617642ff371b33ff0d608e24e66462b",
     "model": "verified-GBP-hours-factual-correction",
     "verifiedAt": "2026-11-12",
     "correctionScope": "Owner-authorized hours alignment with the verified Google Business Profile. Original model authorship remains in writer metadata and Git history."
@@ -69,55 +69,55 @@
 ---
 # Parking, hours, and walking in at Tribal Kava Lounge
 
-Start with the short answer: Tribal is at 770 S Military Trail, Unit A1, has unlimited free parking on-site, and is open daily from 8:00 AM to 2:00 AM the next morning (see Visit) (https://www.thetribalkavalounge.com/visit). If this is your first time, walk up to the counter, tell the team what flavor style you like, and they’ll help you pick a drink (see New Here) (https://www.thetribalkavalounge.com/new-here).
+Start with the short answer: Tribal is at 770 S Military Trail, Unit A1, has unlimited free parking on site, and is open daily from 8:00 AM to 2:00 AM the next morning (see Visit) (https://www.thetribalkavalounge.com/visit). If this is your first time, walk up to the counter, tell the team what flavor style you like, and they’ll help you pick a drink (see New Here) (https://www.thetribalkavalounge.com/new here).
 
 ## Where to park
 
-Tribal lists “unlimited free parking in the open lot on-site” at 770 S Military Trail, Unit A1 (https://www.thetribalkavalounge.com/visit). That means you can aim for the storefront lot attached to the building rather than hunting for street parking. If you’re arriving with a group, the lot makes coordinating pickup and drop-off easier — you won’t be circling for a spot while your friends wait inside.
+Tribal lists “unlimited free parking in the open lot on site” at 770 S Military Trail, Unit A1 (https://www.thetribalkavalounge.com/visit). That means you can aim for the storefront lot attached to the building rather than hunting for street parking. If you’re arriving with a group, the lot makes coordinating pickup and drop off easier, you won’t be circling for a spot while your friends wait inside.
 
-(Claim source: Visit page — address and parking details) (https://www.thetribalkavalounge.com/visit).
+(Claim source: Visit page, address and parking details) (https://www.thetribalkavalounge.com/visit).
 
 ## Hours: when the lounge is open
 
-The lounge posts daily opening at 8:00 AM with these public hours: 8:00 AM–2:00 AM every day (next morning) (https://www.thetribalkavalounge.com/visit). If you like late-night plans, the lounge now closes at 2:00 AM every night.
+The lounge posts daily opening at 8:00 AM with these public hours: 8:00 AM, 2:00 AM every day (next morning) (https://www.thetribalkavalounge.com/visit). If you like late night plans, the lounge now closes at 2:00 AM every night.
 
-(Claim source: Visit page — hours) (https://www.thetribalkavalounge.com/visit).
+(Claim source: Visit page, hours) (https://www.thetribalkavalounge.com/visit).
 
 ## What happens when you walk in
 
 You do not need to study the menu before you arrive. The practical flow is simple:
 
-- Start at the counter. Tell the person taking orders whether you prefer creamy, fruity, or less-botanical options, and ask any ingredient questions before you order (https://www.thetribalkavalounge.com/new-here). If you’re unsure, just say so — the counter team is set up to guide first-time visitors.
+- Start at the counter. Tell the person taking orders whether you prefer creamy, fruity, or less botanical options, and ask any ingredient questions before you order (https://www.thetribalkavalounge.com/new here). If you’re unsure, just say so, the counter team is set up to guide first time visitors.
 
-- If you plan to order kratom extracts or other adult-use kratom products, be ready to show valid ID: Tribal serves kratom products as 21+ and requires identification for extracts (https://www.thetribalkavalounge.com/new-here).
+- If you plan to order kratom extracts or other adult use kratom products, be ready to show valid ID: Tribal serves kratom products as 21+ and requires identification for extracts (https://www.thetribalkavalounge.com/new here).
 
 - Enjoy amenities while you sip. The Visit page lists free Wi‑Fi, pool tables, and multiple seating sections so you can study, hang out, or shoot a game during your visit (https://www.thetribalkavalounge.com/visit).
 
-- Bonus note: Tribal mentions a first drink free promotion — ask the team when you arrive (https://www.thetribalkavalounge.com/visit).
+- Bonus note: Tribal mentions a first drink free promotion, ask the team when you arrive (https://www.thetribalkavalounge.com/visit).
 
-(Claim sources: New Here — start at the counter and ordering guidance; Visit — amenities and first drink note) (https://www.thetribalkavalounge.com/new-here) (https://www.thetribalkavalounge.com/visit).
+(Claim sources: New Here, start at the counter and ordering guidance; Visit, amenities and first drink note) (https://www.thetribalkavalounge.com/new here) (https://www.thetribalkavalounge.com/visit).
 
 ## Quick tips for a smooth first visit
 
-- Don’t over-prepare: arriving without prior menu knowledge is normal. The counter staff will ask about flavor preferences and guide you toward creamy, fruity, or zero-botanical drinks (https://www.thetribalkavalounge.com/new-here).
+- Don’t over prepare: arriving without prior menu knowledge is normal. The counter staff will ask about flavor preferences and guide you toward creamy, fruity, or zero botanical drinks (https://www.thetribalkavalounge.com/new here).
 
-- Bring ID if you might try kratom products (21+). Tribal serves kratom as 21+ with valid ID; ask at the counter about kava and fruit drinks (https://www.thetribalkavalounge.com/new-here).
+- Bring ID if you might try kratom products (21+). Tribal serves kratom as 21+ with valid ID; ask at the counter about kava and fruit drinks (https://www.thetribalkavalounge.com/new here).
 
-- Use the lot: parking is free and on-site, so plan to pull into the storefront lot rather than circling for street spots (https://www.thetribalkavalounge.com/visit).
+- Use the lot: parking is free and on site, so plan to pull into the storefront lot rather than circling for street spots (https://www.thetribalkavalounge.com/visit).
 
-- Check hours before you go if you’re planning late-night plans — the lounge closes at 2:00 AM every day (https://www.thetribalkavalounge.com/visit).
+- Check hours before you go if you’re planning late night plans, the lounge closes at 2:00 AM every day (https://www.thetribalkavalounge.com/visit).
 
 ## Where to go next on the site
 
 - For more visit details and directions: https://www.thetribalkavalounge.com/visit
-- For first-visit ordering help and style guides: https://www.thetribalkavalounge.com/new-here
-- To browse first-visit drink styles and ordering help: https://www.thetribalkavalounge.com/new-here
+- For first visit ordering help and style guides: https://www.thetribalkavalounge.com/new here
+- To browse first visit drink styles and ordering help: https://www.thetribalkavalounge.com/new here
 
-Two-minute checklist before you walk in: keys, ID if you might try kratom extracts, and a quick idea of whether you like creamy or fruity flavors. Then start at the counter and let the team guide you — that’s exactly how Tribal designed the first-visit flow (https://www.thetribalkavalounge.com/new-here).
+Two minute checklist before you walk in: keys, ID if you might try kratom extracts, and a quick idea of whether you like creamy or fruity flavors. Then start at the counter and let the team guide you, that’s exactly how Tribal designed the first visit flow (https://www.thetribalkavalounge.com/new here).
 
 ## FAQ
 
-Q: Do I need to reserve parking or pay for it? A: No — the lounge lists unlimited free parking in the on-site open lot (https://www.thetribalkavalounge.com/visit).
+Q: Do I need to reserve parking or pay for it? A: No, the lounge lists unlimited free parking in the on site open lot (https://www.thetribalkavalounge.com/visit).
 
 Q: Can I order online or through delivery? A: The Visit page notes ordering through DoorDash is available; check the menu or DoorDash for current delivery options (https://www.thetribalkavalounge.com/visit).
 
