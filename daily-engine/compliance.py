@@ -406,6 +406,7 @@ def check_publishable(text: str, source_urls: list[str], now: datetime | None = 
                 or review.get('status') != 'pass' or review.get('issues') != []
                 or review.get('contentSha256') != article_review_hash(meta, body)):
             reject('writer-review-required', 'Exact current article must pass the grounded writer review')
+    flags.extend(dash_style_flags(body, meta))
     visible_fields = [meta.get(k, "") for k in ("title", "seoTitle", "metaDescription", "dek", "category", "primaryKeyword", "tags", "keywords", "faq")]
     visible_meta = " ".join(str(field) for field in visible_fields)
     flags.extend(check_text(body + "\n" + visible_meta, context="daily")["flags"])
