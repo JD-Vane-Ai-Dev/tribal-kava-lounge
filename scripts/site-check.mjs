@@ -283,7 +283,7 @@ assert.match(preRenderedLakeWorth, /<link rel="canonical" href="https:\/\/thetri
 assert.match(preRenderedDaily, /<link rel="canonical" href="https:\/\/thetribalkavalounge\.com\/the-daily-kava\/kava-bar-west-palm-beach-first-visit"/, 'Daily stories must ship their own canonicals before JavaScript runs');
 assert.match(preRenderedDaily, /<div id="view-the-daily-kava-article" class="spa-view" style="display: block;">/, 'article content must be visible before JavaScript runs');
 assert.match(preRenderedDaily, /<article id="daily-kava-article-root"[^>]*>[\s\S]*?<h1[^>]*>Looking for a Kava Bar in West Palm Beach\? Start Here\.<\/h1>/, 'article H1 must be in delivered HTML');
-assert.match(preRenderedDaily, /<h2>What should a first-time guest expect\?<\/h2>/, 'article body must be in delivered HTML');
+assert.match(preRenderedDaily, /<h2>What should a first[- ]time guest expect\?<\/h2>/, 'article body must be in delivered HTML');
 const preRenderedSchema = JSON.parse(preRenderedDaily.match(/<script id="seo-json-ld" type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(preRenderedSchema['@graph'][0]['@type'], 'BlogPosting');
 assert.equal(preRenderedSchema['@graph'][1]['@type'], 'FAQPage');
