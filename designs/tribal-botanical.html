@@ -75,8 +75,13 @@ main{overflow:hidden}.eyebrow{font-size:12px;text-transform:uppercase;letter-spa
 .daily-featured-card h3{color:#f6efe1;font:800 clamp(23px,2vw,32px)/1.12 var(--display);text-transform:uppercase;margin:17px 0 13px}
 .daily-featured-card p{color:#dae1d1;font-size:13px;line-height:1.65;margin:0 0 26px}
 .daily-featured-read{color:#d2e8a0;font-size:12px;font-weight:800;margin-top:auto;text-transform:uppercase;letter-spacing:.07em}
+.daily-index{margin-top:34px;border-top:1px solid #476451;padding-top:26px}
+.daily-index .eyebrow{margin-bottom:14px}
+.daily-index-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.daily-index-list a{color:#dae1d1;font-size:14px;line-height:1.5;text-decoration:none;display:block;padding:8px 0;border-bottom:1px solid #2f4a38}
+.daily-index-list a:hover,.daily-index-list a:focus-visible{color:#d2e8a0;text-decoration:underline}
 @media(max-width:990px){.daily-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.daily-head{align-items:start;flex-direction:column}.daily-featured-card:last-child{grid-column:1/-1;min-height:200px}}
-@media(max-width:700px){.daily-featured-grid{grid-template-columns:1fr}.daily-featured-card:last-child{grid-column:auto;min-height:240px}.daily-featured-card{min-height:240px}.daily-section{padding:65px 0}}
+@media(max-width:700px){.daily-featured-grid{grid-template-columns:1fr}.daily-featured-card:last-child{grid-column:auto;min-height:240px}.daily-featured-card{min-height:240px}.daily-section{padding:65px 0}.daily-index-list{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.daily-featured-card{transition:none}.daily-featured-card:hover{transform:none}}
 
 @media(max-width:990px){.navlinks a:not(.nav-cta){display:none}.hero{grid-template-columns:1fr 1fr;min-height:590px}.hero-left{padding-left:32px;padding-right:25px}.hero-foot{margin-top:35px}.intro{grid-template-columns:1fr}.intro-photo{max-width:580px}.visit{grid-template-columns:1fr}.venue-layout{grid-template-columns:1fr}.venue-price{border-left:0;border-top:1px solid #756447;padding:25px 0 0}.program-content{padding:40px}}
@@ -164,6 +169,10 @@ main{overflow:hidden}.eyebrow{font-size:12px;text-transform:uppercase;letter-spa
 <p class="body-lg">Stories for people curious about kava, good drinks and places worth hanging out. Read something useful before your next visit.</p>
 </div><a href="/the-daily-kava" class="action outline">Explore the blog <span aria-hidden="true">↗</span></a></div>
 <div class="daily-featured-grid" data-daily-home-cards><!-- DAILY_HOME_CARDS --></div>
+<nav class="daily-index" aria-labelledby="daily-index-heading">
+<p class="eyebrow" id="daily-index-heading">Every guide in The Daily Kava</p>
+<ul class="daily-index-list"><!-- DAILY_ALL_GUIDES --></ul>
+</nav>
 </div></section>
 
 <section class="block" id="visit"><div class="wrap visit"><div><p class="eyebrow">Find your way here</p><h2 class="display2">JUST AROUND<br>THE CORNER.<br>FEELS LIKE<br>YOUR PLACE.</h2><p class="address"><strong>770 S Military Trail, Unit A1</strong><br>West Palm Beach, FL 33415</p><p class="visit-hours"><strong>Hours:</strong> Every day 8:00 AM–2:00 AM (next morning)</p><div class="visit-actions"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=770+S+Military+Trail+Unit+A1,+West+Palm+Beach,+FL+33415" class="action primary" target="_blank" rel="noopener">Get directions ↗</a><a href="tel:+15613550561" class="action outline">Call the lounge ↗</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tribal+Kava+Lounge&amp;query_place_id=ChIJFe_zmzQp2YgRh1ooSVUot9Y" class="action outline" target="_blank" rel="noopener" data-conversion="google_reviews">Google listing &amp; hours ↗</a></div></div><div class="visit-photo"><img src="/images/tribal-community-game-night.webp" loading="lazy" width="1000" height="1250" alt="Actual guests during an event at Tribal Kava Lounge"><span>See you at Tribal · West Palm Beach</span></div></div></section>

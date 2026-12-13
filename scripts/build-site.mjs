@@ -248,6 +248,17 @@ function renderRouteHtml(route, metadata) {
   }
   if (post) {
     const faq = (post.faq || []).map(item => `<details><summary>${escapeHtml(item.question)}</summary><p>${escapeHtml(item.answer)}</p></details>`).join('');
+    // Link every article to siblings so none depends on a single hub link.
+    const related = [...dailyPosts]
+      .filter(item => item.slug !== post.slug)
+      .sort((a, b) => (b.category === post.category) - (a.category === post.category)
+        || b.modified.localeCompare(a.modified) || a.slug.localeCompare(b.slug))
+      .slice(0, 6);
+    const relatedHtml = related.length
+      ? `<section class="daily-related"><h2>More from The Daily Kava</h2><ul>${related
+          .map(item => `<li><a href="/the-daily-kava/${item.slug}">${escapeHtml(item.title)}</a></li>`)
+          .join('')}</ul></section>`
+      : '';
     const article = `<a class="daily-back" href="/the-daily-kava">← The Daily Kava</a>
       <p class="daily-card-meta">${escapeHtml(post.category)} · ${escapeHtml(post.date)}</p>
       <h1 class="daily-article-title">${escapeHtml(post.title)}</h1>
@@ -255,6 +266,7 @@ function renderRouteHtml(route, metadata) {
       <div class="daily-article-body">${post.body}</div>
       ${faq ? `<section class="daily-faq"><h2>Quick answers</h2>${faq}</section>` : ''}
       ${articleActions(post)}
+      ${relatedHtml}
       <p><a href="/the-daily-kava">More stories</a></p>`;
     rendered = rendered.replace('<article id="daily-kava-article-root" class="daily-article"></article>',
       () => `<article id="daily-kava-article-root" class="daily-article">${article}</article>`);
@@ -321,13 +333,23 @@ if (!botanical.includes('<!-- DAILY_HOME_CARDS -->') || featuredDailyPosts.lengt
   throw new Error('Daily Kava homepage: approved catalog or preview marker missing');
 botanical = botanical.replace('<!-- DAILY_HOME_CARDS -->', featuredDailyMarkup);
 
+// Crawlable index of every published guide, so no article is orphaned
+// behind a JavaScript-only grid. Order matches the archive page.
+const allGuideItems = [...dailyPosts]
+  .sort((a,b) => b.modified.localeCompare(a.modified) || b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug))
+  .map(post => `<li><a href="/the-daily-kava/${post.slug}">${escapeHtml(post.title)}</a></li>`)
+  .join('\n');
+if (!botanical.includes('<!-- DAILY_ALL_GUIDES -->'))
+  throw new Error('Daily Kava homepage: all-guides marker missing');
+botanical = botanical.replace('<!-- DAILY_ALL_GUIDES -->', allGuideItems);
+
 botanical = botanical
   .replace('<meta name="robots" content="noindex,nofollow">', '<meta name="robots" content="index,follow">')
-  .replace('<meta name="description" content="Design exploration for Tribal Kava Lounge, West Palm Beach. Not the current public homepage.">', '<meta name="description" content="Visit Tribal Kava Lounge in West Palm Beach for kava, botanical drinks, pool, games, and an alcohol-free hangout at 770 S Military Trail.">')
-  .replace('<title>Tribal Kava Lounge — Botanical Kava Bar Design</title>', '<title>Tribal Kava Lounge | Kava Bar &amp; Social Lounge in West Palm Beach</title>')
+  .replace('<meta name="description" content="Design exploration for Tribal Kava Lounge, West Palm Beach. Not the current public homepage.">', '<meta name="description" content="Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Free parking, pool tables, open daily 8 AM–2 AM, first-timer friendly.">')
+  .replace('<title>Tribal Kava Lounge — Botanical Kava Bar Design</title>', '<title>Kava Bar in West Palm Beach | Tribal Kava Lounge</title>')
   .replace(/<div class="preview-ribbon">[\s\S]*?<\/div>\s*/, '')
   .replace('</head>', () => `\n<meta name="theme-color" content="#13251e">\n<meta name="google-site-verification" content="zXsp7qWCsUyKjaGf-yWfi92M_A_csa1mz6SO2WbTjP0">\n<meta name="msvalidate.01" content="988E2FE2A28E101485C326DA89BB091C">\n<link rel="canonical" href="https://thetribalkavalounge.com/">
-<link rel="alternate" type="application/rss+xml" title="The Daily Kava" href="/feed.xml">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Tribal Kava Lounge">\n<meta property="og:title" content="Tribal Kava Lounge | Kava Bar & Social Lounge in West Palm Beach">\n<meta property="og:description" content="Come for the kava. Stay for the people. Experience West Palm Beach's alcohol-free neighborhood lounge.">\n<meta property="og:url" content="https://thetribalkavalounge.com/">\n<meta property="og:image" content="https://thetribalkavalounge.com/images/tribal-community-game-night.webp">\n<meta name="twitter:card" content="summary_large_image">\n<script id="seo-json-ld" type="application/ld+json">${homeSchemaMatch[1]}</script>\n</head>`)
+<link rel="alternate" type="application/rss+xml" title="The Daily Kava" href="/feed.xml">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="Tribal Kava Lounge">\n<meta property="og:title" content="Kava Bar in West Palm Beach | Tribal Kava Lounge">\n<meta property="og:description" content="Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Open daily 8 AM–2 AM.">\n<meta property="og:url" content="https://thetribalkavalounge.com/">\n<meta property="og:image" content="https://thetribalkavalounge.com/images/tribal-community-game-night.webp">\n<meta name="twitter:card" content="summary_large_image">\n<script id="seo-json-ld" type="application/ld+json">${homeSchemaMatch[1]}</script>\n</head>`)
   .replace('</body></html>', '<script src="/site-config.js" defer></script>\n<script src="/analytics.js" defer></script>\n</body></html>');
 if (/preview only|design exploration|noindex|\/events\/venue|\$250/i.test(botanical)) {
   throw new Error('Botanical production homepage contains preview or venue-rental promotion');

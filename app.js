@@ -5,8 +5,8 @@ const SITE_ORIGIN = (window.TRIBAL_SITE_CONFIG && window.TRIBAL_SITE_CONFIG.cano
 // SEO Metadata Database
 const seoDatabase = {
     'home': {
-        title: 'Tribal Kava Lounge | Kava Bar & Kratom Tea in West Palm Beach, FL',
-        description: 'Visit Tribal Kava Lounge in West Palm Beach for traditional kava shells, brewed kratom tea, crafted drinks, games, events, and a welcoming alcohol-free night out. Kratom 21+ only.',
+        title: 'Kava Bar in West Palm Beach | Tribal Kava Lounge',
+        description: 'Kava shells, kratom tea and crafted drinks at 770 S Military Trail. Free parking, pool tables, open daily 8 AM–2 AM, first-timer friendly.',
         h1: 'A kava bar in West Palm Beach',
         slug: '/',
         schema: {
@@ -55,7 +55,7 @@ const seoDatabase = {
     },
     'menu': {
         title: 'Menu | Kava Shells, Kratom Tea & Crafted Drinks in West Palm Beach',
-        description: 'See current in-lounge prices plus the verified DoorDash pickup menu for kava shells, botanical tea, slushies, shots, flavors, and boosts at Tribal Kava Lounge. Kratom is 21+ only.',
+        description: 'Kava shells, crafted kava drinks, kratom tea (21+) and fruit drinks with in-lounge prices, plus the verified DoorDash pickup menu for Tribal Kava Lounge.',
         h1: 'Kava, Tea & Crafted Drink Menu',
         slug: '/menu',
         schema: {
@@ -319,7 +319,7 @@ const seoDatabase = {
     },
     'kava-bars-west-palm-beach': {
         title: 'Kava Bars in West Palm Beach | Tribal Kava Lounge',
-        description: 'Tribal Kava Lounge is an open kava bar in West Palm Beach at 770 S Military Trail, Unit A1. Hours, $2 Tuesday, Friday Lotería, and directions — not the closed 404 S Military Trail listing.',
+        description: 'Comparing kava bars in West Palm Beach? Hours, prices, parking and what to expect at Tribal — 770 S Military Trail, open daily 8 AM–2 AM.',
         h1: 'Kava bars in West Palm Beach',
         slug: '/kava-bars-west-palm-beach',
         schema: {
