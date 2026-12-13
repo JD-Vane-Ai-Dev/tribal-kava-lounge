@@ -139,7 +139,7 @@ def dash_style_flags(body: str, meta: dict[str, Any] | None = None) -> list[dict
     parts = [body]
     if meta:
         parts.extend(str(meta.get(k, "")) for k in
-                     ("title", "seoTitle", "metaDescription", "dek", "primaryKeyword", "tags", "keywords", "faq"))
+                     ("title", "seoTitle", "metaDescription", "dek", "primaryKeyword", "faq"))
     flags = []
     for line in "\n".join(parts).splitlines():
         stripped = line.lstrip()
