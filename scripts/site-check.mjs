@@ -27,7 +27,7 @@ const preRenderedHome = await read('dist/index.html');
 const preRenderedVisit = await read('dist/visit/index.html');
 const preRenderedLoteria = await readFile(path.join(root, 'dist/events/friday-loteria/index.html'), 'utf8');
 const preRenderedLakeWorth = await readFile(path.join(root, 'dist/nearby/lake-worth/index.html'), 'utf8');
-const preRenderedDaily = await readFile(path.join(root, 'dist/the-daily-kava/kava-bar-west-palm-beach-first-visit/index.html'), 'utf8');
+const preRenderedDaily = await readFile(path.join(root, 'dist/the-daily-kava/first-time-kava-lounge-faq/index.html'), 'utf8');
 const publishedImages = (await readdir(path.join(root, 'dist/images'))).sort();
 
 function readRouteSchema(document, route) {
@@ -280,16 +280,16 @@ assert.match(preRenderedMenu, /<link rel="canonical" href="https:\/\/thetribalka
 assert.match(preRenderedMenu, /<title>Menu \| Kava Shells, Kratom Tea &amp; Crafted Drinks in West Palm Beach<\/title>/, 'menu must ship route-specific title metadata');
 assert.match(preRenderedLoteria, /<link rel="canonical" href="https:\/\/thetribalkavalounge\.com\/events\/friday-loteria"/, 'Lotería must ship its own canonical before JavaScript runs');
 assert.match(preRenderedLakeWorth, /<link rel="canonical" href="https:\/\/thetribalkavalounge\.com\/nearby\/lake-worth"/, 'Lake Worth page must ship its own canonical before JavaScript runs');
-assert.match(preRenderedDaily, /<link rel="canonical" href="https:\/\/thetribalkavalounge\.com\/the-daily-kava\/kava-bar-west-palm-beach-first-visit"/, 'Daily stories must ship their own canonicals before JavaScript runs');
+assert.match(preRenderedDaily, /<link rel="canonical" href="https:\/\/thetribalkavalounge\.com\/the-daily-kava\/first-time-kava-lounge-faq"/, 'Daily stories must ship their own canonicals before JavaScript runs');
 assert.match(preRenderedDaily, /<div id="view-the-daily-kava-article" class="spa-view" style="display: block;">/, 'article content must be visible before JavaScript runs');
-assert.match(preRenderedDaily, /<article id="daily-kava-article-root"[^>]*>[\s\S]*?<h1[^>]*>Looking for a Kava Bar in West Palm Beach\? Start Here\.<\/h1>/, 'article H1 must be in delivered HTML');
-assert.match(preRenderedDaily, /<h2>What should a first[- ]time guest expect\?<\/h2>/, 'article body must be in delivered HTML');
+assert.match(preRenderedDaily, /<article id="daily-kava-article-root"[^>]*>[\s\S]*?<h1[^>]*>First Time at a Kava Bar\? What to Expect, Order, and Ask<\/h1>/, 'article H1 must be in delivered HTML');
+assert.match(preRenderedDaily, /<h2>Start\ with\ one\ sentence\ at\ the\ counter<\/h2>/, 'article body must be in delivered HTML');
 const preRenderedSchema = JSON.parse(preRenderedDaily.match(/<script id="seo-json-ld" type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 assert.equal(preRenderedSchema['@graph'][0]['@type'], 'BlogPosting');
 assert.equal(preRenderedSchema['@graph'][1]['@type'], 'FAQPage');
 assert.ok(preRenderedSchema['@graph'][1].mainEntity.every(item => preRenderedDaily.includes(item.name)), 'schema questions must match visible FAQ content');
 const preRenderedIndex = await read('dist/the-daily-kava/index.html');
-assert.match(preRenderedIndex, /<div id="daily-kava-grid"[^>]*>[\s\S]*?<a href="\/the-daily-kava\/kava-bar-west-palm-beach-first-visit">/, 'article discovery links must be in delivered HTML');
+assert.match(preRenderedIndex, /<div id="daily-kava-grid"[^>]*>[\s\S]*?<a href="\/the-daily-kava\/first-time-kava-lounge-faq">/, 'article discovery links must be in delivered HTML');
 assert.match(preRenderedMenu, /<div id="view-menu" class="spa-view" style="display: block;">/, 'static menu must be visible without JavaScript');
 assert.match(html, /daily-kava\.js/, 'public Daily Kava feed must be loaded');
 assert.match(html, /analytics\.js/, 'conversion tracker must be loaded');
@@ -383,7 +383,7 @@ assert.equal((app.match(/seoKey: 'nearby-(?:west-palm-beach|lake-worth|greenacre
 assert.doesNotMatch(html, /Online ordering is also coming soon/, 'FAQ must not contradict the live DoorDash link');
 assert.match(robots, /thetribalkavalounge\.com\/sitemap\.xml/, 'robots sitemap must be canonical');
 assert.doesNotMatch(sitemap, /kratom-regulation|botanical-drink-trends|kava-bars-across-america/, 'unsafe legacy Daily URLs must not be indexed');
-assert.match(sitemap, /\/the-daily-kava\/crafted-kava-drinks/, 'new crafted-kava article URL must be indexed');
+assert.match(sitemap, /\/the-daily-kava\/traditional-kava-shell-sizes-tribal/, 'the consolidated shells article must be indexed');
 assert.doesNotMatch(sitemap, /\/the-daily-kava\/what-is-a-kava-cloud/, 'retired Cloud article URL must not be indexed');
 const dailyPosts = runInNewContext(`${dailyKava}\n; dailyKavaPosts;`, Object.create(null), {
   timeout: 1000,

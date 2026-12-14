@@ -667,7 +667,7 @@
           {
             "severity": "error",
             "rule": "editorial-unrelated-topic",
-            "match": "The friend who asks what is in everybody’s drink"
+            "match": "The friend who asks what is in everybody\u2019s drink"
           }
         ],
         "required_additions": [],
@@ -753,6 +753,18 @@
       "published_at": "2026-12-14T14:43:53.278119+00:00",
       "published_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
       "published_url": "https://thetribalkavalounge.com/the-daily-kava/traditional-kava-shell-sizes-tribal"
+    },
+    {
+      "file": "drafts/weekly-events-west-palm-beach-kava-lounge.md",
+      "created_at": "2026-12-14T23:31:44.249799+00:00",
+      "status": "staged",
+      "source_urls": [
+        "https://www.thetribalkavalounge.com/events",
+        "https://www.thetribalkavalounge.com/menu",
+        "https://www.thetribalkavalounge.com/visit",
+        "https://www.thetribalkavalounge.com/plan-your-visit",
+        "https://www.thetribalkavalounge.com/venue-rental"
+      ]
     }
   ]
 }

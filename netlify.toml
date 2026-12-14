@@ -63,3 +63,55 @@
 
 [build.processing.html]
   pretty_urls = false
+
+# Consolidated Daily Kava pages. Thin posts were merged into the deeper page
+# that now owns the intent, so the old URLs keep their value.
+[[redirects]]
+  from = "/the-daily-kava/two-dollar-kava-tuesday-west-palm-beach"
+  to = "/the-daily-kava/weekly-events-west-palm-beach-kava-lounge"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/private-events-west-palm-beach-alcohol-free"
+  to = "/the-daily-kava/weekly-events-west-palm-beach-kava-lounge"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/alcohol-free-date-night-west-palm-beach"
+  to = "/the-daily-kava/weekly-events-west-palm-beach-kava-lounge"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/late-night-study-spot-west-palm-beach"
+  to = "/the-daily-kava/late-night-kava-west-palm-beach"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/things-to-do-west-palm-beach-after-9-pm"
+  to = "/the-daily-kava/late-night-kava-west-palm-beach"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/non-alcoholic-nightlife-west-palm-beach"
+  to = "/the-daily-kava/late-night-kava-west-palm-beach"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/kava-bar-west-palm-beach-first-visit"
+  to = "/the-daily-kava/first-time-kava-lounge-faq"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/kava-near-lake-worth-greenacres-palm-springs-haverhill"
+  to = "/the-daily-kava/best-kava-bars-west-palm-beach"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/crafted-kava-drinks"
+  to = "/the-daily-kava/traditional-kava-shell-sizes-tribal"
+  status = 301
+
+[[redirects]]
+  from = "/the-daily-kava/how-to-make-kratom-tea-taste-delicious"
+  to = "/the-daily-kava/kratom-tea-at-a-kava-bar"
+  status = 301

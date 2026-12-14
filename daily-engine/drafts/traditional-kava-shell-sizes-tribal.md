@@ -66,7 +66,7 @@
   "writerReview": {
     "status": "pass",
     "issues": [],
-    "contentSha256": "68f10c77b81abb981a0268e9120649ef967bfb70cdccc974f19dfaba14cbb1c9"
+    "contentSha256": "c0fa4bfc9697c83943e1d8ed3ffe8077fa3ffbf6a6a29f0c042a1de5e75bbc86"
   }
 }
 ---
@@ -120,6 +120,18 @@ Most first time visitors do well starting with a Single Shell, either plain or w
 If you are coming in with a group and everyone is at different experience levels, it is completely normal for one person to order a Single while someone else goes straight to a Triple. There is no wrong order, and the kavatender is there to help you figure out what fits.
 
 The [Tribal menu](https://www.thetribalkavalounge.com/menu) has current in lounge prices and the full list of flavor and syrup options. Prices shown here reflect current in lounge prices as of the menu's last verified date.
+
+## Shells and Crafted Drinks, Side by Side
+
+A shell and a crafted kava drink start from the same place and end up somewhere different. The shell is the traditional format: a small serving, earthy and root forward, and the version most regulars order first when they are comparing one visit to the next.
+
+A crafted kava drink takes the same base and builds flavor around it. The texture is creamy rather than thin, the presentation looks like something you would order on purpose, and the flavors are ones people already recognize. The current list runs Banana Pudding, Tres Leches, Strawberry Shortcake, Blue Razz Coconut and Dubai Chocolate Pistachio.
+
+Choosing between them is not a test of experience. If you want to know what kava tastes like, order a shell. If you want the first sip to be easy, order crafted. Most people end up ordering one of each across a couple of visits, and nobody at the bar will find that strange.
+
+## Which One to Order First
+
+Sweet and creamy people should start with Banana Pudding or Tres Leches. Someone who wants bright and loud should take Blue Razz Coconut. If richness is the point, Dubai Chocolate Pistachio earns its long name. The full list sits on the [menu](https://www.thetribalkavalounge.com/menu), and a shell can be added alongside any of them later in the evening.
 
 ## Sources and local details
 

@@ -99,6 +99,20 @@ Tribal is at 770 S Military Trail, Unit A1, West Palm Beach. Use the [visit page
 
 The useful goal for a first visit is straightforward: understand what you are ordering, find a comfortable way to spend your time, and know what you would like to ask next. You can arrive curious. That is enough preparation.
 
+## What to Say at the Bar on Your First Visit
+
+You do not need the vocabulary before you walk in. Tell the person at the bar it is your first time and roughly what you like, and they will translate the menu into normal language. There is no quiz at the door and no correct order.
+
+Three paths cover almost everyone. If you like sweet and creamy, start with a crafted kava drink, which is the dessert leaning side of the menu. If you want the traditional format, ask for a shell and the team will walk you through sizes. If you came with friends but are skipping the botanicals, a fruit drink keeps you in the conversation.
+
+Nobody expects research. The only decision you are making at the counter is whether your first impression of kava should be earthy or sweet, and both answers are correct.
+
+## The Room Around You
+
+The lounge is at 770 S Military Trail, Unit A1, in West Palm Beach, convenient to Lake Worth, Greenacres, Palm Springs and Haverhill. Parking is free in the open lot outside, so the evening does not start with a garage. Hours run from 8:00 AM to 2:00 AM every day, which covers a morning laptop session, an afternoon meetup and the friend who says one more game while already holding the cue.
+
+Beyond the bar there are several seating sections, pool tables and free WiFi. Tuesday afternoon brings $2 single shells from 2:00 PM to 5:00 PM, Friday brings Lotería at 9 PM, and karaoke runs on announced nights. The [events page](https://www.thetribalkavalounge.com/events) carries the current lineup, and the [new here guide](https://www.thetribalkavalounge.com/new-here) is the short version if you want this on one screen.
+
 ## Sources and local details
 
 [Tribal first visit guide](https://www.thetribalkavalounge.com/new-here) · [Tribal menu](https://www.thetribalkavalounge.com/menu) · [Tribal location and hours](https://www.thetribalkavalounge.com/visit) · [Tribal events](https://www.thetribalkavalounge.com/events)

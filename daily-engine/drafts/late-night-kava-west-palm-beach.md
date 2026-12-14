@@ -74,7 +74,7 @@
   "writerReview": {
     "status": "pass",
     "issues": [],
-    "contentSha256": "0200bec8f5de643a8b46c7aa9a85cd714893aab55824168586fc2a656c251ca8"
+    "contentSha256": "0d420b5da7e71e81273a79ed7890ccf7228680e66e66a0208602de90da0fde6f"
   }
 }
 ---
@@ -125,6 +125,26 @@ Kratom is different. Every kratom product on the menu, brewed tea, crafted krato
 The staff will ask. It's a quick check and then you're on your way to whatever you ordered.
 
 If you're new to either drink and want to get oriented before you show up, the [new here guide](https://www.thetribalkavalounge.com/new-here) walks through what to expect at the counter, how to pick a first order based on what you normally like to drink, and what the difference is between kava and kratom on the menu. Worth a two minute read if you've never been.
+
+## Working Late Without Getting Moved Along
+
+The room is open until 2:00 AM every day, which makes it the rare West Palm Beach address where a laptop is not an apology. Free WiFi covers the room, the seating is divided into sections rather than one long bench, and there is an open lot outside so parking is not a separate negotiation at eleven at night.
+
+Morning and afternoon are the quietest hours for anything that needs concentration. Early evening still works. Later in the night the room gets social, and on event nights it gets loud enough that a call would be a mistake. If the project needs silence, come before eight. If it needs company, come after.
+
+Order once, sit down, and do not feel obligated to keep refreshing a drink to justify the table. Nobody is walking past with a check. The ones working late usually take a shell or a crafted kava drink, a water, and a charger they remembered.
+
+## The Night Out Version, With Nothing to Drink
+
+The other reason to be here after nine is that the alternative in most of the county is a restaurant that closed the dessert menu and started stacking chairs. A lounge keeps the evening open. Pool is free to play. Karaoke runs on announced nights. Friday brings Lotería at 9 PM with $1 boards, and Friday is also when the tables fill with people who came for one game and stayed for four.
+
+If a group of three or four arrives together, claim a pool table, order a round, and let the night decide. Two people? Sit where you can see the room and let the Lotería table do the entertaining on a Friday. Alone? The bar is the right seat, and the team will talk to you about what you are drinking, which is more than most places manage at that hour.
+
+## If You Are Deciding at Ten
+
+At ten at night most of West Palm Beach offers dinner service or nothing. Here the night is still starting. The pool tables are open, the bar is serving shells and crafted kava drinks, and the room runs until 2:00 AM.
+
+Worth knowing before you drive over: parking is free and directly outside, the address is 770 S Military Trail, Unit A1, and kratom is served to guests 21 and older with ID. Everything else, including what is on tonight, is on the [events page](https://www.thetribalkavalounge.com/events).
 
 ## Sources and local details
 
