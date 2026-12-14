@@ -4,6 +4,8 @@ on:
   # Runs in GitHub Actions. No external scheduler, no Azure job.
   schedule:
     - cron: '17 13 * * *'   # 13:17 UTC = 08:17 ET daily
+    - cron: '40 15 * * *'   # safety net: GitHub sometimes skips a slot, the daily
+                            # writer limit stops a second article on the same day
   workflow_dispatch:
 
 concurrency:
