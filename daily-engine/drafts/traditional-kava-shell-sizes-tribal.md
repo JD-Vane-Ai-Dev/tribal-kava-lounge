@@ -66,7 +66,7 @@
   "writerReview": {
     "status": "pass",
     "issues": [],
-    "contentSha256": "1715d96ee21bda9f6cbb62c2255de9ce75fa8a86f56bcd5d753e3cd11ff8a168"
+    "contentSha256": "68f10c77b81abb981a0268e9120649ef967bfb70cdccc974f19dfaba14cbb1c9"
   }
 }
 ---
@@ -78,7 +78,7 @@ If you have looked at the traditional kava section of the Tribal menu and wonder
 
 At Tribal Kava Lounge in West Palm Beach, traditional kava is served cold in a shell, which is the classic vessel used in Pacific Island kava culture. The shell format is not a stylistic flourish. It connects the drink to the communal tradition behind it, where kava has been shared in shells across Fiji, Vanuatu, Tonga, and other Pacific communities for generations. If you want more background on the plant and where it comes from, the [what is kava](https://www.thetribalkavalounge.com/what-is-kava) page covers the cultural and botanical context without repeating it here.
 
-The traditional shells at Tribal are the earthy, root-forward version of kava. They are not sweetened or blended into a dessert format the way crafted kava drinks are. If you are brand new and not sure whether you want to start with something more approachable, the [full menu](https://www.thetribalkavalounge.com/menu) lays out both categories side by side so you can compare before you order.
+The traditional shells at Tribal are the earthy, root forward version of kava. They are not sweetened or blended into a dessert format the way crafted kava drinks are. If you are brand new and not sure whether you want to start with something more approachable, the [full menu](https://www.thetribalkavalounge.com/menu) lays out both categories side by side so you can compare before you order.
 
 ## The Four Shell Sizes, Broken Down
 
@@ -88,7 +88,7 @@ Tribal lists four traditional shell options. Three of them follow a straightforw
 
 **Double Shell, $9.** Two shells worth of kava in one order. The price works out to less per shell than buying two singles separately, which is part of why regulars often go straight to the Double once they know they enjoy the flavor. The customization options are the same as the Single.
 
-**Triple Shell, $13.** Three shells. Same logic as the Double, just more of it. At $13 for three pours, the per-shell cost continues to drop compared to ordering singles one at a time. This is the option for someone who has been before, knows what they like, and is settling in for a longer sit.
+**Triple Shell, $13.** Three shells. Same logic as the Double, just more of it. At $13 for three pours, the per shell cost continues to drop compared to ordering singles one at a time. This is the option for someone who has been before, knows what they like, and is settling in for a longer sit.
 
 **K.O. Shell, $10.** This one does not follow the numbered volume pattern. The menu describes it as "our stronger house shell," which puts it in a different category from the Single, Double, and Triple. It is not simply a larger pour. It is a distinct product with its own character, priced at $10. If you are curious about what sets it apart from the others, that is a good question to bring to your kavatender directly.
 
@@ -109,17 +109,17 @@ One more number worth knowing: on Tuesdays from 2 PM to 5 PM, Single Shells drop
 
 Traditional shells are earthy and peppery by nature. That flavor is genuine and worth trying on its own terms, but Tribal also gives you ways to shape it. When ordering for DoorDash pickup, Single and Double Shells include a required syrup choice: Brown Cinnamon Sugar, French Vanilla, Hazelnut, or None. You can also add one optional flavor from 18 choices, including Horchata, Passion Mango, Strawberry, Tamarind, and others.
 
-In the lounge, your kavatender can walk you through what is available and what tends to work well together. The menu suggests French Vanilla with no added flavor as an easy first pickup order, and Brown Cinnamon Sugar with Horchata as a flavor-forward option. Neither of those is a rule. They are starting points.
+In the lounge, your kavatender can walk you through what is available and what tends to work well together. The menu suggests French Vanilla with no added flavor as an easy first pickup order, and Brown Cinnamon Sugar with Horchata as a flavor forward option. Neither of those is a rule. They are starting points.
 
-If you want something that skips the earthy kava flavor entirely, the crafted kava drinks (Banana Pudding, Strawberry Shortcake, La Nube Tres Leches, Dubai Chocolate Pistachio, Blue Razz Coconut) are built around dessert-style flavor profiles at $10 each. They still contain kava root. They just taste nothing like a plain shell.
+If you want something that skips the earthy kava flavor entirely, the crafted kava drinks (Banana Pudding, Strawberry Shortcake, La Nube Tres Leches, Dubai Chocolate Pistachio, Blue Razz Coconut) are built around dessert style flavor profiles at $10 each. They still contain kava root. They just taste nothing like a plain shell.
 
 ## Choosing Your First Shell
 
-Most first-time visitors do well starting with a Single Shell, either plain or with a syrup, before deciding whether to go further. The Double and Triple make more sense once you have a baseline. The K.O. is worth asking about specifically because the menu does not spell out exactly what makes it distinct, and your kavatender will have a more useful answer than any written guide can.
+Most first time visitors do well starting with a Single Shell, either plain or with a syrup, before deciding whether to go further. The Double and Triple make more sense once you have a baseline. The K.O. is worth asking about specifically because the menu does not spell out exactly what makes it distinct, and your kavatender will have a more useful answer than any written guide can.
 
 If you are coming in with a group and everyone is at different experience levels, it is completely normal for one person to order a Single while someone else goes straight to a Triple. There is no wrong order, and the kavatender is there to help you figure out what fits.
 
-The [Tribal menu](https://www.thetribalkavalounge.com/menu) has current in-lounge prices and the full list of flavor and syrup options. Prices shown here reflect current in-lounge prices as of the menu's last verified date.
+The [Tribal menu](https://www.thetribalkavalounge.com/menu) has current in lounge prices and the full list of flavor and syrup options. Prices shown here reflect current in lounge prices as of the menu's last verified date.
 
 ## Sources and local details
 

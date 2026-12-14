@@ -13,7 +13,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from bedrock_writer import BedrockWriter, WriterConnectionError, configured
-from compliance import TOPIC_ANCHOR, TRUSTED_RESPONSIBLE_USE_FOOTER, article_review_hash
+from compliance import (TOPIC_ANCHOR, TRUSTED_RESPONSIBLE_USE_FOOTER, article_review_hash,
+                        normalize_dashes)
 from writer_research import fetch_sources, SourceResearchError
 
 ORIGIN = 'https://www.thetribalkavalounge.com'
@@ -240,6 +241,15 @@ only the narrower brief; do not paraphrase an existing article into a new URL.
         if edited.get('holdReason'):
             raise ValueError('Voice editor held the brief because the evidence is insufficient')
         meta, body, issues = compose(edited, topic, sources, today, os.environ['BEDROCK_MODEL_ID'])
+        # Models are told not to use dashes and still reach for them, so strip them
+        # deterministically here rather than spending another call on the same habit.
+        body = normalize_dashes(body)
+        for key in ('title', 'seoTitle', 'metaDescription', 'dek'):
+            if isinstance(meta.get(key), str):
+                meta[key] = normalize_dashes(meta[key])
+        if isinstance(meta.get('faq'), list):
+            meta['faq'] = [{k: (normalize_dashes(v) if isinstance(v, str) else v) for k, v in item.items()}
+                           for item in meta['faq']]
         # Save first, held by default, so a failed review preserves the complete draft.
         meta['writerReview'] = {'status': 'hold', 'issues': ['Final model review has not passed'],
                                 'contentSha256': article_review_hash(meta, body)}

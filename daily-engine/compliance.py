@@ -129,6 +129,26 @@ def _house_rule_policy_spans(text: str) -> set[tuple[int, int]]:
     return spans
 
 
+URL_TARGET = re.compile(r"https?://\S+|www\.\S+|\]\([^)]*\)")
+
+
+def normalize_dashes(text: str) -> str:
+    """Rewrite dashes and hyphenated compounds without touching URLs."""
+    guards: list[str] = []
+
+    def protect(match: re.Match) -> str:
+        guards.append(match.group(0))
+        return f"\u0000{len(guards) - 1}\u0000"
+
+    guarded = URL_TARGET.sub(protect, text)
+    guarded = guarded.replace("Wi-Fi", "WiFi")
+    guarded = re.sub(r"(\d)\s*[\u2014\u2013]\s*(\d)", r"\1 to \2", guarded)
+    guarded = re.sub(r"\s*[\u2014\u2013]\s*", ", ", guarded)
+    guarded = re.sub(r"(?<=[A-Za-z0-9])-(?=[A-Za-z0-9])", " ", guarded)
+    guarded = re.sub(r",\s*,", ",", guarded)
+    return re.sub(r"\u0000(\d+)\u0000", lambda m: guards[int(m.group(1))], guarded)
+
+
 def dash_style_flags(body: str, meta: dict[str, Any] | None = None) -> list[dict[str, str]]:
     """Hard gate: no em dash, en dash, spaced hyphen or hyphenated compound.
 

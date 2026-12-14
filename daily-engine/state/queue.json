@@ -738,52 +738,16 @@
         "https://thetribalkavalounge.com/what-is-kava"
       ],
       "compliance": {
-        "pass": false,
-        "score": 0,
-        "flags": [
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "at Tribal are the earthy, root-forward version of kava. They"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "t $13 for three pours, the per-shell cost continues to drop c"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "ugar with Horchata as a flavor-forward option. Neither of tho"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "onut) are built around dessert-style flavor profiles at $10 e"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "Most first-time visitors do well starting"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "e [Tribal menu  has current in-lounge prices and the full lis"
-          },
-          {
-            "severity": "error",
-            "rule": "editorial-dash-or-hyphen",
-            "match": "shown here reflect current in-lounge prices as of the menu's"
-          }
-        ],
+        "pass": true,
+        "score": 100,
+        "flags": [],
         "required_additions": [],
-        "summary": "HOLD: editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen"
+        "summary": "PASS"
       },
-      "checked_sha256": "4b20c9a3d604d3c509fe278c907a1e773e30c5c274d6abaf8813e8e2cde70176",
-      "content_sha256": "4b20c9a3d604d3c509fe278c907a1e773e30c5c274d6abaf8813e8e2cde70176",
-      "status": "held",
-      "checked_at": "2026-12-14T14:41:43.530017+00:00"
+      "checked_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
+      "content_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
+      "status": "passed",
+      "checked_at": "2026-12-14T14:43:00.001005+00:00"
     }
   ]
 }
