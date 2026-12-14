@@ -61,18 +61,6 @@
         "outputTokens": 4563,
         "totalTokens": 26580
       }
-    },
-    "2026-12-14": {
-      "slug": "kratom-menu-group-chat-humor",
-      "subject": "kratom",
-      "status": "blocked",
-      "model_calls": 1,
-      "reason": "Bedrock writer request failed with HTTP 403.",
-      "usage": {
-        "inputTokens": 0,
-        "outputTokens": 0,
-        "totalTokens": 0
-      }
     }
   },
   "last_subject": "kratom"
