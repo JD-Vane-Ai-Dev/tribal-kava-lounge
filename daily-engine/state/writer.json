@@ -61,7 +61,18 @@
         "outputTokens": 4563,
         "totalTokens": 26580
       }
+    },
+    "2026-12-14": {
+      "slug": "traditional-kava-shell-sizes-tribal",
+      "subject": "kava",
+      "status": "authored",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 28321,
+        "outputTokens": 4548,
+        "totalTokens": 32869
+      }
     }
   },
-  "last_subject": "kratom"
+  "last_subject": "kava"
 }

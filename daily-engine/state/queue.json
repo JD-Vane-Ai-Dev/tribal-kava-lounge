@@ -729,6 +729,61 @@
       "published_at": "2026-12-13T22:03:52.784489+00:00",
       "published_sha256": "f1a1d3419940d38facc637c7de5a2a9db6d5b02057fd2c83b98e5fcbce2a7f58",
       "published_url": "https://thetribalkavalounge.com/the-daily-kava/friday-loteria-at-tribal-kava"
+    },
+    {
+      "file": "drafts/traditional-kava-shell-sizes-tribal.md",
+      "created_at": "2026-12-14T14:41:43.509034+00:00",
+      "source_urls": [
+        "https://thetribalkavalounge.com/menu",
+        "https://thetribalkavalounge.com/what-is-kava"
+      ],
+      "compliance": {
+        "pass": false,
+        "score": 0,
+        "flags": [
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "at Tribal are the earthy, root-forward version of kava. They"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "t $13 for three pours, the per-shell cost continues to drop c"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "ugar with Horchata as a flavor-forward option. Neither of tho"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "onut) are built around dessert-style flavor profiles at $10 e"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "Most first-time visitors do well starting"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "e [Tribal menu  has current in-lounge prices and the full lis"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-dash-or-hyphen",
+            "match": "shown here reflect current in-lounge prices as of the menu's"
+          }
+        ],
+        "required_additions": [],
+        "summary": "HOLD: editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen, editorial-dash-or-hyphen"
+      },
+      "checked_sha256": "4b20c9a3d604d3c509fe278c907a1e773e30c5c274d6abaf8813e8e2cde70176",
+      "content_sha256": "4b20c9a3d604d3c509fe278c907a1e773e30c5c274d6abaf8813e8e2cde70176",
+      "status": "held",
+      "checked_at": "2026-12-14T14:41:43.530017+00:00"
     }
   ]
 }
