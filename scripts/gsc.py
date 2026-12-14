@@ -29,6 +29,8 @@ from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import padding
 
 KEY = pathlib.Path.home() / ".config/vane/gsc-sa.json"
+ADC = pathlib.Path.home() / ".config/gcloud/application_default_credentials.json"
+QUOTA_PROJECT = "content-factory-501400"
 SITE = "https://thetribalkavalounge.com/"
 SITEMAP = "https://thetribalkavalounge.com/sitemap.xml"
 SCOPE = "https://www.googleapis.com/auth/webmasters.readonly"
@@ -40,7 +42,36 @@ def _b64(data: bytes) -> str:
     return base64.urlsafe_b64encode(data).rstrip(b"=").decode()
 
 
+def adc_token() -> str | None:
+    """User credentials from `gcloud auth application-default login`.
+
+    Preferred over the service account: Search Console only accepts a user that
+    can be added to the property, and a service account email is rejected there.
+    """
+    if not ADC.exists():
+        return None
+    info = json.loads(ADC.read_text())
+    if info.get("type") != "authorized_user":
+        return None
+    body = urllib.parse.urlencode({
+        "grant_type": "refresh_token",
+        "client_id": info["client_id"],
+        "client_secret": info["client_secret"],
+        "refresh_token": info["refresh_token"],
+    }).encode()
+    request = urllib.request.Request("https://oauth2.googleapis.com/token", data=body, method="POST",
+                                     headers={"Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            return json.loads(response.read().decode())["access_token"]
+    except urllib.error.HTTPError as exc:
+        return None
+
+
 def access_token() -> str:
+    token = adc_token()
+    if token:
+        return token
     if not KEY.exists():
         sys.exit(f"Missing service account key at {KEY}")
     info = json.loads(KEY.read_text())
@@ -71,7 +102,7 @@ def access_token() -> str:
 
 
 def call(token: str, method: str, url: str, payload: Any = None) -> tuple[int, Any]:
-    headers = {"Authorization": f"Bearer {token}"}
+    headers = {"Authorization": f"Bearer {token}", "x-goog-user-project": QUOTA_PROJECT}
     data = None
     if payload is not None:
         data = json.dumps(payload).encode()
