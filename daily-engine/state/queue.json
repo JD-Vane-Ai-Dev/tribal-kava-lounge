@@ -746,10 +746,13 @@
       },
       "checked_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
       "content_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
-      "status": "staged",
+      "status": "published",
       "checked_at": "2026-12-14T14:43:00.001005+00:00",
       "staged_at": "2026-12-14T14:43:16.273499+00:00",
-      "staged_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c"
+      "staged_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
+      "published_at": "2026-12-14T14:43:53.278119+00:00",
+      "published_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
+      "published_url": "https://thetribalkavalounge.com/the-daily-kava/traditional-kava-shell-sizes-tribal"
     }
   ]
 }
