@@ -8,7 +8,9 @@
     "test:api": "npm --prefix api test",
     "deploy:azure": "echo 'Azure deployment removed; production is Netlify (npm run build && netlify deploy --prod --dir dist --functions netlify/functions)'",
     "submit:indexnow": "node scripts/submit-indexnow.mjs",
-    "serve": "npx --yes serve dist"
+    "serve": "npx --yes serve dist",
+    "gsc:report": "python3 scripts/gsc.py report --all",
+    "gsc:submit": "python3 scripts/gsc.py submit"
   },
   "dependencies": {
     "@netlify/blobs": "^11.1.9"

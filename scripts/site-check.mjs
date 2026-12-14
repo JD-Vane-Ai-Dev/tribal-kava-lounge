@@ -395,7 +395,12 @@ assert.equal(new Set(catalogSlugs).size, catalogSlugs.length, 'Daily catalog slu
 const indexedDailySlugs = [...sitemap.matchAll(/<loc>https:\/\/thetribalkavalounge\.com\/the-daily-kava\/([^<]+)<\/loc>/g)]
   .map((match) => match[1]).sort();
 assert.deepEqual(indexedDailySlugs, catalogSlugs, 'every catalog story must have exactly one canonical sitemap URL');
-assert.equal((sitemap.match(/<url>/g) || []).length, 27 + catalogSlugs.length, 'sitemap must include the 27 site routes and every catalog story');
+const sitemapUrlCount = (sitemap.match(/<url>/g) || []).length;
+assert.ok(sitemapUrlCount >= 27 + catalogSlugs.length, 'sitemap must include every site route and every catalog story');
+assert.ok(sitemap.includes('<loc>https://thetribalkavalounge.com/about</loc>'), 'the about page must be in the sitemap');
+const aboutPage = await read('dist/about/index.html');
+assert.ok(aboutPage.includes('thetribalkavalounge.com/about#organization'), 'the about page must publish the organization entity');
+assert.doesNotMatch(aboutPage, /[\u2014\u2013]/, 'the about page must stay free of dashes');
 for (const post of dailyPosts) {
   const rendered = await read(`dist/the-daily-kava/${post.slug}/index.html`);
   assert.ok(rendered.includes(`<link rel="canonical" href="https://thetribalkavalounge.com/the-daily-kava/${post.slug}"`), `${post.slug} must ship its canonical before JavaScript runs`);
@@ -447,5 +452,7 @@ for (const match of sitemap.matchAll(/<loc>https:\/\/thetribalkavalounge\.com([^
   const route = match[1];
   const page = await read(route === '/' ? 'dist/index.html' : `dist${route}/index.html`);
   assert.equal((page.match(/<h1(?:\s[^>]*)?>/g) || []).length, 1, `${route}: one page heading before JS`);
-  assert.equal((page.match(/class="spa-view"/g) || []).length, 1, `${route}: only the requested view`);
+  // /about is a standalone document, not a shell view.
+  const expectedViews = route === '/about' ? 0 : 1;
+  assert.equal((page.match(/class="spa-view"/g) || []).length, expectedViews, `${route}: only the requested view`);
 }

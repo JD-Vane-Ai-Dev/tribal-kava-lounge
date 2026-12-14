@@ -480,6 +480,19 @@ const seoDatabase = {
             "url": `${SITE_ORIGIN}/press`
         }
     },
+    about: {
+        title: 'About Tribal Kava Lounge | Who Writes The Daily Kava',
+        description: 'Who runs Tribal Kava Lounge in West Palm Beach, what The Daily Kava is for, and the editorial rules every article is checked against.',
+        h1: 'About Tribal Kava Lounge',
+        slug: '/about',
+        schema: {
+            "@context": "https://schema.org",
+            "@type": "AboutPage",
+            "name": "About Tribal Kava Lounge",
+            "url": `${SITE_ORIGIN}/about`,
+            "about": { "@type": "Organization", "name": "Tribal Kava Lounge", "url": `${SITE_ORIGIN}/about` }
+        }
+    },
     'gift-cards': {
         title: 'Gift Cards Coming Soon | Tribal Kava Lounge',
         description: 'Digital gift cards for Tribal Kava Lounge in West Palm Beach are coming soon. Contact the lounge for availability.',

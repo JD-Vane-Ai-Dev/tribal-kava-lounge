@@ -56,7 +56,7 @@ const staticPaths = [
   '/faq', '/nearby', '/nearby/west-palm-beach', '/nearby/lake-worth', '/nearby/greenacres',
   '/events/two-dollar-tuesday', '/events/friday-loteria', '/events/karaoke',
   '/events/mario-kart', '/events/poker-night', '/events/art-club', '/events/sip-and-paint',
-  '/the-daily-kava', '/tribal-kava-west-palm-beach', '/kava-bars-west-palm-beach'
+  '/the-daily-kava', '/tribal-kava-west-palm-beach', '/kava-bars-west-palm-beach', '/about'
 ];
 const htmlTemplate = await readFile(path.join(root, 'index.html'), 'utf8');
 const appSource = await readFile(path.join(root, 'app.js'), 'utf8');
@@ -101,6 +101,18 @@ const dailyEntries = dailyPosts.map((post) => {
 const dailyPaths = dailyEntries.map((entry) => entry.path);
 const dailyLastmod = new Map(dailyEntries.map((entry) => [entry.path, entry.lastmod]));
 const today = new Date().toISOString().slice(0, 10);
+// Static routes are rendered from these sources, so their real last-modified
+// date is the newest commit that touched them. Google re-reads a sitemap entry
+// only when the date actually moves; inventing today's date teaches it to
+// distrust the whole file.
+let siteShellLastmod = '';
+try {
+  siteShellLastmod = execFileSync('git',
+    ['log', '-1', '--format=%ad', '--date=short', '--', 'index.html', 'app.js', 'styles.css', 'daily-kava.js'],
+    { cwd: root, encoding: 'utf8' }).trim();
+} catch {
+  siteShellLastmod = '';
+}
 const urls = [...staticPaths, ...dailyPaths]
   .map((route) => {
     const dailyish = route === '/' || route === '/kava-bars-west-palm-beach' || route.includes('the-daily-kava') || route.includes('/events');
@@ -108,7 +120,8 @@ const urls = [...staticPaths, ...dailyPaths]
     const priority = route === '/' ? '1.0' : route === '/kava-bars-west-palm-beach' ? '0.9' : route === '/the-daily-kava' ? '0.9' : route.startsWith('/the-daily-kava/') ? '0.8' : '0.7';
     const lastmod = dailyLastmod.has(route)
       ? `<lastmod>${dailyLastmod.get(route)}</lastmod>`
-      : (dailyish ? `<lastmod>${today}</lastmod>` : '');
+      : (dailyish ? `<lastmod>${today}</lastmod>`
+        : (siteShellLastmod ? `<lastmod>${siteShellLastmod}</lastmod>` : ''));
     return `  <url><loc>${origin}${route}</loc>${lastmod}<changefreq>${changefreq}</changefreq><priority>${priority}</priority></url>`;
   })
   .join('\n');
@@ -252,14 +265,33 @@ function renderRouteHtml(route, metadata) {
   if (post) {
     const faq = (post.faq || []).map(item => `<details><summary>${escapeHtml(item.question)}</summary><p>${escapeHtml(item.answer)}</p></details>`).join('');
     // Link every article to siblings so none depends on a single hub link.
+    // Related links follow shared subject matter so the crawl path between
+    // articles matches what a reader would actually want next.
+    const words = (item) => new Set(
+      [...(item.tags || []), ...(item.keywords || []), ...String(item.title || '').toLowerCase().split(/[^a-z0-9]+/)]
+        .map(token => String(token).toLowerCase().trim())
+        .filter(token => token.length > 3)
+    );
+    const postWords = words(post);
+    const score = (item) => {
+      const otherWords = words(item);
+      let shared = 0;
+      for (const token of postWords) if (otherWords.has(token)) shared += 1;
+      const sameCategory = item.category && item.category === post.category ? 3 : 0;
+      return shared + sameCategory;
+    };
     const related = [...dailyPosts]
       .filter(item => item.slug !== post.slug)
-      .sort((a, b) => (b.category === post.category) - (a.category === post.category)
-        || b.modified.localeCompare(a.modified) || a.slug.localeCompare(b.slug))
-      .slice(0, 6);
+      .map(item => ({ item, value: score(item) }))
+      .sort((a, b) => b.value - a.value
+        || (b.item.modified || '').localeCompare(a.item.modified || '')
+        || a.item.slug.localeCompare(b.item.slug))
+      .slice(0, 4)
+      .map(entry => entry.item);
     const relatedHtml = related.length
-      ? `<section class="daily-related"><h2>More from The Daily Kava</h2><ul>${related
-          .map(item => `<li><a href="/the-daily-kava/${item.slug}">${escapeHtml(item.title)}</a></li>`)
+      ? `<section class="daily-related"><h2>Keep reading</h2><ul>${related
+          .map(item => `<li><a href="/the-daily-kava/${item.slug}">${escapeHtml(item.title)}</a>`
+            + `<span class="daily-related-dek">${escapeHtml(item.dek || '')}</span></li>`)
           .join('')}</ul></section>`
       : '';
     const article = `<a class="daily-back" href="/the-daily-kava">← The Daily Kava</a>
@@ -276,8 +308,11 @@ function renderRouteHtml(route, metadata) {
     const graph = [{
       '@type': 'BlogPosting', headline: post.title, description: post.metaDescription,
       datePublished: post.date, dateModified: post.modified,
-      author: {'@type': 'Organization', name: 'Tribal Kava Lounge'},
-      publisher: {'@type': 'Organization', name: 'Tribal Kava Lounge', url: origin},
+      author: {'@type': 'Organization', '@id': `${origin}/about#organization`,
+        name: 'Tribal Kava Lounge', url: `${origin}/about`},
+      publisher: {'@type': 'Organization', '@id': `${origin}/about#organization`,
+        name: 'Tribal Kava Lounge', url: `${origin}/about`,
+        logo: {'@type': 'ImageObject', url: `${origin}/images/tribal-logo-cutout.png`}},
       mainEntityOfPage: canonical, url: canonical, articleSection: post.category,
       keywords: (post.keywords || post.tags || []).join(', '),
       isPartOf: {'@type': 'Blog', name: 'The Daily Kava', url: `${origin}/the-daily-kava`}
@@ -295,12 +330,19 @@ function renderRouteHtml(route, metadata) {
 }
 
 for (const route of [...staticPaths, ...dailyPaths]) {
+  if (route === '/about') continue;
   const routeFile = route === '/'
     ? path.join(output, 'index.html')
     : path.join(output, route.slice(1), 'index.html');
   await mkdir(path.dirname(routeFile), { recursive: true });
   await writeFile(routeFile, renderRouteHtml(route, routeMetadata.get(route)));
 }
+
+// The about page is a real document: it carries the organization entity that
+// every article byline points at.
+const aboutSource = await readFile(path.join(root, 'about.html'), 'utf8');
+await mkdir(path.join(output, 'about'), { recursive: true });
+await writeFile(path.join(output, 'about', 'index.html'), aboutSource);
 
 // Publish the owner-approved botanical homepage separately. All existing
 // pre-rendered inner routes keep the verified, indexed SPA shell.
