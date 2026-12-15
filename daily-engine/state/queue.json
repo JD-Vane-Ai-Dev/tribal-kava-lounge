@@ -661,23 +661,23 @@
         "flags": [
           {
             "severity": "error",
-            "rule": "editorial-alcohol-promotion",
-            "match": "cocktail"
+            "rule": "writer-review-required",
+            "match": "Exact current article must pass the grounded writer review"
           },
           {
             "severity": "error",
-            "rule": "editorial-unrelated-topic",
-            "match": "The friend who asks what is in everybody’s drink"
+            "rule": "editorial-regulatory-or-enforcement-coverage",
+            "match": "fine"
           }
         ],
         "required_additions": [],
-        "summary": "HOLD: editorial-alcohol-promotion, editorial-unrelated-topic"
+        "summary": "HOLD: writer-review-required, editorial-regulatory-or-enforcement-coverage"
       },
-      "checked_sha256": "cd3b758028e789b047958d87f48a2a5928edd141399afd116c1398a3e39112c5",
-      "content_sha256": "cd3b758028e789b047958d87f48a2a5928edd141399afd116c1398a3e39112c5",
+      "checked_sha256": "94fac845d148e89cb7bfe00977d009925a2005b9aa7318e2b762d7d57d7d2dda",
+      "content_sha256": "94fac845d148e89cb7bfe00977d009925a2005b9aa7318e2b762d7d57d7d2dda",
       "status": "held",
-      "checked_at": "2026-12-13T20:52:05.050934+00:00",
-      "held_at": "2026-12-15T00:30:59.183221+00:00",
+      "checked_at": "2026-12-15T12:13:31.929457+00:00",
+      "held_at": "2026-12-15T12:13:31.929457+00:00",
       "hold_reason": "[Errno 2] No such file or directory: '/home/runner/work/tribal-kava-lounge/tribal-kava-lounge/daily-engine/drafts/kratom-menu-group-chat-humor.md'"
     },
     {
@@ -775,6 +775,36 @@
       "checked_sha256": "f45ce2647c8b6517d52da19494a538b2161de520d30d45e8d89b2d71dff07bc2",
       "content_sha256": "f45ce2647c8b6517d52da19494a538b2161de520d30d45e8d89b2d71dff07bc2",
       "checked_at": "2026-12-15T10:51:28.138702+00:00"
+    },
+    {
+      "file": "drafts/kratom-menu-group-chat-humor.md",
+      "created_at": "2026-12-15T12:13:31.815808+00:00",
+      "source_urls": [
+        "https://thetribalkavalounge.com/menu",
+        "https://thetribalkavalounge.com/new-here"
+      ],
+      "compliance": {
+        "pass": false,
+        "score": 50,
+        "flags": [
+          {
+            "severity": "error",
+            "rule": "writer-review-required",
+            "match": "Exact current article must pass the grounded writer review"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-regulatory-or-enforcement-coverage",
+            "match": "fine"
+          }
+        ],
+        "required_additions": [],
+        "summary": "HOLD: writer-review-required, editorial-regulatory-or-enforcement-coverage"
+      },
+      "checked_sha256": "94fac845d148e89cb7bfe00977d009925a2005b9aa7318e2b762d7d57d7d2dda",
+      "content_sha256": "94fac845d148e89cb7bfe00977d009925a2005b9aa7318e2b762d7d57d7d2dda",
+      "status": "held",
+      "checked_at": "2026-12-15T12:13:31.834021+00:00"
     }
   ]
 }

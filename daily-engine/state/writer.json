@@ -72,7 +72,18 @@
         "outputTokens": 4548,
         "totalTokens": 32869
       }
+    },
+    "2026-12-15": {
+      "slug": "kratom-menu-group-chat-humor",
+      "subject": "kratom",
+      "status": "held",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 28869,
+        "outputTokens": 5759,
+        "totalTokens": 34628
+      }
     }
   },
-  "last_subject": "kava"
+  "last_subject": "kratom"
 }
