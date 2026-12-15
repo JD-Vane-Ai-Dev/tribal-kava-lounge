@@ -381,14 +381,14 @@
         "required_additions": [],
         "summary": "PASS"
       },
-      "checked_at": "2026-12-13T21:53:14.564906+00:00",
-      "checked_sha256": "2ad9ca8436f055a3031e72a68cb7879e03104ef8a0116341abc6221dca4acb97",
+      "checked_at": "2026-12-15T10:51:28.157291+00:00",
+      "checked_sha256": "695afb31f080992a03007636fbdd2e3c20e239153a752384ed10c634b9815baf",
       "staged_at": "2026-09-09T21:51:36.558753+00:00",
       "staged_sha256": "81395aead57005e17858f398bd5b63b0c18a481b643225a47e0286e50f103eb2",
       "published_at": "2026-09-09T21:52:23.340055+00:00",
       "published_sha256": "81395aead57005e17858f398bd5b63b0c18a481b643225a47e0286e50f103eb2",
       "published_url": "https://www.thetribalkavalounge.com/the-daily-kava/first-time-kava-lounge-faq",
-      "content_sha256": "2ad9ca8436f055a3031e72a68cb7879e03104ef8a0116341abc6221dca4acb97"
+      "content_sha256": "695afb31f080992a03007636fbdd2e3c20e239153a752384ed10c634b9815baf"
     },
     {
       "file": "drafts/kava-lounge-west-palm-beach-groups.md",
@@ -433,14 +433,14 @@
         "required_additions": [],
         "summary": "PASS"
       },
-      "checked_at": "2026-12-13T21:53:14.618991+00:00",
-      "checked_sha256": "ab4b94e642aeb162778c724168f8ecef3168bda854ee2ccce489788520812226",
+      "checked_at": "2026-12-15T10:51:28.216072+00:00",
+      "checked_sha256": "7c6346acce1b9aae79d8f475ab5915769567b4855b090b221a9c593fbca7a49e",
       "staged_at": "2026-09-09T21:51:36.558753+00:00",
       "staged_sha256": "ab6e74335428ad04d648e604d7a2ef58615cc42cd4f017e073ca0702ae0ae705",
       "published_at": "2026-09-09T21:52:23.340055+00:00",
       "published_sha256": "ab6e74335428ad04d648e604d7a2ef58615cc42cd4f017e073ca0702ae0ae705",
       "published_url": "https://www.thetribalkavalounge.com/the-daily-kava/kratom-tea-at-a-kava-bar",
-      "content_sha256": "ab4b94e642aeb162778c724168f8ecef3168bda854ee2ccce489788520812226"
+      "content_sha256": "7c6346acce1b9aae79d8f475ab5915769567b4855b090b221a9c593fbca7a49e"
     },
     {
       "file": "drafts/what-does-kava-taste-like.md",
@@ -638,10 +638,10 @@
         "required_additions": [],
         "summary": "PASS"
       },
-      "checked_sha256": "ca14d9bb8b523f4b88aaa1154e2787e35db35a1027d30239c33b78ba9c0414bf",
-      "content_sha256": "ca14d9bb8b523f4b88aaa1154e2787e35db35a1027d30239c33b78ba9c0414bf",
+      "checked_sha256": "c9f261660507c8dd9f0fff873cb1ac24c1c05482ac5189b7470d7ad0b5a51935",
+      "content_sha256": "c9f261660507c8dd9f0fff873cb1ac24c1c05482ac5189b7470d7ad0b5a51935",
       "status": "published",
-      "checked_at": "2026-12-13T22:02:22.447033+00:00",
+      "checked_at": "2026-12-15T10:51:28.227543+00:00",
       "staged_at": "2026-12-13T18:23:45.134903+00:00",
       "staged_sha256": "4e630579a41f81593772b4ac189305bdfe2b476eda3107b8782cdd9ce975780c",
       "published_at": "2026-12-13T18:31:44.813399+00:00",
@@ -744,15 +744,37 @@
         "required_additions": [],
         "summary": "PASS"
       },
-      "checked_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
-      "content_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
+      "checked_sha256": "e1989751d75dc010070ae753cf1618280b70cbed4c75857d6ad201166680f093",
+      "content_sha256": "e1989751d75dc010070ae753cf1618280b70cbed4c75857d6ad201166680f093",
       "status": "published",
-      "checked_at": "2026-12-14T14:43:00.001005+00:00",
+      "checked_at": "2026-12-15T10:51:28.254194+00:00",
       "staged_at": "2026-12-14T14:43:16.273499+00:00",
       "staged_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
       "published_at": "2026-12-14T14:43:53.278119+00:00",
       "published_sha256": "6c6b6e0a8646e3d3aa07a18ee305fe3f28a1c18b1e34a6cbf7d810e24f45eb4c",
       "published_url": "https://thetribalkavalounge.com/the-daily-kava/traditional-kava-shell-sizes-tribal"
+    },
+    {
+      "file": "drafts/weekly-events-west-palm-beach-kava-lounge.md",
+      "created_at": "2026-12-15T10:51:28.126314+00:00",
+      "status": "passed",
+      "source_urls": [
+        "https://www.thetribalkavalounge.com/events",
+        "https://www.thetribalkavalounge.com/menu",
+        "https://www.thetribalkavalounge.com/visit",
+        "https://www.thetribalkavalounge.com/plan-your-visit",
+        "https://www.thetribalkavalounge.com/venue-rental"
+      ],
+      "compliance": {
+        "pass": true,
+        "score": 100,
+        "flags": [],
+        "required_additions": [],
+        "summary": "PASS"
+      },
+      "checked_sha256": "f45ce2647c8b6517d52da19494a538b2161de520d30d45e8d89b2d71dff07bc2",
+      "content_sha256": "f45ce2647c8b6517d52da19494a538b2161de520d30d45e8d89b2d71dff07bc2",
+      "checked_at": "2026-12-15T10:51:28.138702+00:00"
     }
   ]
 }
