@@ -83,7 +83,18 @@
         "outputTokens": 5759,
         "totalTokens": 34628
       }
+    },
+    "2026-12-16": {
+      "slug": "mario-kart-kava-lounge-join-or-watch",
+      "subject": "events",
+      "status": "held",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 30892,
+        "outputTokens": 4905,
+        "totalTokens": 35797
+      }
     }
   },
-  "last_subject": "kratom"
+  "last_subject": "events"
 }
