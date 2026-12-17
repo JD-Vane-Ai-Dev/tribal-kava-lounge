@@ -94,7 +94,18 @@
         "outputTokens": 4905,
         "totalTokens": 35797
       }
+    },
+    "2026-12-17": {
+      "slug": "hot-iced-kratom-tea-pickup-options",
+      "subject": "kratom",
+      "status": "held",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 29549,
+        "outputTokens": 7237,
+        "totalTokens": 36786
+      }
     }
   },
-  "last_subject": "events"
+  "last_subject": "kratom"
 }
