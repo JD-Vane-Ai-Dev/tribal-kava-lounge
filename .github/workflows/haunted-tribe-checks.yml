@@ -21,10 +21,13 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-          cache-dependency-path: api/package-lock.json
+          cache-dependency-path: |
+            package-lock.json
+            api/package-lock.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: npm ci
       - run: npm ci --prefix api
       - run: npm test
       - name: Check preview deployment availability

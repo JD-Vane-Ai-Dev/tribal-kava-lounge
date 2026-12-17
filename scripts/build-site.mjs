@@ -14,6 +14,7 @@ const files = [
   'review-card.html',
   'insights.html',
   'tribal-studio.html',
+  'tribal-print.js',
   'vendor-market.html',
   'venue-rental.html',
   'vendor-interest-received.html',
