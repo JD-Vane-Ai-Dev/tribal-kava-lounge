@@ -105,7 +105,18 @@
         "outputTokens": 7237,
         "totalTokens": 36786
       }
+    },
+    "2026-12-18": {
+      "slug": "kava-lounge-karaoke-first-song",
+      "subject": "events",
+      "status": "held",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 31322,
+        "outputTokens": 5514,
+        "totalTokens": 36836
+      }
     }
   },
-  "last_subject": "kratom"
+  "last_subject": "events"
 }

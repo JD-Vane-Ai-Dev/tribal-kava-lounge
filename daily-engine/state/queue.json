@@ -856,6 +856,37 @@
       "content_sha256": "95434cea203a295ebf807418b8e276de59fe83e80bb09046445ab4bc7b5ad014",
       "status": "held",
       "checked_at": "2026-12-17T13:19:05.271256+00:00"
+    },
+    {
+      "file": "drafts/kava-lounge-karaoke-first-song.md",
+      "created_at": "2026-12-18T13:18:51.775038+00:00",
+      "source_urls": [
+        "https://thetribalkavalounge.com/events",
+        "https://thetribalkavalounge.com/visit",
+        "https://thetribalkavalounge.com/menu"
+      ],
+      "compliance": {
+        "pass": false,
+        "score": 50,
+        "flags": [
+          {
+            "severity": "error",
+            "rule": "writer-review-required",
+            "match": "Exact current article must pass the grounded writer review"
+          },
+          {
+            "severity": "error",
+            "rule": "editorial-regulatory-or-enforcement-coverage",
+            "match": "fine"
+          }
+        ],
+        "required_additions": [],
+        "summary": "HOLD: writer-review-required, editorial-regulatory-or-enforcement-coverage"
+      },
+      "checked_sha256": "aa8619b7919ffc08020c1740acae79c04bded4402b9f6cb5520191e2c7c441b1",
+      "content_sha256": "aa8619b7919ffc08020c1740acae79c04bded4402b9f6cb5520191e2c7c441b1",
+      "status": "held",
+      "checked_at": "2026-12-18T13:18:51.791439+00:00"
     }
   ]
 }
