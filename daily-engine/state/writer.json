@@ -116,6 +116,17 @@
         "outputTokens": 5514,
         "totalTokens": 36836
       }
+    },
+    "2026-12-19": {
+      "slug": "kava-lounge-art-club-project-night",
+      "subject": "events",
+      "status": "held",
+      "model_calls": 3,
+      "usage": {
+        "inputTokens": 31300,
+        "outputTokens": 5633,
+        "totalTokens": 36933
+      }
     }
   },
   "last_subject": "events"

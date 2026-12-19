@@ -887,6 +887,32 @@
       "content_sha256": "aa8619b7919ffc08020c1740acae79c04bded4402b9f6cb5520191e2c7c441b1",
       "status": "held",
       "checked_at": "2026-12-18T13:18:51.791439+00:00"
+    },
+    {
+      "file": "drafts/kava-lounge-art-club-project-night.md",
+      "created_at": "2026-12-19T13:18:34.269598+00:00",
+      "source_urls": [
+        "https://thetribalkavalounge.com/events",
+        "https://thetribalkavalounge.com/visit",
+        "https://thetribalkavalounge.com/menu"
+      ],
+      "compliance": {
+        "pass": false,
+        "score": 75,
+        "flags": [
+          {
+            "severity": "error",
+            "rule": "writer-review-required",
+            "match": "Exact current article must pass the grounded writer review"
+          }
+        ],
+        "required_additions": [],
+        "summary": "HOLD: writer-review-required"
+      },
+      "checked_sha256": "9f7be4c7527c5e86f89305fedb39a405de397672b82cb48eab5b437d6a01853a",
+      "content_sha256": "9f7be4c7527c5e86f89305fedb39a405de397672b82cb48eab5b437d6a01853a",
+      "status": "held",
+      "checked_at": "2026-12-19T13:18:34.293621+00:00"
     }
   ]
 }
