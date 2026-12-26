@@ -250,9 +250,9 @@ const seoDatabase = {
         }
     },
     'tribal-kava-west-palm-beach': {
-        title: 'Tribal Kava Lounge Is Open at 770 S Military Trail',
-        description: 'Tribal Kava Bar relocated from 404 S Military Trail. Tribal Kava Lounge is open at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. Get directions, menu, and contact details.',
-        h1: 'Tribal Kava Lounge Is Open at 770 S Military Trail',
+        title: 'Tribal Kava Lounge Moved from 404 S Military Trail, Now Open at 770 S Military Trail, Unit A1',
+        description: 'Tribal Kava Bar at 404 S Military Trail moved. Tribal Kava Lounge is now open at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. Same phone: (561) 355-0561.',
+        h1: 'Tribal Kava Lounge Moved from 404 S Military Trail, Now Open at 770 S Military Trail, Unit A1',
         slug: '/tribal-kava-west-palm-beach',
         schema: {
             '@context': 'https://schema.org',
@@ -261,7 +261,7 @@ const seoDatabase = {
                     '@type': 'WebPage',
                     '@id': `${SITE_ORIGIN}/tribal-kava-west-palm-beach#page`,
                     url: `${SITE_ORIGIN}/tribal-kava-west-palm-beach`,
-                    name: 'Tribal Kava Lounge Is Open at 770 S Military Trail',
+                    name: 'Tribal Kava Lounge Moved from 404 S Military Trail, Now Open at 770 S Military Trail, Unit A1',
                     description: 'Tribal Kava Bar relocated from 404 S Military Trail and continues operating as Tribal Kava Lounge at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415.',
                     about: { '@id': `${SITE_ORIGIN}/#lounge` },
                     publisher: { '@id': `${SITE_ORIGIN}/#lounge` }
@@ -290,10 +290,18 @@ const seoDatabase = {
                     mainEntity: [
                         {
                             '@type': 'Question',
-                            name: 'Is Tribal Kava permanently closed?',
+                            name: 'Did Tribal Kava close?',
                             acceptedAnswer: {
                                 '@type': 'Answer',
-                                text: 'No. Tribal Kava Bar relocated from 404 S Military Trail and continues operating as Tribal Kava Lounge at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415.'
+                                text: 'No. Tribal Kava Bar relocated from 404 S Military Trail to 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. We are open as Tribal Kava Lounge.'
+                            }
+                        },
+                        {
+                            '@type': 'Question',
+                            name: 'Is the Tribal Kava at 404 S Military Trail still open?',
+                            acceptedAnswer: {
+                                '@type': 'Answer',
+                                text: 'No. The 404 S Military Trail location is no longer Tribal Kava. A different business now operates there. The current Tribal Kava Lounge is at 770 S Military Trail, Unit A1.'
                             }
                         },
                         {
@@ -301,15 +309,15 @@ const seoDatabase = {
                             name: 'Where is Tribal Kava now?',
                             acceptedAnswer: {
                                 '@type': 'Answer',
-                                text: 'Visit Tribal Kava Lounge at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. Use the current-location directions on this page, or call (561) 355-0561 for help finding us.'
+                                text: 'Tribal Kava Lounge is at 770 S Military Trail, Unit A1, West Palm Beach, FL 33415. We are in a strip-mall unit with open-lot parking. Use the directions button on this page or call (561) 355-0561.'
                             }
                         },
                         {
                             '@type': 'Question',
-                            name: 'Is Lowkey Kava the same business as Tribal Kava?',
+                            name: 'Is Lowkey Kava the same as Tribal Kava?',
                             acceptedAnswer: {
                                 '@type': 'Answer',
-                                text: 'No. Lowkey Kava is a separate business at the former 404 S Military Trail location. Tribal Kava Lounge operates at 770 S Military Trail, Unit A1.'
+                                text: 'No. Lowkey Kava is a separate business at the former 404 S Military Trail location. Tribal Kava Lounge is not affiliated with Lowkey Kava and operates at 770 S Military Trail, Unit A1.'
                             }
                         }
                     ]

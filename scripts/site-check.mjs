@@ -133,7 +133,7 @@ for (const [route, type] of [['menu', 'Menu'], ['visit', 'LocalBusiness'], ['hom
 }
 
 const relocationRoute = '/tribal-kava-west-palm-beach';
-const relocationTitle = 'Tribal Kava Lounge Is Open at 770 S Military Trail';
+const relocationTitle = 'Tribal Kava Lounge Moved from 404 S Military Trail, Now Open at 770 S Military Trail, Unit A1';
 const relocationDocument = await read(`dist${relocationRoute}/index.html`);
 const relocationBody = relocationDocument.split(`<div id="view-${relocationRoute.slice(1)}"`)[1].split('<!-- ================= NEARBY AREAS')[0];
 assert.ok(relocationDocument.includes(`<title>${relocationTitle}</title>`), 'relocation page must ship its factual title');
@@ -147,14 +147,14 @@ assert.match(relocationBody, /data-conversion="directions"/);
 assert.match(relocationBody, /href="\/menu"[^>]*data-conversion="menu_view"/);
 assert.match(relocationBody, /href="tel:\+15613550561"[^>]*data-conversion="phone_call"/);
 assert.doesNotMatch(relocationBody, /href="[^"]*(?:404|lowkey)/i, 'directions must not send customers to the old location or competitor');
-assert.equal((relocationBody.match(/Lowkey Kava/g) || []).length, 2, 'competitor reference must stay within one neutral question and answer');
+assert.equal((relocationBody.match(/Lowkey Kava/g) || []).length, 3, 'competitor reference must stay within one neutral question and answer');
 const relocationSchema = JSON.parse(relocationDocument.match(/<script id="seo-json-ld" type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
 const relocationBusiness = relocationSchema['@graph'].find(item => item['@id'] === 'https://thetribalkavalounge.com/#lounge');
 assert.equal(relocationBusiness.address.streetAddress, '770 S Military Trail, Unit A1');
 assert.equal(relocationBusiness.alternateName, 'Tribal Kava Bar');
 assert.equal(relocationBusiness.telephone, '+1-561-355-0561');
 const relocationFaq = relocationSchema['@graph'].find(item => item['@type'] === 'FAQPage');
-assert.equal(relocationFaq.mainEntity.length, 3);
+assert.equal(relocationFaq.mainEntity.length, 4);
 for (const item of relocationFaq.mainEntity) {
   assert.ok(relocationBody.includes(`<summary>${item.name}</summary>`), 'structured FAQ must match visible questions');
   assert.ok(relocationBody.includes(item.acceptedAnswer.text), 'structured FAQ must match visible answers');
