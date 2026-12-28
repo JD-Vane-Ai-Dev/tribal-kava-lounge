@@ -49,6 +49,9 @@ textarea{min-height:90px;resize:vertical}.fields{display:grid;grid-template-colu
 #login{max-width:620px;margin:34px auto}#app[hidden],#login[hidden],[hidden]{display:none!important}
 .status{min-height:20px;font-size:13px;color:var(--gold)}.success{color:var(--green)}.danger{color:var(--red)}
 .view{display:none}.view.active{display:block}.preview-note{padding:12px 15px;background:#203429;border-left:3px solid var(--green);font-size:13px}
+.print-preview{display:block;max-width:100%;max-height:460px;margin:16px 0;border:1px solid var(--line);border-radius:8px}
+.print-terms{display:flex;gap:10px;align-items:start;font-weight:500}.print-terms input{width:auto;margin-top:4px}
+.print-order{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}.print-order p{overflow-wrap:anywhere}
 footer{padding:50px 20px;text-align:center;color:var(--muted);border-top:1px solid var(--line);margin-top:60px}
 @media(max-width:850px){.grid,.two{grid-template-columns:1fr}.record-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:570px){.record-grid,.fields{grid-template-columns:1fr}.hero{min-height:330px}.toplinks{font-size:13px}.wrap{width:min(100% - 24px,1240px)}}
@@ -117,6 +120,50 @@ footer{padding:50px 20px;text-align:center;color:var(--muted);border-top:1px sol
 <label for="caption">Editable caption</label><textarea id="caption" rows="7" maxlength="1500"></textarea>
 <div class="actions"><button id="generate" class="btn" type="button">Download graphic (PNG)</button><button id="copy-caption" class="btn secondary" type="button">Copy caption</button><button id="save-draft" class="btn secondary" type="button">Save as draft for approval</button></div>
 <p class="preview-note">Use the appropriate posting category and follow each site's rules. Off-peak availability and pricing are not guarantees. Vendor market dates are unconfirmed.</p>
+</section>
+<section class="panel" aria-labelledby="print-title">
+<h2 id="print-title">Flyers &amp; posters</h2>
+<p>Use the selected campaign or enter your own title and details. Preview the print before sending it to Walgreens.</p>
+<div class="fields">
+<div><label for="print-size">Print size</label><select id="print-size"><option value="5x7">5 × 7 in · flyer</option><option value="8x10">8 × 10 in · flyer</option><option value="11x14">11 × 14 in · poster</option><option value="12x18">12 × 18 in · poster</option><option value="16x20" selected>16 × 20 in · poster</option><option value="20x30">20 × 30 in · poster</option><option value="24x36">24 × 36 in · poster</option></select></div>
+<div><label for="print-headline">Custom title (optional)</label><input id="print-headline" maxlength="52"></div>
+<div class="full"><label for="print-details">Date, time or offer (optional)</label><input id="print-details" maxlength="100"></div>
+</div>
+<div class="actions">
+<button type="button" id="print-generate" class="btn">Generate print preview</button>
+<a id="print-download" class="btn secondary" hidden>Download print JPEG</a>
+<button type="button" id="print-open" class="btn secondary" hidden>Print at Walgreens</button>
+</div>
+<img id="print-preview" class="print-preview" alt="Generated print artwork" hidden>
+<p id="print-status" class="status" aria-live="polite"></p>
+<div id="print-order" class="print-order" hidden>
+<p id="print-mode" class="note"></p>
+<div class="fields">
+<div><label for="print-product">Walgreens product</label><select id="print-product"></select></div>
+<div><label for="print-quantity">Quantity</label><input id="print-quantity" type="number" min="1" value="1" step="1"></div>
+</div>
+<div class="actions"><button type="button" id="print-stores" class="btn secondary">Find West Palm Beach pickup stores</button></div>
+<div id="print-store-fields" hidden>
+<label for="print-store">Pickup store</label><select id="print-store"></select>
+<div class="actions"><button type="button" id="print-review" class="btn secondary">Review order</button></div>
+</div>
+<form id="print-confirm" hidden>
+<h3>Review Walgreens order</h3><p id="print-summary"></p>
+<div class="fields">
+<div><label for="print-first">Pickup first name</label><input id="print-first" required maxlength="60" autocomplete="given-name"></div>
+<div><label for="print-last">Pickup last name</label><input id="print-last" required maxlength="60" autocomplete="family-name"></div>
+<div><label for="print-email">Pickup email</label><input id="print-email" type="email" required maxlength="180" autocomplete="email"></div>
+<div><label for="print-phone">Pickup phone</label><input id="print-phone" type="tel" required maxlength="25" autocomplete="tel"></div>
+</div>
+<label class="print-terms"><input id="print-terms" type="checkbox" required><span>I acknowledge that I have read, understand and agree to be bound by the <a href="https://www.walgreens.com/topic/help/generalhelp/termsofuse.jsp" target="_blank" rel="noopener">Terms of Use</a> and <a href="https://www.walgreens.com/topic/help/generalhelp/privacyandsecurity.jsp" target="_blank" rel="noopener">Online Privacy &amp; Security Policy</a>.</span></label>
+<button type="submit" id="print-submit" class="btn">Submit to Walgreens</button>
+</form>
+</div>
+<div id="print-receipt" class="print-order" hidden>
+<h3>Walgreens order status</h3>
+<p id="print-result" aria-live="polite"></p>
+<button type="button" id="print-track" class="btn secondary">Refresh order status</button>
+</div>
 </section></div>
 <div id="posts" class="view" role="tabpanel">
 <section class="panel"><div class="overline">Controlled publishing</div><h2>Approval & posting tracker</h2><p>Track planned and approved listings separately from posts that have actually gone live. Mark “Published” only after confirming the public link. This workspace does not post to social platforms automatically.</p>
@@ -129,6 +176,7 @@ footer{padding:50px 20px;text-align:center;color:var(--muted);border-top:1px sol
 <div class="actions"><button type="button" id="reload" class="btn secondary small">Refresh owner records</button><button type="button" id="lock" class="btn secondary small">Lock studio</button></div>
 </div></div>
 <footer>Tribal Kava Lounge · Private owner workspace. Public kava-bar homepage and private-event promotion remain separate.</footer>
+<script src="/tribal-print.js"></script>
 <script>
 (function(){
 "use strict";
@@ -201,9 +249,9 @@ function openTab(name){
 document.querySelectorAll("[data-tab]").forEach(function(b){b.addEventListener("click",function(){openTab(b.dataset.tab);});});
 $("login-form").addEventListener("submit",async function(e){
  e.preventDefault();token=$("owner-code").value.trim();$("login-status").textContent="Checking owner access…";
- try{await load();$("login").hidden=true;$("app").hidden=false;$("owner-code").value="";}catch(err){token="";$("login-status").textContent=err.message;}
+ try{await load();$("login").hidden=true;$("app").hidden=false;$("owner-code").value="";printWorkflow.unlock();}catch(err){token="";$("login-status").textContent=err.message;}
 });
-$("lock").addEventListener("click",function(){token="";records=[];$("app").hidden=true;$("login").hidden=false;$("login-status").textContent="Studio locked.";});
+$("lock").addEventListener("click",function(){token="";records=[];printWorkflow.lock();$("app").hidden=true;$("login").hidden=false;$("login-status").textContent="Studio locked.";});
 $("reload").addEventListener("click",function(){load().catch(function(err){status(err.message,true);});});
 async function save(o){var r=await api("save",Object.assign({action:"save"},o));var index=records.findIndex(function(x){return x.id===r.record.id;});if(index<0)records.push(r.record);else records[index]=r.record;render();status("Saved securely.");}
 function draftEmail(lead,confirmed){
@@ -281,17 +329,48 @@ $("save-draft").addEventListener("click",async function(){
  catch(err){status(err.message,true);}
 });
 function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fill();}
-$("generate").addEventListener("click",async function(){
- var key=$("campaign").value, t=templates[key], canvas=document.createElement("canvas");canvas.width=1080;canvas.height=1350;
- var ctx=canvas.getContext("2d"),img=new Image();img.src="/images/tribal-bar-game-night.webp";
- try{await img.decode();var scale=Math.max(canvas.width/img.width,canvas.height/img.height);var w=img.width*scale,h=img.height*scale;ctx.drawImage(img,(1080-w)/2,(1350-h)/2,w,h);}catch(_){ctx.fillStyle="#1b3826";ctx.fillRect(0,0,1080,1350);}
- var grad=ctx.createLinearGradient(0,0,0,1350);grad.addColorStop(0,"#06140baa");grad.addColorStop(.35,"#07170b55");grad.addColorStop(1,"#07140bee");ctx.fillStyle=grad;ctx.fillRect(0,0,1080,1350);
+async function renderArtwork(t,width,height,isPrint){
+ var canvas=document.createElement("canvas");canvas.width=width;canvas.height=height;
+ var ctx=canvas.getContext("2d"),img=new Image(),artHeight=height*1080/width;
+ ctx.scale(width/1080,width/1080);
+ img.src="/images/tribal-bar-game-night.webp";
+ try{
+  await img.decode();
+  var scale=Math.max(1080/img.width,artHeight/img.height);
+  var w=img.width*scale,h=img.height*scale;
+  ctx.drawImage(img,(1080-w)/2,(artHeight-h)/2,w,h);
+ }catch(_){ctx.fillStyle="#1b3826";ctx.fillRect(0,0,1080,artHeight);}
+ var grad=ctx.createLinearGradient(0,0,0,artHeight);
+ grad.addColorStop(0,"#06140baa");grad.addColorStop(.35,"#07170b55");grad.addColorStop(1,"#07140bee");
+ ctx.fillStyle=grad;ctx.fillRect(0,0,1080,artHeight);
  ctx.fillStyle="#e9d0a0";ctx.font="700 42px Arial";ctx.fillText("TRIBAL  KAVA  LOUNGE",64,98);
- ctx.fillStyle="#fff8e9";ctx.font="bold 100px Georgia";ctx.fillText(t.heading[0],65,830);ctx.fillText(t.heading[1],65,951);
- ctx.fillStyle="#dbbd83";ctx.font="bold 55px Arial";ctx.fillText(t.sub,67,1050);
- ctx.fillStyle="#ecf1e8";ctx.font="30px Arial";var words=t.small.split(" "),line="",y=1122;words.forEach(function(word){if(ctx.measureText(line+word).width>940){ctx.fillText(line,68,y);y+=46;line="";}line+=word+" ";});ctx.fillText(line,68,y);
- ctx.fillStyle="#d3b782";roundRect(ctx,65,1206,425,80,14);ctx.fillStyle="#122317";ctx.font="bold 31px Arial";ctx.fillText("REQUEST DETAILS",88,1257);
- var a=document.createElement("a");a.download="tribal-"+key+"-1080x1350.png";a.href=canvas.toDataURL("image/png");document.body.appendChild(a);a.click();a.remove();status("PNG graphic generated from the actual Tribal venue photo.");
+ var offset=artHeight-1350;
+ ctx.fillStyle="#fff8e9";ctx.font="bold 100px Georgia";
+ ctx.fillText(t.heading[0],65,830+offset,950);ctx.fillText(t.heading[1]||"",65,951+offset,950);
+ ctx.fillStyle="#dbbd83";ctx.font="bold 55px Arial";ctx.fillText(t.sub,67,1050+offset,946);
+ ctx.fillStyle="#ecf1e8";ctx.font="30px Arial";
+ var words=t.small.split(" "),line="",lines=[];
+ words.forEach(function(word){
+  if(!lines.length&&line&&ctx.measureText(line+word).width>940){lines.push(line);line="";}
+  line+=word+" ";
+ });
+ lines.push(line);
+ lines.forEach(function(text,index){ctx.fillText(text,68,1122+offset+index*46,940);});
+ ctx.fillStyle="#d3b782";
+ roundRect(ctx,65,1206+offset,isPrint?580:425,80,14);
+ ctx.fillStyle="#122317";ctx.font="bold 31px Arial";
+ ctx.fillText(isPrint?"THETRIBALKAVALOUNGE.COM":"REQUEST DETAILS",88,1257+offset);
+ return canvas;
+}
+var printWorkflow=window.initTribalPrint({
+ getToken:function(){return token;},
+ getTemplate:function(){return templates[$("campaign").value];},
+ renderArtwork:renderArtwork
+});
+$("generate").addEventListener("click",async function(){
+ var key=$("campaign").value;
+ var canvas=await renderArtwork(templates[key],1080,1350,false);
+ var a=document.createElement("a");a.download="tribal-"+key+"-1080x1350.png";a.href=canvas.toDataURL("image/png");document.body.appendChild(a);a.click();a.remove();status("PNG graphic generated from the Tribal venue template.");
 });
 })();
 </script>

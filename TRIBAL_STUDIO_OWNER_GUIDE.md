@@ -24,3 +24,19 @@ The signed Netlify formSubmitted handler is deployed, and importer/UI/booking un
 To verify the handoff, sign into the existing Netlify project, open Forms > tribal-private-rental > Spam, and locate the clearly marked internal tests submitted November 12 around 1:37 PM or 1:42 PM Eastern. If present, mark only one as verified; this should invoke Netlify formSubmitted. Recheck Studio for a **new** lead, then remove the synthetic test from Studio and Netlify. If neither is in Spam, inspect Forms settings/detection and request logs before changing code. Never disable form spam checks merely to pass a test.
 
 Payment completion still requires connecting a Stripe account belonging to Tribal. The only currently visible connected Stripe account is Buildry; payments must not cross those business accounts.
+
+## Flyers, posters and Walgreens pickup
+
+In Promo studio, select a campaign or enter a custom title and details. Generate a preview at the selected physical size and download a 300 DPI JPEG or choose **Print at Walgreens**. Checkout uses the current Walgreens catalog, filters stores in the West Palm Beach area by product and quantity, and shows the price before tax and estimated pickup time. Confirm pickup contact information and accept Walgreens’ terms for each order. Studio shows the Walgreens order number and pickup status after acceptance. If a submission has an unknown result, use its Studio reference to reconcile it with Walgreens before trying the order again.
+
+The existing Netlify project needs the following Functions-scoped server variables. Keep the API key and Affiliate ID in the secret store.
+
+| Variable | Value |
+| --- | --- |
+| `WALGREENS_PHOTO_API_KEY` | Photo Prints key for the selected environment |
+| `WALGREENS_PHOTO_AFFILIATE_ID` | Matching Photo Prints Affiliate ID issued by Walgreens |
+| `WALGREENS_PHOTO_UPLOAD_PLATFORM` | Walgreens-authorized native upload platform, `ios` or `android` |
+| `WALGREENS_PHOTO_MODE` | `sandbox` by default |
+| `WALGREENS_PHOTO_PRODUCTION_APPROVED` | Set to `true` with `WALGREENS_PHOTO_MODE=production` only after Walgreens approval and production credential verification |
+
+Sandbox orders never go to a physical printer. Verify the catalog and an authorized sandbox checkout before enabling live fulfillment. The [Native Photo Prints API documentation](https://developer.walgreens.com/api/photoprints/native) describes the upload, pickup and order contracts.
